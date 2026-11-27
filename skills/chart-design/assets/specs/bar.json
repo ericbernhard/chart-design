@@ -1,0 +1,18 @@
+{
+  "type": "bar",
+  "title": "Support tickets fell fastest in the self-serve tier",
+  "subtitle": "Median monthly tickets per 100 accounts, by plan tier, Q3.",
+  "source": "Illustrative data",
+  "units": "tickets per 100 accounts",
+  "period": "Q3",
+  "data": [
+    {"tier": "Enterprise", "tickets": 42},
+    {"tier": "Business", "tickets": 31},
+    {"tier": "Team", "tickets": 27},
+    {"tier": "Starter", "tickets": 19},
+    {"tier": "Self-serve", "tickets": 8}
+  ],
+  "encoding": {"x": "tier", "y": "tickets"},
+  "focus": ["Self-serve"],
+  "annotations": [{"target": "Self-serve", "text": "Down from 23 after in-app guides shipped", "dx": -24, "dy": -120, "width": 170}]
+}

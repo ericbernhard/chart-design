@@ -1,0 +1,18 @@
+{
+  "type": "line",
+  "title": "Weekly active users doubled in eighteen months",
+  "subtitle": "Weekly active users at month end, January 2025 to June 2026.",
+  "source": "Illustrative data",
+  "units": "users",
+  "data": [
+    {"month": "2025-01", "wau": 12400}, {"month": "2025-02", "wau": 12900}, {"month": "2025-03", "wau": 13800},
+    {"month": "2025-04", "wau": 14100}, {"month": "2025-05", "wau": 14900}, {"month": "2025-06", "wau": 15200},
+    {"month": "2025-07", "wau": 14600}, {"month": "2025-08", "wau": 15800}, {"month": "2025-09", "wau": 17100},
+    {"month": "2025-10", "wau": 18300}, {"month": "2025-11", "wau": 18900}, {"month": "2025-12", "wau": 18200},
+    {"month": "2026-01", "wau": 19700}, {"month": "2026-02", "wau": 21100}, {"month": "2026-03", "wau": 22400},
+    {"month": "2026-04", "wau": 23300}, {"month": "2026-05", "wau": 24100}, {"month": "2026-06", "wau": 25200}
+  ],
+  "encoding": {"x": "month", "y": "wau"},
+  "options": {"series_label": "Weekly active users"},
+  "annotations": [{"target": "2025-07", "text": "Summer dip, as every year", "dx": 10, "dy": 60}]
+}
