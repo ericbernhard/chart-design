@@ -57,7 +57,8 @@ jobs:
 
   render-lint:
     name: Render lint (real text metrics)
-    runs-on: ubuntu-latest
+    # Playwright 1.60 ships Chromium for Ubuntu 24.04, not 26.04 (ubuntu-latest).
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - name: Checkout
