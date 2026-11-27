@@ -1,0 +1,32 @@
+{
+  "type": "hexbin-map",
+  "title": "Telehealth now carries a third of visits in the Northeast",
+  "subtitle": "Share of outpatient behavioral-health visits held by video, by state, third quarter.",
+  "source": "Illustrative data",
+  "units": "share of visits",
+  "period": "Q3 2026",
+  "data": [
+    {"state": "AL", "share": 0.14}, {"state": "AK", "share": 0.27}, {"state": "AZ", "share": 0.21},
+    {"state": "AR", "share": 0.13}, {"state": "CA", "share": 0.29}, {"state": "CO", "share": 0.25},
+    {"state": "CT", "share": 0.33}, {"state": "DE", "share": 0.26}, {"state": "DC", "share": 0.31},
+    {"state": "FL", "share": 0.18}, {"state": "GA", "share": 0.16}, {"state": "HI", "share": 0.24},
+    {"state": "ID", "share": 0.17}, {"state": "IL", "share": 0.23}, {"state": "IN", "share": 0.17},
+    {"state": "IA", "share": 0.18}, {"state": "KS", "share": 0.15}, {"state": "KY", "share": 0.15},
+    {"state": "LA", "share": 0.12}, {"state": "ME", "share": 0.34}, {"state": "MD", "share": 0.27},
+    {"state": "MA", "share": 0.37}, {"state": "MI", "share": 0.22}, {"state": "MN", "share": 0.26},
+    {"state": "MS", "share": 0.11}, {"state": "MO", "share": 0.17}, {"state": "MT", "share": 0.2},
+    {"state": "NE", "share": 0.16}, {"state": "NV", "share": 0.2}, {"state": "NH", "share": 0.32},
+    {"state": "NJ", "share": 0.3}, {"state": "NM", "share": 0.22}, {"state": "NY", "share": 0.35},
+    {"state": "NC", "share": 0.19}, {"state": "ND", "share": 0.16}, {"state": "OH", "share": 0.2},
+    {"state": "OK", "share": 0.13}, {"state": "OR", "share": 0.28}, {"state": "PA", "share": 0.27},
+    {"state": "RI", "share": 0.33}, {"state": "SC", "share": 0.15}, {"state": "SD", "share": 0.15},
+    {"state": "TN", "share": 0.15}, {"state": "TX", "share": 0.17}, {"state": "UT", "share": 0.21},
+    {"state": "VT", "share": 0.36}, {"state": "VA", "share": 0.24}, {"state": "WA", "share": 0.3},
+    {"state": "WV", "share": 0.14}, {"state": "WI", "share": 0.21}, {"state": "WY", "share": null}
+  ],
+  "encoding": {"region": "state", "value": "share"},
+  "format": {"kind": "pct"},
+  "options": {"key_title": "Share of visits by video", "breaks": [0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4]},
+  "focus": ["MA"],
+  "annotations": [{"target": "MA", "text": "Payment parity for video visits made permanent in 2024", "dx": -150, "dy": -112, "width": 230}]
+}

@@ -52,8 +52,36 @@ def measure(el: ET.Element) -> float | None:
         if el.get("data-area"):
             return float(el.get("data-area"))
     if enc == "angle":
-        return float(el.get("data-sweep", "nan"))
+        measured = arc_sweep(el.get("d", "")) if tag == "path" else None
+        return measured if measured is not None else float(el.get("data-sweep", "nan"))
     return None
+
+
+_ARC_RE = re.compile(r"M\s*([-\d.]+)[ ,]+([-\d.]+)\s*(?:L\s*([-\d.]+)[ ,]+([-\d.]+)\s*)?"
+                     r"A\s*([-\d.]+)[ ,]+([-\d.]+)[ ,]+[-\d.]+[ ,]+([01])[ ,]+[01][ ,]+([-\d.]+)[ ,]+([-\d.]+)")
+
+
+def arc_sweep(d: str) -> float | None:
+    """Sweep in degrees of the first elliptical arc in a path, from its chord and radius.
+
+    A wedge's outer arc is `A r r 0 large sweep x y`; the chord between its endpoints and r
+    fix the angle (2·asin(c/2r)), and the large-arc flag says which side of 180°.
+    """
+    m = _ARC_RE.match(d.strip())
+    if not m:
+        return None
+    if m.group(3) is not None:  # "M center L start A ..." (pie wedge)
+        x0, y0 = float(m.group(3)), float(m.group(4))
+    else:
+        x0, y0 = float(m.group(1)), float(m.group(2))
+    r, large = float(m.group(5)), m.group(7) == "1"
+    x1, y1 = float(m.group(8)), float(m.group(9))
+    if r <= 0:
+        return None
+    chord = math.hypot(x1 - x0, y1 - y0)
+    half = max(-1.0, min(1.0, chord / (2 * r)))
+    ang = math.degrees(2 * math.asin(half))
+    return 360 - ang if large else ang
 
 
 def check(path: Path) -> list[str]:

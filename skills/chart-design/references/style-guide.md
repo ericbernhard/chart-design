@@ -41,16 +41,16 @@ Text placed inside a filled cell (heatmap, treemap, mosaic) picks `ink` or `pape
 
 ### Series palette (categorical)
 
-Okabe-Ito hues, darkened (light skin) or lightened (dark skin) until each clears 3:1 as a mark against `paper`. The orange/vermillion family is left out on purpose: that hue belongs to `accent`, which marks the focal series. Order matters; series take colors in this order.
+Derived from Okabe-Ito, darkened (light skin) or lightened (dark skin) until each clears 3:1 as a mark against `paper`, then tuned with `scripts/verify_palette.py` so every pair (and each against `accent`) stays apart under deuteranopia, protanopia and tritanopia. The orange/vermillion family is left out on purpose: that hue belongs to `accent`, which marks the focal series. Order matters; series take colors in this order. After changing any value here, run `verify_palette.py`.
 
 | Role | Purpose | Light | Dark |
 |---|---|---|---|
 | `series-1` | Blue | `#0b6fa4` | `#5fb3e6` |
 | `series-2` | Bluish green | `#1f7f63` | `#4cc59f` |
 | `series-3` | Reddish purple | `#a3507f` | `#dc8fbd` |
-| `series-4` | Ochre | `#8c6d12` | `#d9b44a` |
-| `series-5` | Slate violet | `#5f55a0` | `#a79ce6` |
-| `series-6` | Graphite | `#5a6270` | `#aab1bc` |
+| `series-4` | Ochre | `#8c6d12` | `#e2c45e` |
+| `series-5` | Indigo | `#35358d` | `#8b80e0` |
+| `series-6` | Graphite (light) / taupe (dark) | `#5a6270` | `#8c8270` |
 
 More than six categories is a design problem, not a palette problem: highlight one or two and grey the rest (`muted`), or split into small multiples.
 

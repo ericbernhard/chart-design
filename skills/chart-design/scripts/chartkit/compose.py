@@ -20,7 +20,11 @@ def _callouts(ctx: Ctx) -> list[str]:
             raise SpecError(f"annotation {i}: target {target!r} has no anchor in this chart (anchors: {have})")
         ax, ay = ctx.anchors[target]
         dx, dy = float(note.get("dx", 28)), float(note.get("dy", -36))
-        lines = textlib.wrap(note["text"], float(note.get("width", 210)), FONT_CALLOUT, "serif")
+        width = float(note.get("width", 210))
+        lines = textlib.wrap(note["text"], width, FONT_CALLOUT, "serif", max_lines=99)
+        if len(lines) > 3:
+            raise SpecError(f"annotation {i}: text needs {len(lines)} lines at width {width:g}; "
+                            "callouts get 3 lines max. Shorten it or raise `width`.")
         tw = max(textlib.width(ln, FONT_CALLOUT, "serif") for ln in lines)
         tx, anchor = ax + dx, "start"
         if dx < 0 or tx + tw > ctx.W - 16:

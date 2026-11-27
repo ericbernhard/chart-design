@@ -96,7 +96,8 @@ def check(path: Path, offline: bool = False) -> list[str]:
             size = float(el.get("font-size", 12))
         except ValueError:
             continue
-        fam = "mono" if "Mono" in (el.get("font-family") or "") else "sans"
+        ff = el.get("font-family") or ""
+        fam = "mono" if "Mono" in ff else "serif" if ("Newsreader" in ff or ff.endswith("serif") and "sans" not in ff) else "sans"
         w = textlib.width(s if not list(el) else max(("".join(t.itertext()) for t in el), key=len), size, fam)
         anchor = el.get("text-anchor", "start")
         x0 = x - (w if anchor == "end" else w / 2 if anchor == "middle" else 0)

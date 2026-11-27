@@ -1,0 +1,55 @@
+{
+  "type": "bullet",
+  "title": "Activation is the one Q2 goal still well short of target",
+  "subtitle": "Five quarterly operating goals: actual to date (bar) against target (blue tick) and poor / fair / good bands.",
+  "source": "Illustrative data",
+  "period": "Q2 2026, quarter to date",
+  "data": [
+    {"measure": "Revenue", "unit": "quarter to date", "actual": 1840000, "target": 2000000, "poor": 1400000, "fair": 1800000, "good": 2200000},
+    {"measure": "Gross margin", "unit": "share of revenue", "actual": 0.71, "target": 0.7, "poor": 0.6, "fair": 0.68, "good": 0.8},
+    {"measure": "New customers", "unit": "accounts", "actual": 312, "target": 300, "poor": 220, "fair": 280, "good": 360},
+    {"measure": "Activation rate", "unit": "share of new accounts", "actual": 0.41, "target": 0.55, "poor": 0.4, "fair": 0.5, "good": 0.65},
+    {"measure": "Net promoter score", "unit": "score, −100 to 100", "actual": 46, "target": 40, "poor": 20, "fair": 35, "good": 60}
+  ],
+  "encoding": {
+    "x": "measure",
+    "y": "actual",
+    "target": "target",
+    "ranges": [
+      "poor",
+      "fair",
+      "good"
+    ],
+    "unit": "unit"
+  },
+  "focus": [
+    "Activation rate"
+  ],
+  "options": {
+    "range_labels": [
+      "Poor",
+      "Fair",
+      "Good"
+    ],
+    "formats": {
+      "Revenue": {
+        "kind": "si",
+        "prefix": "$",
+        "precision": 2
+      },
+      "Gross margin": "pct",
+      "New customers": "int",
+      "Activation rate": "pct",
+      "Net promoter score": "int"
+    }
+  },
+  "annotations": [
+    {
+      "target": "Activation rate",
+      "text": "An SSO setup step added in April; half of new accounts stop there",
+      "dx": -20,
+      "dy": -34,
+      "width": 480
+    }
+  ]
+}

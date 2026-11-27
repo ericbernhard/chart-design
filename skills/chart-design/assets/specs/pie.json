@@ -1,0 +1,18 @@
+{
+  "type": "pie",
+  "title": "Two of every three support conversations now start in chat",
+  "subtitle": "Support conversations opened in Q3, by the channel the customer used first.",
+  "source": "Illustrative data",
+  "units": "conversations",
+  "period": "Q3",
+  "data": [
+    {"channel": "Chat", "conversations": 8120},
+    {"channel": "Email", "conversations": 2540},
+    {"channel": "Phone", "conversations": 1310},
+    {"channel": "Community forum", "conversations": 430}
+  ],
+  "encoding": {"x": "channel", "y": "conversations"},
+  "focus": ["Chat"],
+  "format": "int",
+  "annotations": [{"target": "Chat", "text": "Chat moved from the help menu to every page in March", "dx": 24, "dy": 44, "width": 170}]
+}

@@ -1,0 +1,68 @@
+{
+  "type": "adjacency-matrix",
+  "title": "Platform is the only team in regular contact with every other team",
+  "subtitle": "Cross-team messages per week between 12 teams, October. Darker cells carry more messages; blank means none.",
+  "source": "Illustrative data",
+  "units": "messages per week",
+  "period": "October 2026",
+  "data": {
+    "nodes": [
+      {"id": "Checkout", "group": "Product squads"},
+      {"id": "Search", "group": "Product squads"},
+      {"id": "Onboarding", "group": "Product squads"},
+      {"id": "Mobile", "group": "Product squads"},
+      {"id": "Growth", "group": "Product squads"},
+      {"id": "Platform", "group": "Platform"},
+      {"id": "Data", "group": "Platform"},
+      {"id": "Security", "group": "Platform"},
+      {"id": "Sales", "group": "Go-to-market"},
+      {"id": "Support", "group": "Go-to-market"},
+      {"id": "Marketing", "group": "Go-to-market"},
+      {"id": "Success", "group": "Go-to-market"}
+    ],
+    "links": [
+      {"source": "Checkout", "target": "Search", "value": 6},
+      {"source": "Checkout", "target": "Mobile", "value": 9},
+      {"source": "Search", "target": "Growth", "value": 5},
+      {"source": "Onboarding", "target": "Growth", "value": 11},
+      {"source": "Mobile", "target": "Onboarding", "value": 7},
+      {"source": "Checkout", "target": "Growth", "value": 4},
+      {"source": "Platform", "target": "Checkout", "value": 14},
+      {"source": "Platform", "target": "Search", "value": 12},
+      {"source": "Platform", "target": "Onboarding", "value": 10},
+      {"source": "Platform", "target": "Mobile", "value": 13},
+      {"source": "Platform", "target": "Growth", "value": 9},
+      {"source": "Platform", "target": "Data", "value": 16},
+      {"source": "Platform", "target": "Security", "value": 11},
+      {"source": "Data", "target": "Security", "value": 6},
+      {"source": "Data", "target": "Growth", "value": 8},
+      {"source": "Data", "target": "Search", "value": 5},
+      {"source": "Platform", "target": "Sales", "value": 4},
+      {"source": "Platform", "target": "Support", "value": 7},
+      {"source": "Platform", "target": "Marketing", "value": 3},
+      {"source": "Platform", "target": "Success", "value": 5},
+      {"source": "Sales", "target": "Success", "value": 12},
+      {"source": "Sales", "target": "Marketing", "value": 10},
+      {"source": "Support", "target": "Success", "value": 15},
+      {"source": "Marketing", "target": "Success", "value": 4},
+      {"source": "Support", "target": "Sales", "value": 3},
+      {"source": "Support", "target": "Onboarding", "value": 6},
+      {"source": "Marketing", "target": "Growth", "value": 7}
+    ]
+  },
+  "format": "int",
+  "options": {
+    "key_title": "Messages per week"
+  },
+  "focus": [
+    "Platform"
+  ],
+  "annotations": [
+    {
+      "target": "Platform",
+      "text": "Every squad routes deploy and on-call questions through one team",
+      "dy": -70,
+      "width": 180
+    }
+  ]
+}

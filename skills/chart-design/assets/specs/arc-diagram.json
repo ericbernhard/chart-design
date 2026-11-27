@@ -1,0 +1,64 @@
+{
+  "type": "arc-diagram",
+  "title": "Every customer-facing service calls auth on every request",
+  "subtitle": "Internal calls per second between 14 services at weekday peak. Arc width is call volume.",
+  "source": "Illustrative data",
+  "units": "calls per second",
+  "period": "Peak hour, November 2026",
+  "data": {
+    "nodes": [
+      {"id": "gateway", "group": "Edge"},
+      {"id": "cdn", "group": "Edge"},
+      {"id": "auth", "group": "Core"},
+      {"id": "users", "group": "Core"},
+      {"id": "config", "group": "Core"},
+      {"id": "catalog", "group": "Commerce"},
+      {"id": "cart", "group": "Commerce"},
+      {"id": "orders", "group": "Commerce"},
+      {"id": "payments", "group": "Commerce"},
+      {"id": "inventory", "group": "Commerce"},
+      {"id": "queue", "group": "Async"},
+      {"id": "email", "group": "Async"},
+      {"id": "analytics", "group": "Async"},
+      {"id": "search", "group": "Async"}
+    ],
+    "links": [
+      {"source": "gateway", "target": "auth", "value": 90},
+      {"source": "gateway", "target": "catalog", "value": 60},
+      {"source": "gateway", "target": "cart", "value": 40},
+      {"source": "gateway", "target": "orders", "value": 35},
+      {"source": "cdn", "target": "gateway", "value": 50},
+      {"source": "auth", "target": "users", "value": 70},
+      {"source": "auth", "target": "config", "value": 20},
+      {"source": "cart", "target": "auth", "value": 30},
+      {"source": "orders", "target": "auth", "value": 28},
+      {"source": "payments", "target": "auth", "value": 25},
+      {"source": "catalog", "target": "auth", "value": 22},
+      {"source": "search", "target": "auth", "value": 12},
+      {"source": "catalog", "target": "search", "value": 45},
+      {"source": "cart", "target": "inventory", "value": 22},
+      {"source": "orders", "target": "payments", "value": 26},
+      {"source": "orders", "target": "inventory", "value": 18},
+      {"source": "orders", "target": "queue", "value": 24},
+      {"source": "queue", "target": "email", "value": 15},
+      {"source": "queue", "target": "analytics", "value": 20},
+      {"source": "users", "target": "config", "value": 8},
+      {"source": "catalog", "target": "inventory", "value": 12},
+      {"source": "search", "target": "analytics", "value": 6},
+      {"source": "payments", "target": "queue", "value": 10}
+    ]
+  },
+  "format": "int",
+  "focus": [
+    "auth"
+  ],
+  "annotations": [
+    {
+      "target": "auth",
+      "text": "Each service re-checks the session token instead of trusting the gateway",
+      "dx": 24,
+      "dy": -250,
+      "width": 250
+    }
+  ]
+}

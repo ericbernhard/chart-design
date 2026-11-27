@@ -1,0 +1,50 @@
+{
+  "name": "chart-design",
+  "description": "Honest, editorial data charts in your brand, as one self-contained HTML + SVG file. 52 chart types chosen by data shape: distributions, correlations, rankings, part-to-whole, time series, hierarchies, networks, flows and maps. Every mark is checked proportional to its value. Imports CSV, TSV, JSON and Google Sheets; exports SVG and PNG.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Eric Bernhard",
+    "url": "https://github.com/ericbernhard"
+  },
+  "homepage": "https://ericbernhard.github.io/chart-design/",
+  "repository": "https://github.com/ericbernhard/chart-design",
+  "license": "MIT",
+  "keywords": [
+    "charts",
+    "data-visualization",
+    "svg",
+    "dataviz",
+    "editorial",
+    "tufte",
+    "accessibility",
+    "csv",
+    "google-sheets",
+    "choropleth",
+    "sankey",
+    "small-multiples"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Chart Design",
+    "shortDescription": "Create honest editorial charts",
+    "longDescription": "Chart Design turns a dataset and a question into an editorial chart that matches your brand: one self-contained HTML file with inline SVG that opens in any browser and exports to SVG or PNG.\n\nIt picks the chart from the shape of your data (variable types first, then the perceptual hierarchy: position, length, angle, area, color), titles it with the takeaway, reserves the accent for the one or two things that matter, and refuses the classic lies: truncated bar axes, area for 1-D data, raw counts on a choropleth. A verifier measures every bar, bubble and wedge against its value.\n\n52 chart types: histogram, density, box plot, violin, strip, ridgeline, scatter, bubble, hexbin, 2D density, connected scatter, 3D scatter, correlogram, PCA biplot, parallel coordinates, radar, heatmap, bar, lollipop, dot plot, circular bar, pie, grouped bar, stacked bar, percent stacked bar, mosaic, line, multi-line, area, stacked area, percent stacked area, streamgraph, slope, sparkline, small multiples, dendrogram, network, arc diagram, chord, adjacency matrix, Sankey, treemap, sunburst, icicle, choropleth, bubble map, connection map, hexbin map, cartogram, Gantt, funnel and bullet.",
+    "developerName": "Eric Bernhard",
+    "category": "Creativity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://ericbernhard.github.io/chart-design/",
+    "supportURL": "https://github.com/ericbernhard/chart-design/issues",
+    "privacyPolicyURL": "https://github.com/ericbernhard/chart-design/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/ericbernhard/chart-design/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Chart this CSV and tell me what it shows.",
+      "What chart should I use for revenue by region over time?",
+      "Make this chart more honest and easier to read."
+    ],
+    "brandColor": "#c2410c",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/composer-icon.png"
+  }
+}

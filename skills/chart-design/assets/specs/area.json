@@ -1,0 +1,56 @@
+{
+  "type": "area",
+  "title": "Storage held quadrupled since 2024, most of it after video upload shipped",
+  "subtitle": "Total customer data stored at month end, January 2024 to June 2026.",
+  "source": "Illustrative data",
+  "units": "terabytes",
+  "data": [
+    {"month": "2024-01", "tb": 38},
+    {"month": "2024-02", "tb": 40},
+    {"month": "2024-03", "tb": 41},
+    {"month": "2024-04", "tb": 43},
+    {"month": "2024-05", "tb": 44},
+    {"month": "2024-06", "tb": 46},
+    {"month": "2024-07", "tb": 47},
+    {"month": "2024-08", "tb": 49},
+    {"month": "2024-09", "tb": 50},
+    {"month": "2024-10", "tb": 52},
+    {"month": "2024-11", "tb": 54},
+    {"month": "2024-12", "tb": 55},
+    {"month": "2025-01", "tb": 57},
+    {"month": "2025-02", "tb": 59},
+    {"month": "2025-03", "tb": 61},
+    {"month": "2025-04", "tb": 64},
+    {"month": "2025-05", "tb": 66},
+    {"month": "2025-06", "tb": 70},
+    {"month": "2025-07", "tb": 79},
+    {"month": "2025-08", "tb": 90},
+    {"month": "2025-09", "tb": 99},
+    {"month": "2025-10", "tb": 107},
+    {"month": "2025-11", "tb": 114},
+    {"month": "2025-12", "tb": 121},
+    {"month": "2026-01", "tb": 127},
+    {"month": "2026-02", "tb": 133},
+    {"month": "2026-03", "tb": 138},
+    {"month": "2026-04", "tb": 142},
+    {"month": "2026-05", "tb": 147},
+    {"month": "2026-06", "tb": 151}
+  ],
+  "encoding": {
+    "x": "month",
+    "y": "tb"
+  },
+  "options": {
+    "series_label": "Storage held, TB",
+    "value_title": "Terabytes"
+  },
+  "annotations": [
+    {
+      "target": "2025-07",
+      "text": "Video upload launched in July; growth went from 2.5 TB to 8.5 TB a month",
+      "dx": -24,
+      "dy": -70,
+      "width": 220
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+ "type": "grouped-bar",
+ "title": "Every region grew new bookings this year, the West fastest",
+ "subtitle": "New-logo bookings by sales region, fiscal 2025 and fiscal 2026, annual recurring revenue.",
+ "source": "Illustrative data",
+ "units": "$ annual recurring revenue",
+ "data": [
+  {
+   "region": "West",
+   "year": "FY2025",
+   "bookings": 610000
+  },
+  {
+   "region": "West",
+   "year": "FY2026",
+   "bookings": 1040000
+  },
+  {
+   "region": "Southeast",
+   "year": "FY2025",
+   "bookings": 780000
+  },
+  {
+   "region": "Southeast",
+   "year": "FY2026",
+   "bookings": 920000
+  },
+  {
+   "region": "Northeast",
+   "year": "FY2025",
+   "bookings": 720000
+  },
+  {
+   "region": "Northeast",
+   "year": "FY2026",
+   "bookings": 810000
+  },
+  {
+   "region": "Central",
+   "year": "FY2025",
+   "bookings": 540000
+  },
+  {
+   "region": "Central",
+   "year": "FY2026",
+   "bookings": 640000
+  },
+  {
+   "region": "Southwest",
+   "year": "FY2025",
+   "bookings": 410000
+  },
+  {
+   "region": "Southwest",
+   "year": "FY2026",
+   "bookings": 470000
+  }
+ ],
+ "encoding": {
+  "x": "region",
+  "series": "year",
+  "y": "bookings"
+ },
+ "focus": [
+  "FY2026"
+ ],
+ "format": {
+  "kind": "si",
+  "prefix": "$",
+  "precision": 2
+ },
+ "options": {
+  "value_title": "New-logo bookings"
+ },
+ "annotations": [
+  {
+   "target": "West|FY2026",
+   "text": "Two reps added in Q1; both hit quota by Q3",
+   "dx": 40,
+   "dy": 10,
+   "width": 170
+  }
+ ]
+}

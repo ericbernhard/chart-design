@@ -1,0 +1,82 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+env:
+  PYTHONIOENCODING: utf-8
+  PYTHONUTF8: "1"
+
+jobs:
+  contract:
+    name: Contract, honesty & docs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Manifests agree (names, version, description)
+        run: python3 scripts/sync-manifests.py --check
+
+      - name: Palette clears contrast and color-blind separation
+        run: python3 skills/chart-design/scripts/verify_palette.py
+
+      - name: Unit and catalog tests
+        run: python3 -m unittest discover -s scripts/tests -v
+
+      - name: Examples are rendered from their specs (no hand edits)
+        run: python3 scripts/build-examples.py --check
+
+      - name: Gallery and README are current
+        run: |
+          python3 scripts/build-gallery.py --check
+          python3 scripts/build-readme.py --check
+
+      - name: Accessible SVG + single-file contract (every example)
+        run: python3 skills/chart-design/scripts/self_check.py skills/chart-design/assets/example-*.html
+
+      - name: Lie factor within 0.95–1.05 (every example)
+        run: python3 skills/chart-design/scripts/verify_marks.py skills/chart-design/assets/example-*.html
+
+      - name: Doctor
+        run: python3 skills/chart-design/scripts/doctor.py
+
+  render-lint:
+    name: Render lint (real text metrics)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install Playwright + Chromium
+        run: |
+          python3 -m pip install "playwright==1.60.0"
+          python3 -m playwright install --with-deps chromium
+
+      - name: No overlapping or clipped text in any light or dark example
+        run: python3 scripts/lint-render.py
+
+      - name: Skill ZIP for Claude Desktop stays under its file limit
+        run: python3 scripts/build-claude-skill-zip.py --check

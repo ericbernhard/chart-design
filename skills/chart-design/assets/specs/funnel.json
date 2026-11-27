@@ -1,0 +1,32 @@
+{
+  "type": "funnel",
+  "title": "Most trials stall at connecting data: only 36% get past it",
+  "subtitle": "Trial accounts reaching each onboarding step within 30 days, March 2026 trial cohort.",
+  "source": "Illustrative data",
+  "units": "trial accounts",
+  "period": "March 2026 cohort",
+  "data": [
+    {"stage": "Started trial", "accounts": 9640},
+    {"stage": "Created a project", "accounts": 7810},
+    {"stage": "Connected data", "accounts": 2810},
+    {"stage": "Invited a teammate", "accounts": 2190},
+    {"stage": "Became a paid account", "accounts": 1240}
+  ],
+  "encoding": {
+    "x": "stage",
+    "y": "accounts"
+  },
+  "focus": [
+    "Connected data"
+  ],
+  "format": "int",
+  "annotations": [
+    {
+      "target": "Connected data:left",
+      "text": "Needs an admin's OAuth approval, and most trialists aren't admins",
+      "dx": -30,
+      "dy": 126,
+      "width": 200
+    }
+  ]
+}

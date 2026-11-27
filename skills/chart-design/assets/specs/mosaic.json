@@ -1,0 +1,92 @@
+{
+ "type": "mosaic",
+ "title": "Small practices are half the base and churn at twice the rate of enterprise",
+ "subtitle": "Accounts up for renewal in 2026 by company size and renewal outcome. Column width is each size band's share of all renewals.",
+ "source": "Illustrative data",
+ "units": "accounts",
+ "period": "2026 renewals",
+ "note": "n = 2,000 accounts",
+ "data": [
+  {
+   "size": "Small practice",
+   "outcome": "Renewed",
+   "accounts": 740
+  },
+  {
+   "size": "Small practice",
+   "outcome": "Downgraded",
+   "accounts": 90
+  },
+  {
+   "size": "Small practice",
+   "outcome": "Churned",
+   "accounts": 170
+  },
+  {
+   "size": "Mid-size",
+   "outcome": "Renewed",
+   "accounts": 480
+  },
+  {
+   "size": "Mid-size",
+   "outcome": "Downgraded",
+   "accounts": 60
+  },
+  {
+   "size": "Mid-size",
+   "outcome": "Churned",
+   "accounts": 70
+  },
+  {
+   "size": "Multi-site",
+   "outcome": "Renewed",
+   "accounts": 210
+  },
+  {
+   "size": "Multi-site",
+   "outcome": "Downgraded",
+   "accounts": 30
+  },
+  {
+   "size": "Multi-site",
+   "outcome": "Churned",
+   "accounts": 20
+  },
+  {
+   "size": "Enterprise",
+   "outcome": "Renewed",
+   "accounts": 112
+  },
+  {
+   "size": "Enterprise",
+   "outcome": "Downgraded",
+   "accounts": 7
+  },
+  {
+   "size": "Enterprise",
+   "outcome": "Churned",
+   "accounts": 11
+  }
+ ],
+ "encoding": {
+  "x": "size",
+  "y": "outcome",
+  "value": "accounts"
+ },
+ "focus": [
+  "Churned"
+ ],
+ "format": "int",
+ "options": {
+  "callout_space": 170
+ },
+ "annotations": [
+  {
+   "target": "Churned",
+   "text": "Most small-practice churn follows a missed onboarding call",
+   "dx": 14,
+   "dy": 70,
+   "width": 160
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+  "type": "connected-scatter",
+  "title": "Conversion stayed flat while ad spend doubled, then climbed once onboarding changed",
+  "subtitle": "Quarterly paid-acquisition spend vs. trial-to-paid conversion rate, 2023 Q1 to 2026 Q2.",
+  "source": "Illustrative data",
+  "encoding": {
+    "x": "spend",
+    "y": "conversion",
+    "order": "quarter"
+  },
+  "focus": [
+    "2024 Q4"
+  ],
+  "options": {
+    "x_title": "Paid spend per quarter",
+    "y_title": "Trial-to-paid conversion",
+    "x_format": {
+      "prefix": "$",
+      "suffix": "k"
+    },
+    "y_format": {
+      "kind": "pct",
+      "precision": 0
+    },
+    "label_every": 2
+  },
+  "annotations": [
+    {
+      "target": "2025 Q1",
+      "text": "Guided onboarding launched in October 2024; conversion turned up the next quarter",
+      "dx": -40,
+      "dy": 6,
+      "width": 230
+    }
+  ],
+  "data": [
+    {"quarter": "2023 Q1", "spend": 58, "conversion": 0.092},
+    {"quarter": "2023 Q2", "spend": 66, "conversion": 0.095},
+    {"quarter": "2023 Q3", "spend": 74, "conversion": 0.089},
+    {"quarter": "2023 Q4", "spend": 85, "conversion": 0.094},
+    {"quarter": "2024 Q1", "spend": 97, "conversion": 0.091},
+    {"quarter": "2024 Q2", "spend": 112, "conversion": 0.096},
+    {"quarter": "2024 Q3", "spend": 128, "conversion": 0.093},
+    {"quarter": "2024 Q4", "spend": 131, "conversion": 0.104},
+    {"quarter": "2025 Q1", "spend": 124, "conversion": 0.118},
+    {"quarter": "2025 Q2", "spend": 118, "conversion": 0.129},
+    {"quarter": "2025 Q3", "spend": 121, "conversion": 0.138},
+    {"quarter": "2025 Q4", "spend": 115, "conversion": 0.146},
+    {"quarter": "2026 Q1", "spend": 112, "conversion": 0.151},
+    {"quarter": "2026 Q2", "spend": 109, "conversion": 0.157}
+  ]
+}

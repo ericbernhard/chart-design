@@ -11,6 +11,7 @@ Stdlib only. The spec format is documented in references/spec-format.md.
 from __future__ import annotations
 
 import argparse
+import copy
 import csv
 import json
 import sys
@@ -71,7 +72,7 @@ def render_variant(spec: dict, mod, variant: str, slug: str, style: str | None, 
         raise SpecError(f"size {size_name!r} unknown; use one of {', '.join(SIZE_PRESETS)}")
     size = SIZE_PRESETS[size_name]
     var_slug = slug if variant == "light" else f"{slug}-{variant}"
-    ctx = Ctx(spec, theme, size, var_slug, meta)
+    ctx = Ctx(copy.deepcopy(spec), theme, size, var_slug, meta)  # a type may not leak spec edits into the next variant
     mod.render(ctx)
     desc = spec.get("description") or f"{meta['name']}: {spec['title']}"
     svg_markup = compose.compose(ctx, spec.get("svg_title") or spec["title"][:60], desc)

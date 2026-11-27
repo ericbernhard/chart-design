@@ -1,0 +1,36 @@
+{
+  "type": "dendrogram",
+  "title": "Seattle's climate clusters with Chicago and Boston, not San Francisco",
+  "subtitle": "Average-linkage clustering on January and July temperature, yearly rain and sunny days (standardized).",
+  "source": "Illustrative data",
+  "data": [
+    {"city": "Seattle", "jan_f": 42, "jul_f": 66, "precip_in": 39, "sunny_days": 152},
+    {"city": "Portland", "jan_f": 41, "jul_f": 69, "precip_in": 43, "sunny_days": 144},
+    {"city": "San Francisco", "jan_f": 51, "jul_f": 63, "precip_in": 23, "sunny_days": 260},
+    {"city": "Los Angeles", "jan_f": 58, "jul_f": 74, "precip_in": 14, "sunny_days": 284},
+    {"city": "San Diego", "jan_f": 58, "jul_f": 72, "precip_in": 10, "sunny_days": 266},
+    {"city": "Phoenix", "jan_f": 56, "jul_f": 95, "precip_in": 8, "sunny_days": 299},
+    {"city": "Las Vegas", "jan_f": 49, "jul_f": 92, "precip_in": 4, "sunny_days": 294},
+    {"city": "Miami", "jan_f": 68, "jul_f": 84, "precip_in": 62, "sunny_days": 248},
+    {"city": "Houston", "jan_f": 54, "jul_f": 85, "precip_in": 50, "sunny_days": 204},
+    {"city": "New Orleans", "jan_f": 54, "jul_f": 83, "precip_in": 62, "sunny_days": 220},
+    {"city": "Atlanta", "jan_f": 44, "jul_f": 80, "precip_in": 50, "sunny_days": 217},
+    {"city": "Chicago", "jan_f": 25, "jul_f": 74, "precip_in": 38, "sunny_days": 189},
+    {"city": "Minneapolis", "jan_f": 16, "jul_f": 73, "precip_in": 31, "sunny_days": 198},
+    {"city": "Boston", "jan_f": 30, "jul_f": 74, "precip_in": 44, "sunny_days": 200},
+    {"city": "Denver", "jan_f": 31, "jul_f": 74, "precip_in": 15, "sunny_days": 245}
+  ],
+  "encoding": {
+    "label": "city",
+    "features": [
+      "jan_f",
+      "jul_f",
+      "precip_in",
+      "sunny_days"
+    ]
+  },
+  "options": {"cut": 2.4},
+  "focus": ["Seattle"],
+  "annotations": [{"target": "Seattle", "text": "Gray skies decide it: about 150 sunny days a year, against 260 in San Francisco", "dy": 40, "width": 190}],
+  "format": "fixed1"
+}

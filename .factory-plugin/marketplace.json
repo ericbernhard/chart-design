@@ -1,0 +1,9 @@
+{
+  "name": "chart-design",
+  "plugins": [
+    {
+      "name": "chart-design",
+      "source": "./"
+    }
+  ]
+}

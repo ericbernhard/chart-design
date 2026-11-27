@@ -1,0 +1,32 @@
+{
+  "type": "choropleth",
+  "title": "Clinic no-show rates run highest across the Deep South",
+  "subtitle": "Share of booked appointments missed without notice, by state, 12 months to September.",
+  "source": "Illustrative data",
+  "units": "share of booked appointments",
+  "period": "Oct 2025 – Sep 2026",
+  "data": [
+    {"state": "AL", "no_show": 0.171}, {"state": "AK", "no_show": 0.121}, {"state": "AZ", "no_show": 0.138},
+    {"state": "AR", "no_show": 0.162}, {"state": "CA", "no_show": 0.118}, {"state": "CO", "no_show": 0.097},
+    {"state": "CT", "no_show": 0.089}, {"state": "DE", "no_show": 0.104}, {"state": "DC", "no_show": 0.131},
+    {"state": "FL", "no_show": 0.142}, {"state": "GA", "no_show": 0.158}, {"state": "HI", "no_show": 0.092},
+    {"state": "ID", "no_show": 0.094}, {"state": "IL", "no_show": 0.117}, {"state": "IN", "no_show": 0.121},
+    {"state": "IA", "no_show": 0.083}, {"state": "KS", "no_show": 0.099}, {"state": "KY", "no_show": 0.148},
+    {"state": "LA", "no_show": 0.176}, {"state": "ME", "no_show": 0.081}, {"state": "MD", "no_show": 0.112},
+    {"state": "MA", "no_show": 0.078}, {"state": "MI", "no_show": 0.119}, {"state": "MN", "no_show": 0.074},
+    {"state": "MS", "no_show": 0.192}, {"state": "MO", "no_show": 0.128}, {"state": "MT", "no_show": 0.102},
+    {"state": "NE", "no_show": 0.088}, {"state": "NV", "no_show": 0.137}, {"state": "NH", "no_show": 0.076},
+    {"state": "NJ", "no_show": 0.106}, {"state": "NM", "no_show": 0.151}, {"state": "NY", "no_show": 0.113},
+    {"state": "NC", "no_show": 0.139}, {"state": "ND", "no_show": 0.085}, {"state": "OH", "no_show": 0.124},
+    {"state": "OK", "no_show": 0.155}, {"state": "OR", "no_show": 0.101}, {"state": "PA", "no_show": 0.109},
+    {"state": "RI", "no_show": 0.091}, {"state": "SC", "no_show": 0.161}, {"state": "SD", "no_show": null},
+    {"state": "TN", "no_show": 0.152}, {"state": "TX", "no_show": 0.146}, {"state": "UT", "no_show": 0.082},
+    {"state": "VT", "no_show": 0.072}, {"state": "VA", "no_show": 0.116}, {"state": "WA", "no_show": 0.098},
+    {"state": "WV", "no_show": 0.144}, {"state": "WI", "no_show": 0.087}, {"state": "WY", "no_show": null}
+  ],
+  "encoding": {"region": "state", "value": "no_show"},
+  "format": {"kind": "pct", "precision": 1},
+  "options": {"normalized": true, "key_title": "No-show rate", "breaks": [0.06, 0.09, 0.12, 0.15, 0.18, 0.21]},
+  "focus": ["MS"],
+  "annotations": [{"target": "MS", "text": "Fewest clinics per county: a missed visit can mean a 60-mile drive", "dx": 200, "dy": -24, "width": 185}]
+}

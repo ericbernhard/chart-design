@@ -1,0 +1,26 @@
+{
+  "type": "sunburst",
+  "title": "Two in five support tickets are about billing",
+  "subtitle": "Support tickets by topic and subtopic, third quarter.",
+  "source": "Illustrative data",
+  "units": "tickets",
+  "period": "Q3 2026",
+  "data": {
+    "name": "All tickets",
+    "children": [
+      {"name": "Billing", "children": [
+        {"name": "Refunds", "value": 1840}, {"name": "Invoices", "value": 1210},
+        {"name": "Plan changes", "value": 960}, {"name": "Failed cards", "value": 640}]},
+      {"name": "Login", "children": [
+        {"name": "Password reset", "value": 1520}, {"name": "SSO", "value": 880}, {"name": "2FA", "value": 470}]},
+      {"name": "Integrations", "children": [
+        {"name": "EHR sync", "value": 1150}, {"name": "Calendar", "value": 540}, {"name": "API keys", "value": 310}]},
+      {"name": "Reports", "children": [
+        {"name": "Exports", "value": 720}, {"name": "Dashboards", "value": 480}]},
+      {"name": "Other", "value": 690}
+    ]
+  },
+  "format": "si",
+  "focus": ["Billing / Refunds"],
+  "annotations": [{"target": "Billing / Refunds", "text": "Refund requests doubled after the annual-plan price change in July", "dy": -40, "width": 200}]
+}

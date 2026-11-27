@@ -1,0 +1,59 @@
+# Parallel coordinates
+
+**Best for:** comparing many observations across 3–8 numeric variables and showing which group stands apart, or where trade-offs between neighbouring variables lie: clinics across compliance measures, plans across price and features.
+
+**Decision-tree route:** CATEGORIC → several categoric variables → *Parallel coordinates*; also the many-variable alternative to a [radar](type-radar.md) for many observations.
+**Encoding:** position on parallel vertical axes, each with its own scale (Cleveland rank 2, non-aligned scales).
+**Example:** [`assets/example-parallel-coordinates.html`](../assets/example-parallel-coordinates.html) · [dark](../assets/example-parallel-coordinates-dark.html) · [full](../assets/example-parallel-coordinates-full.html)
+
+## Spec
+
+```json
+{
+  "type": "parallel-coordinates",
+  "title": "Dental groups are the smallest clinics and lead on every compliance measure",
+  "source": "Illustrative data",
+  "data": [{"clinic": "Ashford", "type": "Dental group", "Staff": 22, "Training completion": 88.1, "Incidents per 100 staff": 2.1}],
+  "encoding": {"label": "clinic", "group": "type", "columns": ["Staff", "Training completion", "Incidents per 100 staff"]},
+  "focus": ["Dental group"],
+  "options": {"invert": ["Incidents per 100 staff"]}
+}
+```
+
+Data is wide: one row per observation (one line each).
+
+| Channel | Column type | Meaning |
+|---|---|---|
+| `columns` | list of 3–8 numeric columns, required | The axes, left to right |
+| `label` | any, optional | Line name (tooltips, focus, anchors) |
+| `group` | categoric, optional (≤6 unless one is focal) | Colors lines by group |
+
+| Option | Default | Effect |
+|---|---|---|
+| `invert` | `[]` | Axis columns to flip so "better" is up on every axis; marked "inverted ↑ better" under the axis |
+| `callout_space` | `0` | Pixels reserved on the right for annotations |
+
+`focus` takes a group (its lines `accent`, the rest `muted`) or a line's label (that line `accent` and named at its right end). Without a focus, groups take the series palette and each is named at its median end.
+
+**Anchors:** each column name (above its header), each line label (at its right end), and each labelled group.
+
+## Layout conventions
+
+- Each axis has its own nice-rounded scale with mono 10px ticks (halo'd so lines don't hide them); headers are sans 12px 600, wrapped to two lines.
+- Background lines 1.25px at 55% opacity; focal lines 2.25px `accent`, drawn last so they sit on top.
+- Direct labels at the right end, nudged apart with short leaders when they would collide; no legend.
+- The chart declares `data-baseline-zero="false"`: axes start at their data minimum, which is honest here because no length is encoded.
+
+## Anti-patterns
+
+- Comparing heights across axes (each axis has its own scale).
+- Hundreds of full-strength colored lines: grey them and highlight one group or line.
+- Mixing "higher is better" and "lower is better" axes without inverting or labelling.
+- An axis order chosen at random: neighbours are the only pairs you can compare, so put related variables side by side.
+
+## Switch to
+
+- Few observations, one shared scale → [dot plot](type-dot-plot.md) or [grouped bar](type-grouped-bar.md).
+- Which variables move together → [correlogram](type-correlogram.md).
+- A similarity map of observations for a technical audience → [PCA biplot](type-pca.md).
+- One profile per entity on a shared 0-based scale → [small multiples](type-small-multiples.md) of bars.

@@ -1,6 +1,7 @@
 """Axes, gridlines, baselines. Gridlines are `rule`; the zero line is `rule-solid`."""
 from __future__ import annotations
 
+from . import fmt as fmtlib
 from . import svg
 from .ctx import FONT_AXIS_TITLE, FONT_LABEL, FONT_TICK, Ctx, Rect
 from .scales import Band, Linear, Time
@@ -8,8 +9,9 @@ from . import text as textlib
 
 
 def y_linear(ctx: Ctx, scale: Linear, plot: Rect, title: str | None = None, grid: bool = True,
-             fmt_key: str = "format", side: str = "left") -> None:
-    f = ctx.tick_fmt(scale.step, fmt_key)
+             fmt_key: str = "format", side: str = "left", fmt_spec=None) -> None:
+    """`fmt_spec` lets a type force a tick format (e.g. "pct") regardless of the spec."""
+    f = fmtlib.tick_formatter(fmt_spec, scale.step) if fmt_spec is not None else ctx.tick_fmt(scale.step, fmt_key)
     out = []
     for t in scale.ticks():
         y = scale(t)
@@ -21,13 +23,17 @@ def y_linear(ctx: Ctx, scale: Linear, plot: Rect, title: str | None = None, grid
         out.append(ctx.mono(tx, y + 4, f(t), anchor="end" if side == "left" else "start"))
     ctx.add(svg.g(out, class_="axis axis-y"))
     if title:
-        axis_title(ctx, title, plot.x - 8 if side == "left" else plot.x1 + 8, plot.y - 12,
-                   anchor="end" if side == "left" else "start")
+        # Titles sit above the plot, aligned to the SVG margin, so a title wider than the
+        # tick labels can never run off the left (or right) edge.
+        if side == "left":
+            axis_title(ctx, title, 24, plot.y - 12, anchor="start")
+        else:
+            axis_title(ctx, title, ctx.W - 24, plot.y - 12, anchor="end")
 
 
 def x_linear(ctx: Ctx, scale: Linear, plot: Rect, title: str | None = None, grid: bool = True,
-             fmt_key: str = "format") -> None:
-    f = ctx.tick_fmt(scale.step, fmt_key)
+             fmt_key: str = "format", fmt_spec=None) -> None:
+    f = fmtlib.tick_formatter(fmt_spec, scale.step) if fmt_spec is not None else ctx.tick_fmt(scale.step, fmt_key)
     out = []
     for t in scale.ticks():
         x = scale(t)

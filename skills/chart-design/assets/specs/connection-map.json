@@ -1,0 +1,51 @@
+{
+  "type": "connection-map",
+  "title": "Memphis now routes half of all overnight lab samples",
+  "subtitle": "Overnight specimen shipments per week between collection sites and labs, October.",
+  "source": "Illustrative data",
+  "units": "shipments per week",
+  "period": "October 2026",
+  "data": {
+    "nodes": [
+      {"id": "MEM", "label": "Memphis", "lon": -90.05, "lat": 35.15},
+      {"id": "LAX", "label": "Los Angeles", "lon": -118.24, "lat": 34.05},
+      {"id": "SEA", "label": "Seattle", "lon": -122.33, "lat": 47.61},
+      {"id": "DEN", "label": "Denver", "lon": -104.99, "lat": 39.74},
+      {"id": "DFW", "label": "Dallas", "lon": -96.8, "lat": 32.78},
+      {"id": "CHI", "label": "Chicago", "lon": -87.63, "lat": 41.88},
+      {"id": "ATL", "label": "Atlanta", "lon": -84.39, "lat": 33.75},
+      {"id": "MIA", "label": "Miami", "lon": -80.19, "lat": 25.76},
+      {"id": "NYC", "label": "New York", "lon": -74.01, "lat": 40.71},
+      {"id": "BOS", "label": "Boston", "lon": -71.06, "lat": 42.36},
+      {"id": "PHX", "label": "Phoenix", "lon": -112.07, "lat": 33.45},
+      {"id": "MSP", "label": "Minneapolis", "lon": -93.27, "lat": 44.98},
+      {"id": "SLC", "label": "Salt Lake City", "lon": -111.89, "lat": 40.76},
+      {"id": "CLT", "label": "Charlotte", "lon": -80.84, "lat": 35.23}
+    ],
+    "links": [
+      {"source": "LAX", "target": "MEM", "value": 410},
+      {"source": "SEA", "target": "MEM", "value": 180},
+      {"source": "DEN", "target": "MEM", "value": 220},
+      {"source": "DFW", "target": "MEM", "value": 360},
+      {"source": "CHI", "target": "MEM", "value": 300},
+      {"source": "ATL", "target": "MEM", "value": 260},
+      {"source": "MIA", "target": "MEM", "value": 240},
+      {"source": "NYC", "target": "MEM", "value": 390},
+      {"source": "PHX", "target": "MEM", "value": 190},
+      {"source": "MSP", "target": "MEM", "value": 140},
+      {"source": "SLC", "target": "LAX", "value": 160},
+      {"source": "PHX", "target": "LAX", "value": 210},
+      {"source": "SEA", "target": "LAX", "value": 150},
+      {"source": "BOS", "target": "NYC", "value": 330},
+      {"source": "CLT", "target": "ATL", "value": 170},
+      {"source": "MIA", "target": "ATL", "value": 200},
+      {"source": "MSP", "target": "CHI", "value": 190},
+      {"source": "DEN", "target": "CHI", "value": 120},
+      {"source": "CLT", "target": "NYC", "value": 140},
+      {"source": "DFW", "target": "ATL", "value": 110}
+    ]
+  },
+  "options": {"key_unit": "per week"},
+  "focus": ["MEM"],
+  "annotations": [{"target": "MEM", "text": "Central sorting means one flight bank reaches every lab by 6 a.m.", "dx": -120, "dy": 150, "width": 220}]
+}

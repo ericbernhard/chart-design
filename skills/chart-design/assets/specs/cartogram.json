@@ -1,0 +1,81 @@
+{
+  "type": "cartogram",
+  "title": "California, Texas and Florida hold a third of all accounts",
+  "subtitle": "Active customer accounts by state, each circle sized by its count, October.",
+  "source": "Illustrative data",
+  "units": "active accounts",
+  "period": "October 2026",
+  "data": [
+    {"state": "CA", "accounts": 484},
+    {"state": "TX", "accounts": 524},
+    {"state": "FL", "accounts": 382},
+    {"state": "NY", "accounts": 213},
+    {"state": "PA", "accounts": 143},
+    {"state": "IL", "accounts": 142},
+    {"state": "OH", "accounts": 113},
+    {"state": "GA", "accounts": 122},
+    {"state": "NC", "accounts": 125},
+    {"state": "MI", "accounts": 123},
+    {"state": "NJ", "accounts": 86},
+    {"state": "VA", "accounts": 88},
+    {"state": "WA", "accounts": 72},
+    {"state": "AZ", "accounts": 91},
+    {"state": "TN", "accounts": 84},
+    {"state": "MA", "accounts": 63},
+    {"state": "IN", "accounts": 89},
+    {"state": "MO", "accounts": 81},
+    {"state": "MD", "accounts": 72},
+    {"state": "WI", "accounts": 68},
+    {"state": "CO", "accounts": 56},
+    {"state": "MN", "accounts": 51},
+    {"state": "SC", "accounts": 59},
+    {"state": "AL", "accounts": 46},
+    {"state": "LA", "accounts": 44},
+    {"state": "KY", "accounts": 44},
+    {"state": "OR", "accounts": 38},
+    {"state": "OK", "accounts": 43},
+    {"state": "CT", "accounts": 39},
+    {"state": "UT", "accounts": 43},
+    {"state": "IA", "accounts": 35},
+    {"state": "NV", "accounts": 37},
+    {"state": "AR", "accounts": 34},
+    {"state": "MS", "accounts": 34},
+    {"state": "KS", "accounts": 31},
+    {"state": "NM", "accounts": 21},
+    {"state": "NE", "accounts": 26},
+    {"state": "ID", "accounts": 25},
+    {"state": "WV", "accounts": 22},
+    {"state": "HI", "accounts": 17},
+    {"state": "NH", "accounts": 14},
+    {"state": "ME", "accounts": 14},
+    {"state": "RI", "accounts": 11},
+    {"state": "MT", "accounts": 10},
+    {"state": "DE", "accounts": 12},
+    {"state": "SD", "accounts": 10},
+    {"state": "ND", "accounts": 10},
+    {"state": "AK", "accounts": 7},
+    {"state": "DC", "accounts": 9},
+    {"state": "VT", "accounts": 8},
+    {"state": "WY", "accounts": 5}
+  ],
+  "encoding": {
+    "region": "state",
+    "size": "accounts"
+  },
+  "format": "int",
+  "options": {
+    "key_title": "Active accounts"
+  },
+  "focus": [
+    "TX"
+  ],
+  "annotations": [
+    {
+      "target": "TX",
+      "text": "Two statewide clinic networks signed in the spring",
+      "dx": -150,
+      "dy": 90,
+      "width": 190
+    }
+  ]
+}

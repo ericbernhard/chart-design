@@ -1,0 +1,25 @@
+{
+  "type": "lollipop",
+  "title": "Billing disputes wait three times longer than the typical queue",
+  "subtitle": "Median business hours from ticket creation to first human reply, by support queue, last 90 days.",
+  "source": "Illustrative data",
+  "units": "business hours",
+  "period": "Last 90 days",
+  "data": [
+    {"queue": "Billing disputes", "hours": 14.2},
+    {"queue": "Data exports", "hours": 7.9},
+    {"queue": "SSO and login", "hours": 6.1},
+    {"queue": "Integrations", "hours": 5.6},
+    {"queue": "Course content", "hours": 4.8},
+    {"queue": "Reporting", "hours": 4.6},
+    {"queue": "User management", "hours": 4.3},
+    {"queue": "Mobile app", "hours": 3.9},
+    {"queue": "Certificates", "hours": 3.2},
+    {"queue": "Onboarding", "hours": 2.7},
+    {"queue": "Password resets", "hours": 0.8}
+  ],
+  "encoding": {"x": "queue", "y": "hours"},
+  "focus": ["Billing disputes"],
+  "options": {"value_title": "Median hours to first reply"},
+  "annotations": [{"target": "Billing disputes", "text": "One specialist covers this queue; every other queue draws on a shared pool", "dx": 30, "dy": 70, "width": 230}]
+}

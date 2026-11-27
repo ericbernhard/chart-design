@@ -1,0 +1,40 @@
+{
+  "type": "gantt",
+  "title": "Launch moved to May 18 because security review started three weeks late",
+  "subtitle": "Mobile app v3 project plan by phase, January to May 2026. Arrows mark tasks that cannot start until another finishes.",
+  "source": "Illustrative data",
+  "data": [
+    {"phase": "Discovery", "task": "User research", "start": "2026-01-05", "end": "2026-01-23", "after": null},
+    {"phase": "Discovery", "task": "Requirements sign-off", "start": "2026-01-26", "end": "2026-01-30", "after": "User research"},
+    {"phase": "Design", "task": "Interaction design", "start": "2026-02-02", "end": "2026-02-27", "after": "Requirements sign-off"},
+    {"phase": "Design", "task": "Visual design", "start": "2026-02-16", "end": "2026-03-13", "after": null},
+    {"phase": "Build", "task": "API changes", "start": "2026-02-23", "end": "2026-03-27", "after": "Requirements sign-off"},
+    {"phase": "Build", "task": "App build", "start": "2026-03-02", "end": "2026-04-17", "after": "Interaction design"},
+    {"phase": "Build", "task": "Security review", "start": "2026-04-06", "end": "2026-05-01", "after": "API changes"},
+    {"phase": "Launch", "task": "Beta with 200 accounts", "start": "2026-04-20", "end": "2026-05-08", "after": "App build"},
+    {"phase": "Launch", "task": "App store submission", "start": "2026-05-04", "end": "2026-05-15", "after": "Security review"},
+    {"phase": "Launch", "task": "General availability", "start": "2026-05-18", "end": "2026-05-18", "after": "App store submission"}
+  ],
+  "encoding": {
+    "task": "task",
+    "start": "start",
+    "end": "end",
+    "group": "phase",
+    "depends": "after"
+  },
+  "focus": [
+    "Security review"
+  ],
+  "options": {
+    "today": "2026-04-22"
+  },
+  "annotations": [
+    {
+      "target": "Security review:start",
+      "text": "Waited on API changes, which ran two weeks long",
+      "dx": -40,
+      "dy": 70,
+      "width": 170
+    }
+  ]
+}

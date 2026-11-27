@@ -1,0 +1,106 @@
+{
+ "type": "percent-stacked-bar",
+ "title": "Self-serve is the top channel for new accounts in every segment except Enterprise",
+ "subtitle": "New accounts opened in 2026 by acquisition channel, as a share of each customer segment.",
+ "source": "Illustrative data",
+ "units": "% of new accounts",
+ "period": "2026",
+ "note": "n = 3,412 new accounts",
+ "data": [
+  {
+   "segment": "Solo practice",
+   "channel": "Self-serve",
+   "accounts": 1020
+  },
+  {
+   "segment": "Solo practice",
+   "channel": "Sales-assisted",
+   "accounts": 180
+  },
+  {
+   "segment": "Solo practice",
+   "channel": "Partner",
+   "accounts": 110
+  },
+  {
+   "segment": "Small group",
+   "channel": "Self-serve",
+   "accounts": 690
+  },
+  {
+   "segment": "Small group",
+   "channel": "Sales-assisted",
+   "accounts": 260
+  },
+  {
+   "segment": "Small group",
+   "channel": "Partner",
+   "accounts": 150
+  },
+  {
+   "segment": "Mid-size group",
+   "channel": "Self-serve",
+   "accounts": 300
+  },
+  {
+   "segment": "Mid-size group",
+   "channel": "Sales-assisted",
+   "accounts": 200
+  },
+  {
+   "segment": "Mid-size group",
+   "channel": "Partner",
+   "accounts": 90
+  },
+  {
+   "segment": "Multi-site",
+   "channel": "Self-serve",
+   "accounts": 140
+  },
+  {
+   "segment": "Multi-site",
+   "channel": "Sales-assisted",
+   "accounts": 120
+  },
+  {
+   "segment": "Multi-site",
+   "channel": "Partner",
+   "accounts": 52
+  },
+  {
+   "segment": "Enterprise",
+   "channel": "Self-serve",
+   "accounts": 12
+  },
+  {
+   "segment": "Enterprise",
+   "channel": "Sales-assisted",
+   "accounts": 58
+  },
+  {
+   "segment": "Enterprise",
+   "channel": "Partner",
+   "accounts": 30
+  }
+ ],
+ "encoding": {
+  "x": "segment",
+  "series": "channel",
+  "y": "accounts"
+ },
+ "focus": [
+  "Self-serve"
+ ],
+ "options": {
+  "callout_space": 200
+ },
+ "annotations": [
+  {
+   "target": "Enterprise",
+   "text": "Security review blocks card checkout above 500 seats",
+   "dx": 14,
+   "dy": -40,
+   "width": 180
+  }
+ ]
+}

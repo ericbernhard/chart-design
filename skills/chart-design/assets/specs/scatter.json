@@ -1,0 +1,83 @@
+{
+  "type": "scatter",
+  "title": "Clinics that train more keep more of their staff",
+  "subtitle": "Training hours per staff member vs. 12-month staff retention, 48 clinics, 2025.",
+  "source": "Illustrative data",
+  "period": "2025",
+  "encoding": {
+    "x": "training_hours",
+    "y": "retention",
+    "label": "clinic"
+  },
+  "focus": [
+    "Lakeside"
+  ],
+  "options": {
+    "x_title": "Training hours per staff member",
+    "y_title": "12-month staff retention",
+    "y_format": "pct",
+    "trend": true,
+    "label_points": [
+      "Harbor"
+    ]
+  },
+  "annotations": [
+    {
+      "target": "Lakeside",
+      "text": "Opened a second site mid-year and hired 40 new staff",
+      "dx": -30,
+      "dy": 50,
+      "width": 200
+    }
+  ],
+  "data": [
+    {"clinic": "Lakeside", "training_hours": 17.2, "retention": 0.71},
+    {"clinic": "Harbor", "training_hours": 3.1, "retention": 0.84},
+    {"clinic": "Pinecrest", "training_hours": 15.8, "retention": 0.861},
+    {"clinic": "Oakview", "training_hours": 4.0, "retention": 0.674},
+    {"clinic": "Summit", "training_hours": 2.5, "retention": 0.659},
+    {"clinic": "Meadow", "training_hours": 6.5, "retention": 0.779},
+    {"clinic": "Bayside", "training_hours": 11.0, "retention": 0.787},
+    {"clinic": "Fairview", "training_hours": 19.0, "retention": 0.966},
+    {"clinic": "Northgate", "training_hours": 9.2, "retention": 0.795},
+    {"clinic": "Riverbend", "training_hours": 16.6, "retention": 0.884},
+    {"clinic": "Cedar Park", "training_hours": 17.8, "retention": 0.925},
+    {"clinic": "Hillcrest", "training_hours": 12.1, "retention": 0.858},
+    {"clinic": "Westbrook", "training_hours": 19.2, "retention": 0.928},
+    {"clinic": "Elmwood", "training_hours": 17.9, "retention": 0.935},
+    {"clinic": "Sunrise", "training_hours": 13.5, "retention": 0.838},
+    {"clinic": "Brookside", "training_hours": 18.9, "retention": 0.926},
+    {"clinic": "Maple Grove", "training_hours": 10.5, "retention": 0.818},
+    {"clinic": "Stonebridge", "training_hours": 16.6, "retention": 0.884},
+    {"clinic": "Clearwater", "training_hours": 16.6, "retention": 0.889},
+    {"clinic": "Ashford", "training_hours": 8.7, "retention": 0.775},
+    {"clinic": "Kingsley", "training_hours": 2.9, "retention": 0.7},
+    {"clinic": "Willow Creek", "training_hours": 19.3, "retention": 0.894},
+    {"clinic": "Granite", "training_hours": 8.7, "retention": 0.787},
+    {"clinic": "Eastport", "training_hours": 6.3, "retention": 0.689},
+    {"clinic": "Redwood", "training_hours": 12.0, "retention": 0.855},
+    {"clinic": "Bluff City", "training_hours": 8.5, "retention": 0.765},
+    {"clinic": "Parkside", "training_hours": 6.8, "retention": 0.756},
+    {"clinic": "Silverlake", "training_hours": 12.9, "retention": 0.816},
+    {"clinic": "Highland", "training_hours": 12.0, "retention": 0.808},
+    {"clinic": "Foxhall", "training_hours": 13.9, "retention": 0.842},
+    {"clinic": "Linden", "training_hours": 18.5, "retention": 0.899},
+    {"clinic": "Marlow", "training_hours": 18.4, "retention": 0.931},
+    {"clinic": "Juniper", "training_hours": 12.4, "retention": 0.827},
+    {"clinic": "Ridgeway", "training_hours": 15.6, "retention": 0.874},
+    {"clinic": "Copper Hill", "training_hours": 8.3, "retention": 0.75},
+    {"clinic": "Larkspur", "training_hours": 13.4, "retention": 0.845},
+    {"clinic": "Ironwood", "training_hours": 15.1, "retention": 0.86},
+    {"clinic": "Seaview", "training_hours": 19.8, "retention": 0.937},
+    {"clinic": "Tamarack", "training_hours": 18.4, "retention": 0.944},
+    {"clinic": "Hollis", "training_hours": 14.3, "retention": 0.858},
+    {"clinic": "Crestview", "training_hours": 9.3, "retention": 0.777},
+    {"clinic": "Ember Valley", "training_hours": 12.6, "retention": 0.76},
+    {"clinic": "Glenwood", "training_hours": 9.0, "retention": 0.789},
+    {"clinic": "Saddle Rock", "training_hours": 4.7, "retention": 0.744},
+    {"clinic": "Wren", "training_hours": 4.0, "retention": 0.726},
+    {"clinic": "Orchard", "training_hours": 11.7, "retention": 0.87},
+    {"clinic": "Beacon", "training_hours": 16.5, "retention": 0.927},
+    {"clinic": "Alder", "training_hours": 2.9, "retention": 0.674}
+  ]
+}

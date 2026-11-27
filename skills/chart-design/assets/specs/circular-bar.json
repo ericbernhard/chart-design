@@ -1,0 +1,32 @@
+{
+  "type": "circular-bar",
+  "title": "Five specialties account for three of every five course completions",
+  "subtitle": "Course completions in the last 12 months, by the learner's specialty, 18 specialties.",
+  "source": "Illustrative data",
+  "units": "completions",
+  "period": "Last 12 months",
+  "data": [
+    {"specialty": "Nursing", "completions": 4820},
+    {"specialty": "Dental", "completions": 3910},
+    {"specialty": "Primary care", "completions": 3350},
+    {"specialty": "Pharmacy", "completions": 2780},
+    {"specialty": "Behavioral health", "completions": 2410},
+    {"specialty": "Home health", "completions": 1880},
+    {"specialty": "Urgent care", "completions": 1640},
+    {"specialty": "Physical therapy", "completions": 1420},
+    {"specialty": "Pediatrics", "completions": 1250},
+    {"specialty": "Dermatology", "completions": 1080},
+    {"specialty": "Imaging", "completions": 940},
+    {"specialty": "Ophthalmology", "completions": 820},
+    {"specialty": "Cardiology", "completions": 760},
+    {"specialty": "Oncology", "completions": 690},
+    {"specialty": "Lab services", "completions": 540},
+    {"specialty": "Chiropractic", "completions": 420},
+    {"specialty": "Podiatry", "completions": 310},
+    {"specialty": "Audiology", "completions": 180}
+  ],
+  "encoding": {"x": "specialty", "y": "completions"},
+  "focus": ["Nursing"],
+  "options": {"value_title": "Completions"},
+  "annotations": [{"target": "Nursing", "text": "Annual state renewals drive repeat enrollment", "dx": 30, "dy": -10, "width": 160}]
+}

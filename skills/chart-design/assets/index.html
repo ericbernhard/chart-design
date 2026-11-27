@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chart Design gallery</title>
+  <meta name="description" content="52 editorial chart types rendered as self-contained HTML + SVG.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--paper:#fcfcfb;--paper-2:#f3f3f1;--ink:#1f2328;--muted:#4a5260;--soft:#5b6370;--rule:rgba(31,35,40,0.10);--accent:#c2410c;--font-title:'Newsreader', 'Iowan Old Style', Georgia, serif;--font-sans:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;color-scheme:light dark}
+    @media (prefers-color-scheme: dark){:root{--paper:#16181b;--paper-2:#202329;--ink:#eceef0;--muted:#b4bac3;--soft:#9aa1ab;--rule:rgba(236,238,240,0.12);--accent:#fb8c52;}}
+    body{background:var(--paper);color:var(--ink);font-family:var(--font-sans);line-height:1.5}
+    .wrap{max-width:1240px;margin:0 auto;padding:3.5rem 16px 4rem}
+    .eyebrow{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+    h1{font-family:var(--font-title);font-weight:400;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.02em;line-height:1.1;margin:.4rem 0 .8rem}
+    .lede{max-width:62ch;color:var(--muted);font-size:1.05rem}
+    .lede code{font-family:var(--font-mono);font-size:.9em;background:var(--paper-2);padding:.1em .35em;border-radius:4px}
+    .toc{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0 1rem}
+    .toc a{font-family:var(--font-mono);font-size:.75rem;color:var(--ink);text-decoration:none;border:1px solid var(--rule);border-radius:999px;padding:.35rem .8rem}
+    .toc a:hover{border-color:var(--accent);color:var(--accent)}
+    .toc span{color:var(--soft)}
+    section{margin-top:3rem}
+    section header{border-top:1px solid var(--rule);padding-top:1rem;margin-bottom:1.25rem;display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap}
+    h2{font-family:var(--font-title);font-weight:400;font-size:1.6rem}
+    section header p{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.25rem}
+    .card{border:1px solid var(--rule);border-radius:6px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column}
+    .thumb{display:block;background:var(--paper);border-bottom:1px solid var(--rule)}
+    .thumb img{display:block;width:100%;height:auto}
+    .card h3{font-size:1rem;font-weight:600;margin:.8rem 1rem .2rem}
+    .card p{font-size:.88rem;color:var(--muted);margin:0 1rem .8rem;flex:1}
+    .card nav{display:flex;gap:.9rem;padding:.6rem 1rem .8rem;border-top:1px solid var(--rule)}
+    .card nav a{font-family:var(--font-mono);font-size:.72rem;color:var(--ink)}
+    .card nav a:hover{color:var(--accent)}
+    footer{margin-top:4rem;font-family:var(--font-mono);font-size:.72rem;color:var(--soft)}
+    footer a{color:var(--soft)}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p class="eyebrow">Chart Design · gallery</p>
+    <h1>52 chart types, one honest design system</h1>
+    <p class="lede">Every chart here is one self-contained HTML file with inline SVG, rendered from a JSON spec by
+    <code>scripts/render.py</code>. Marks are proportional to their values by construction and checked by
+    <code>verify_marks.py</code>. Thumbnails follow your light or dark setting; each card links to the light, dark and full
+    editorial variants and the type reference.</p>
+    <nav class="toc" aria-label="Chart families"><a href="#f-distribution">Distribution <span>6</span></a><a href="#f-correlation">Correlation <span>10</span></a><a href="#f-ranking">Ranking <span>7</span></a><a href="#f-part-to-whole">Part-to-whole <span>4</span></a><a href="#f-evolution">Evolution <span>9</span></a><a href="#f-hierarchy">Hierarchy <span>4</span></a><a href="#f-network">Network <span>4</span></a><a href="#f-flow">Flow <span>1</span></a><a href="#f-map">Map <span>5</span></a><a href="#f-process">Process <span>2</span></a></nav>
+    <section id="f-distribution"><header><h2>Distribution</h2><p>How one numeric variable is spread, alone or by group.</p></header><div class="grid">
+      <article class="card" id="box-plot">
+        <a class="thumb" href="example-box-plot.html" aria-label="Box plot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/box-plot-dark.png">
+            <img src="thumbs/box-plot.png" alt="Box plot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Box plot</h3>
+        <p>Comparing the center and spread of one numeric variable across a handful of groups</p>
+        <nav><a href="example-box-plot.html">light</a><a href="example-box-plot-dark.html">dark</a><a href="example-box-plot-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-box-plot.md">reference</a></nav>
+      </article>
+      <article class="card" id="density">
+        <a class="thumb" href="example-density.html" aria-label="Density plot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/density-dark.png">
+            <img src="thumbs/density.png" alt="Density plot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Density plot</h3>
+        <p>The shape of one numeric variable, or two or three groups compared on the same axis</p>
+        <nav><a href="example-density.html">light</a><a href="example-density-dark.html">dark</a><a href="example-density-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-density.md">reference</a></nav>
+      </article>
+      <article class="card" id="histogram">
+        <a class="thumb" href="example-histogram.html" aria-label="Histogram, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/histogram-dark.png">
+            <img src="thumbs/histogram.png" alt="Histogram example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Histogram</h3>
+        <p>The shape of one numeric variable: center, spread, skew, gaps and a long tail</p>
+        <nav><a href="example-histogram.html">light</a><a href="example-histogram-dark.html">dark</a><a href="example-histogram-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-histogram.md">reference</a></nav>
+      </article>
+      <article class="card" id="ridgeline">
+        <a class="thumb" href="example-ridgeline.html" aria-label="Ridgeline plot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/ridgeline-dark.png">
+            <img src="thumbs/ridgeline.png" alt="Ridgeline plot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Ridgeline plot</h3>
+        <p>How a distribution shifts across many ordered groups: months, age bands, cohorts, releases</p>
+        <nav><a href="example-ridgeline.html">light</a><a href="example-ridgeline-dark.html">dark</a><a href="example-ridgeline-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-ridgeline.md">reference</a></nav>
+      </article>
+      <article class="card" id="strip">
+        <a class="thumb" href="example-strip.html" aria-label="Strip plot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/strip-dark.png">
+            <img src="thumbs/strip.png" alt="Strip plot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Strip plot</h3>
+        <p>Showing every individual value per group when n is small enough to see each one (≈10–150 per group)</p>
+        <nav><a href="example-strip.html">light</a><a href="example-strip-dark.html">dark</a><a href="example-strip-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-strip.md">reference</a></nav>
+      </article>
+      <article class="card" id="violin">
+        <a class="thumb" href="example-violin.html" aria-label="Violin plot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/violin-dark.png">
+            <img src="thumbs/violin.png" alt="Violin plot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Violin plot</h3>
+        <p>Comparing distribution shape across groups when a box would hide two peaks or a skew</p>
+        <nav><a href="example-violin.html">light</a><a href="example-violin-dark.html">dark</a><a href="example-violin-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-violin.md">reference</a></nav>
+      </article></div></section><section id="f-correlation"><header><h2>Correlation</h2><p>How two or more numeric variables move together.</p></header><div class="grid">
+      <article class="card" id="density-2d">
+        <a class="thumb" href="example-density-2d.html" aria-label="2-D density plot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/density-2d-dark.png">
+            <img src="thumbs/density-2d.png" alt="2-D density plot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>2-D density plot</h3>
+        <p>Where a few hundred or more (x, y) observations concentrate, including several separate clusters</p>
+        <nav><a href="example-density-2d.html">light</a><a href="example-density-2d-dark.html">dark</a><a href="example-density-2d-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-density-2d.md">reference</a></nav>
+      </article>
+      <article class="card" id="scatter-3d">
+        <a class="thumb" href="example-scatter-3d.html" aria-label="3-D scatter plot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/scatter-3d-dark.png">
+            <img src="thumbs/scatter-3d.png" alt="3-D scatter plot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>3-D scatter plot</h3>
+        <p>Rarely: three numeric variables whose joint shape (an interaction) is the point, for a technical audience</p>
+        <nav><a href="example-scatter-3d.html">light</a><a href="example-scatter-3d-dark.html">dark</a><a href="example-scatter-3d-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-scatter-3d.md">reference</a></nav>
+      </article>
+      <article class="card" id="bubble">
+        <a class="thumb" href="example-bubble.html" aria-label="Bubble chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/bubble-dark.png">
+            <img src="thumbs/bubble.png" alt="Bubble chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Bubble chart</h3>
+        <p>Two numeric variables plus a coarse sense of size (revenue, population) for a dozen or two items</p>
+        <nav><a href="example-bubble.html">light</a><a href="example-bubble-dark.html">dark</a><a href="example-bubble-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-bubble.md">reference</a></nav>
+      </article>
+      <article class="card" id="connected-scatter">
+        <a class="thumb" href="example-connected-scatter.html" aria-label="Connected scatter plot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/connected-scatter-dark.png">
+            <img src="thumbs/connected-scatter.png" alt="Connected scatter plot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Connected scatter plot</h3>
+        <p>How two measures moved together over time: did one lead, lag, or decouple from the other</p>
+        <nav><a href="example-connected-scatter.html">light</a><a href="example-connected-scatter-dark.html">dark</a><a href="example-connected-scatter-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-connected-scatter.md">reference</a></nav>
+      </article>
+      <article class="card" id="correlogram">
+        <a class="thumb" href="example-correlogram.html" aria-label="Correlogram, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/correlogram-dark.png">
+            <img src="thumbs/correlogram.png" alt="Correlogram example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Correlogram</h3>
+        <p>Screening which of 4-12 numeric variables move together before choosing pairs to plot</p>
+        <nav><a href="example-correlogram.html">light</a><a href="example-correlogram-dark.html">dark</a><a href="example-correlogram-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-correlogram.md">reference</a></nav>
+      </article>
+      <article class="card" id="heatmap">
+        <a class="thumb" href="example-heatmap.html" aria-label="Heatmap, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/heatmap-dark.png">
+            <img src="thumbs/heatmap.png" alt="Heatmap example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Heatmap</h3>
+        <p>Spotting clusters and outliers across two categoric dimensions (feature × month, team × metric)</p>
+        <nav><a href="example-heatmap.html">light</a><a href="example-heatmap-dark.html">dark</a><a href="example-heatmap-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-heatmap.md">reference</a></nav>
+      </article>
+      <article class="card" id="hexbin">
+        <a class="thumb" href="example-hexbin.html" aria-label="Hexbin plot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/hexbin-dark.png">
+            <img src="thumbs/hexbin.png" alt="Hexbin plot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Hexbin plot</h3>
+        <p>Two numeric variables with too many points for a scatter (a few hundred to millions)</p>
+        <nav><a href="example-hexbin.html">light</a><a href="example-hexbin-dark.html">dark</a><a href="example-hexbin-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-hexbin.md">reference</a></nav>
+      </article>
+      <article class="card" id="pca">
+        <a class="thumb" href="example-pca.html" aria-label="PCA biplot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/pca-dark.png">
+            <img src="thumbs/pca.png" alt="PCA biplot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>PCA biplot</h3>
+        <p>Showing which observations are alike across 4-10 numeric variables, for a technical audience</p>
+        <nav><a href="example-pca.html">light</a><a href="example-pca-dark.html">dark</a><a href="example-pca-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-pca.md">reference</a></nav>
+      </article>
+      <article class="card" id="parallel-coordinates">
+        <a class="thumb" href="example-parallel-coordinates.html" aria-label="Parallel coordinates, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/parallel-coordinates-dark.png">
+            <img src="thumbs/parallel-coordinates.png" alt="Parallel coordinates example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Parallel coordinates</h3>
+        <p>Comparing many observations across 3-8 numeric variables and spotting which group stands apart</p>
+        <nav><a href="example-parallel-coordinates.html">light</a><a href="example-parallel-coordinates-dark.html">dark</a><a href="example-parallel-coordinates-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-parallel-coordinates.md">reference</a></nav>
+      </article>
+      <article class="card" id="scatter">
+        <a class="thumb" href="example-scatter.html" aria-label="Scatter plot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/scatter-dark.png">
+            <img src="thumbs/scatter.png" alt="Scatter plot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Scatter plot</h3>
+        <p>Whether two numeric variables move together, and which observations break the pattern</p>
+        <nav><a href="example-scatter.html">light</a><a href="example-scatter-dark.html">dark</a><a href="example-scatter-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-scatter.md">reference</a></nav>
+      </article></div></section><section id="f-ranking"><header><h2>Ranking</h2><p>One value per category, compared and ordered.</p></header><div class="grid">
+      <article class="card" id="bar">
+        <a class="thumb" href="example-bar.html" aria-label="Bar chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/bar-dark.png">
+            <img src="thumbs/bar.png" alt="Bar chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Bar chart</h3>
+        <p>Comparing one quantity across categories, sorted by value</p>
+        <nav><a href="example-bar.html">light</a><a href="example-bar-dark.html">dark</a><a href="example-bar-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-bar.md">reference</a></nav>
+      </article>
+      <article class="card" id="bullet">
+        <a class="thumb" href="example-bullet.html" aria-label="Bullet graph, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/bullet-dark.png">
+            <img src="thumbs/bullet.png" alt="Bullet graph example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Bullet graph</h3>
+        <p>Progress of several KPIs against their targets, with bands for poor / fair / good</p>
+        <nav><a href="example-bullet.html">light</a><a href="example-bullet-dark.html">dark</a><a href="example-bullet-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-bullet.md">reference</a></nav>
+      </article>
+      <article class="card" id="circular-bar">
+        <a class="thumb" href="example-circular-bar.html" aria-label="Circular barplot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/circular-bar-dark.png">
+            <img src="thumbs/circular-bar.png" alt="Circular barplot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Circular barplot</h3>
+        <p>A sorted ranking of 12-40 categories where a compact, striking shape matters more than exact comparison</p>
+        <nav><a href="example-circular-bar.html">light</a><a href="example-circular-bar-dark.html">dark</a><a href="example-circular-bar-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-circular-bar.md">reference</a></nav>
+      </article>
+      <article class="card" id="dot-plot">
+        <a class="thumb" href="example-dot-plot.html" aria-label="Dot plot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/dot-plot-dark.png">
+            <img src="thumbs/dot-plot.png" alt="Dot plot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Dot plot</h3>
+        <p>Comparing values across many categories when zero isn&#x27;t meaningful, or two values per category</p>
+        <nav><a href="example-dot-plot.html">light</a><a href="example-dot-plot-dark.html">dark</a><a href="example-dot-plot-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-dot-plot.md">reference</a></nav>
+      </article>
+      <article class="card" id="grouped-bar">
+        <a class="thumb" href="example-grouped-bar.html" aria-label="Grouped bar chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/grouped-bar-dark.png">
+            <img src="thumbs/grouped-bar.png" alt="Grouped bar chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Grouped bar chart</h3>
+        <p>Comparing two or three sub-groups side by side within each category (this year vs last, plan A vs B)</p>
+        <nav><a href="example-grouped-bar.html">light</a><a href="example-grouped-bar-dark.html">dark</a><a href="example-grouped-bar-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-grouped-bar.md">reference</a></nav>
+      </article>
+      <article class="card" id="lollipop">
+        <a class="thumb" href="example-lollipop.html" aria-label="Lollipop chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/lollipop-dark.png">
+            <img src="thumbs/lollipop.png" alt="Lollipop chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Lollipop chart</h3>
+        <p>Ranking many categories by one value with less ink than bars</p>
+        <nav><a href="example-lollipop.html">light</a><a href="example-lollipop-dark.html">dark</a><a href="example-lollipop-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-lollipop.md">reference</a></nav>
+      </article>
+      <article class="card" id="radar">
+        <a class="thumb" href="example-radar.html" aria-label="Radar chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/radar-dark.png">
+            <img src="thumbs/radar.png" alt="Radar chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Radar chart</h3>
+        <p>Comparing the shape of one to three profiles across a handful of attributes on the same 0-based scale</p>
+        <nav><a href="example-radar.html">light</a><a href="example-radar-dark.html">dark</a><a href="example-radar-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-radar.md">reference</a></nav>
+      </article></div></section><section id="f-part-to-whole"><header><h2>Part-to-whole</h2><p>Shares of a whole, alone or across groups.</p></header><div class="grid">
+      <article class="card" id="mosaic">
+        <a class="thumb" href="example-mosaic.html" aria-label="Mosaic plot, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/mosaic-dark.png">
+            <img src="thumbs/mosaic.png" alt="Mosaic plot example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Mosaic plot</h3>
+        <p>Showing how two categoric variables split one population, when both the size of each group and its mix matter</p>
+        <nav><a href="example-mosaic.html">light</a><a href="example-mosaic-dark.html">dark</a><a href="example-mosaic-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-mosaic.md">reference</a></nav>
+      </article>
+      <article class="card" id="percent-stacked-bar">
+        <a class="thumb" href="example-percent-stacked-bar.html" aria-label="Percent stacked bar chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/percent-stacked-bar-dark.png">
+            <img src="thumbs/percent-stacked-bar.png" alt="Percent stacked bar chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Percent stacked bar chart</h3>
+        <p>Comparing the mix (shares) across categories when the totals differ or don&#x27;t matter</p>
+        <nav><a href="example-percent-stacked-bar.html">light</a><a href="example-percent-stacked-bar-dark.html">dark</a><a href="example-percent-stacked-bar-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-percent-stacked-bar.md">reference</a></nav>
+      </article>
+      <article class="card" id="pie">
+        <a class="thumb" href="example-pie.html" aria-label="Pie chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/pie-dark.png">
+            <img src="thumbs/pie.png" alt="Pie chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Pie chart</h3>
+        <p>Two to four parts of one whole, when the share of the whole is the literal message</p>
+        <nav><a href="example-pie.html">light</a><a href="example-pie-dark.html">dark</a><a href="example-pie-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-pie.md">reference</a></nav>
+      </article>
+      <article class="card" id="stacked-bar">
+        <a class="thumb" href="example-stacked-bar.html" aria-label="Stacked bar chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/stacked-bar-dark.png">
+            <img src="thumbs/stacked-bar.png" alt="Stacked bar chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Stacked bar chart</h3>
+        <p>Showing totals across categories and what each total is made of, when the total is the headline</p>
+        <nav><a href="example-stacked-bar.html">light</a><a href="example-stacked-bar-dark.html">dark</a><a href="example-stacked-bar-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-stacked-bar.md">reference</a></nav>
+      </article></div></section><section id="f-evolution"><header><h2>Evolution</h2><p>Change over time.</p></header><div class="grid">
+      <article class="card" id="area">
+        <a class="thumb" href="example-area.html" aria-label="Area chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/area-dark.png">
+            <img src="thumbs/area.png" alt="Area chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Area chart</h3>
+        <p>One quantity over time where the volume or running total is the message</p>
+        <nav><a href="example-area.html">light</a><a href="example-area-dark.html">dark</a><a href="example-area-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-area.md">reference</a></nav>
+      </article>
+      <article class="card" id="line">
+        <a class="thumb" href="example-line.html" aria-label="Line chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/line-dark.png">
+            <img src="thumbs/line.png" alt="Line chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Line chart</h3>
+        <p>One numeric series changing over continuous time</p>
+        <nav><a href="example-line.html">light</a><a href="example-line-dark.html">dark</a><a href="example-line-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-line.md">reference</a></nav>
+      </article>
+      <article class="card" id="multi-line">
+        <a class="thumb" href="example-multi-line.html" aria-label="Multi-line chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/multi-line-dark.png">
+            <img src="thumbs/multi-line.png" alt="Multi-line chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Multi-line chart</h3>
+        <p>Comparing how two to five series change over the same period</p>
+        <nav><a href="example-multi-line.html">light</a><a href="example-multi-line-dark.html">dark</a><a href="example-multi-line-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-multi-line.md">reference</a></nav>
+      </article>
+      <article class="card" id="percent-stacked-area">
+        <a class="thumb" href="example-percent-stacked-area.html" aria-label="Percent stacked area chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/percent-stacked-area-dark.png">
+            <img src="thumbs/percent-stacked-area.png" alt="Percent stacked area chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Percent stacked area chart</h3>
+        <p>How the mix of a total shifts over time, when share matters more than size</p>
+        <nav><a href="example-percent-stacked-area.html">light</a><a href="example-percent-stacked-area-dark.html">dark</a><a href="example-percent-stacked-area-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-percent-stacked-area.md">reference</a></nav>
+      </article>
+      <article class="card" id="slope">
+        <a class="thumb" href="example-slope.html" aria-label="Slope chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/slope-dark.png">
+            <img src="thumbs/slope.png" alt="Slope chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Slope chart</h3>
+        <p>How each of several items changed between exactly two points in time (before/after, last year/this year)</p>
+        <nav><a href="example-slope.html">light</a><a href="example-slope-dark.html">dark</a><a href="example-slope-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-slope.md">reference</a></nav>
+      </article>
+      <article class="card" id="small-multiples">
+        <a class="thumb" href="example-small-multiples.html" aria-label="Small multiples, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/small-multiples-dark.png">
+            <img src="thumbs/small-multiples.png" alt="Small multiples example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Small multiples</h3>
+        <p>Comparing the trend of six or more series without a tangle of lines</p>
+        <nav><a href="example-small-multiples.html">light</a><a href="example-small-multiples-dark.html">dark</a><a href="example-small-multiples-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-small-multiples.md">reference</a></nav>
+      </article>
+      <article class="card" id="sparkline">
+        <a class="thumb" href="example-sparkline.html" aria-label="Sparkline table, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/sparkline-dark.png">
+            <img src="thumbs/sparkline.png" alt="Sparkline table example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Sparkline table</h3>
+        <p>A table of KPIs where each metric&#x27;s recent trend matters but exact history does not</p>
+        <nav><a href="example-sparkline.html">light</a><a href="example-sparkline-dark.html">dark</a><a href="example-sparkline-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-sparkline.md">reference</a></nav>
+      </article>
+      <article class="card" id="stacked-area">
+        <a class="thumb" href="example-stacked-area.html" aria-label="Stacked area chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/stacked-area-dark.png">
+            <img src="thumbs/stacked-area.png" alt="Stacked area chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Stacked area chart</h3>
+        <p>A total over time and the parts that make it up, when the total&#x27;s trajectory is the message</p>
+        <nav><a href="example-stacked-area.html">light</a><a href="example-stacked-area-dark.html">dark</a><a href="example-stacked-area-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-stacked-area.md">reference</a></nav>
+      </article>
+      <article class="card" id="streamgraph">
+        <a class="thumb" href="example-streamgraph.html" aria-label="Streamgraph, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/streamgraph-dark.png">
+            <img src="thumbs/streamgraph.png" alt="Streamgraph example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Streamgraph</h3>
+        <p>The rise and fall of many categories over a long period, read as an overview of rhythm and turnover</p>
+        <nav><a href="example-streamgraph.html">light</a><a href="example-streamgraph-dark.html">dark</a><a href="example-streamgraph-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-streamgraph.md">reference</a></nav>
+      </article></div></section><section id="f-hierarchy"><header><h2>Hierarchy</h2><p>Nested parts and the tree that holds them.</p></header><div class="grid">
+      <article class="card" id="dendrogram">
+        <a class="thumb" href="example-dendrogram.html" aria-label="Dendrogram, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/dendrogram-dark.png">
+            <img src="thumbs/dendrogram.png" alt="Dendrogram example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Dendrogram</h3>
+        <p>Showing which items cluster together and how tightly: segments, similar products, related cities</p>
+        <nav><a href="example-dendrogram.html">light</a><a href="example-dendrogram-dark.html">dark</a><a href="example-dendrogram-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-dendrogram.md">reference</a></nav>
+      </article>
+      <article class="card" id="icicle">
+        <a class="thumb" href="example-icicle.html" aria-label="Icicle chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/icicle-dark.png">
+            <img src="thumbs/icicle.png" alt="Icicle chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Icicle chart</h3>
+        <p>A hierarchy three or more levels deep where both the structure and each node&#x27;s share matter: budgets, org cost, file trees</p>
+        <nav><a href="example-icicle.html">light</a><a href="example-icicle-dark.html">dark</a><a href="example-icicle-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-icicle.md">reference</a></nav>
+      </article>
+      <article class="card" id="sunburst">
+        <a class="thumb" href="example-sunburst.html" aria-label="Sunburst, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/sunburst-dark.png">
+            <img src="thumbs/sunburst.png" alt="Sunburst example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Sunburst</h3>
+        <p>Showing how a whole breaks down through two or three levels when the top-level split is the headline</p>
+        <nav><a href="example-sunburst.html">light</a><a href="example-sunburst-dark.html">dark</a><a href="example-sunburst-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-sunburst.md">reference</a></nav>
+      </article>
+      <article class="card" id="treemap">
+        <a class="thumb" href="example-treemap.html" aria-label="Treemap, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/treemap-dark.png">
+            <img src="thumbs/treemap.png" alt="Treemap example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Treemap</h3>
+        <p>Part-to-whole across a two-level hierarchy with many leaves: spend by area and service, files by folder</p>
+        <nav><a href="example-treemap.html">light</a><a href="example-treemap-dark.html">dark</a><a href="example-treemap-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-treemap.md">reference</a></nav>
+      </article></div></section><section id="f-network"><header><h2>Network</h2><p>Entities and the connections between them.</p></header><div class="grid">
+      <article class="card" id="adjacency-matrix">
+        <a class="thumb" href="example-adjacency-matrix.html" aria-label="Adjacency matrix, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/adjacency-matrix-dark.png">
+            <img src="thumbs/adjacency-matrix.png" alt="Adjacency matrix example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Adjacency matrix</h3>
+        <p>Dense networks (15–80 nodes) where a node-link drawing would be a hairball: team communication, co-occurrence, trade</p>
+        <nav><a href="example-adjacency-matrix.html">light</a><a href="example-adjacency-matrix-dark.html">dark</a><a href="example-adjacency-matrix-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-adjacency-matrix.md">reference</a></nav>
+      </article>
+      <article class="card" id="arc-diagram">
+        <a class="thumb" href="example-arc-diagram.html" aria-label="Arc diagram, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/arc-diagram-dark.png">
+            <img src="thumbs/arc-diagram.png" alt="Arc diagram example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Arc diagram</h3>
+        <p>A small network (≤ ~25 nodes) where node order matters: groups, sequence, or spotting the one hub every arc returns to</p>
+        <nav><a href="example-arc-diagram.html">light</a><a href="example-arc-diagram-dark.html">dark</a><a href="example-arc-diagram-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-arc-diagram.md">reference</a></nav>
+      </article>
+      <article class="card" id="chord">
+        <a class="thumb" href="example-chord.html" aria-label="Chord diagram, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/chord-dark.png">
+            <img src="thumbs/chord.png" alt="Chord diagram example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Chord diagram</h3>
+        <p>Flows among a handful of groups (≤ 8) where both directions matter: transfers, migration, switching</p>
+        <nav><a href="example-chord.html">light</a><a href="example-chord-dark.html">dark</a><a href="example-chord-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-chord.md">reference</a></nav>
+      </article>
+      <article class="card" id="network">
+        <a class="thumb" href="example-network.html" aria-label="Network graph, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/network-dark.png">
+            <img src="thumbs/network.png" alt="Network graph example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Network graph</h3>
+        <p>Who connects to whom: communities, bridges and hubs in collaboration, referral or dependency data</p>
+        <nav><a href="example-network.html">light</a><a href="example-network-dark.html">dark</a><a href="example-network-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-network.md">reference</a></nav>
+      </article></div></section><section id="f-flow"><header><h2>Flow</h2><p>A quantity moving between stages.</p></header><div class="grid">
+      <article class="card" id="sankey">
+        <a class="thumb" href="example-sankey.html" aria-label="Sankey diagram, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/sankey-dark.png">
+            <img src="thumbs/sankey.png" alt="Sankey diagram example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Sankey diagram</h3>
+        <p>How a quantity splits and recombines through stages: funnels, budgets, energy, patient pathways</p>
+        <nav><a href="example-sankey.html">light</a><a href="example-sankey-dark.html">dark</a><a href="example-sankey-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-sankey.md">reference</a></nav>
+      </article></div></section><section id="f-map"><header><h2>Map</h2><p>Values in geographic space.</p></header><div class="grid">
+      <article class="card" id="bubble-map">
+        <a class="thumb" href="example-bubble-map.html" aria-label="Bubble map, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/bubble-map-dark.png">
+            <img src="thumbs/bubble-map.png" alt="Bubble map example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Bubble map</h3>
+        <p>Counts or totals at places (cities, sites, stores) where both location and magnitude matter</p>
+        <nav><a href="example-bubble-map.html">light</a><a href="example-bubble-map-dark.html">dark</a><a href="example-bubble-map-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-bubble-map.md">reference</a></nav>
+      </article>
+      <article class="card" id="cartogram">
+        <a class="thumb" href="example-cartogram.html" aria-label="Cartogram, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/cartogram-dark.png">
+            <img src="thumbs/cartogram.png" alt="Cartogram example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Cartogram</h3>
+        <p>State totals (people, customers, votes, dollars) where land area would otherwise mislead</p>
+        <nav><a href="example-cartogram.html">light</a><a href="example-cartogram-dark.html">dark</a><a href="example-cartogram-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-cartogram.md">reference</a></nav>
+      </article>
+      <article class="card" id="choropleth">
+        <a class="thumb" href="example-choropleth.html" aria-label="Choropleth map, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/choropleth-dark.png">
+            <img src="thumbs/choropleth.png" alt="Choropleth map example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Choropleth map</h3>
+        <p>The geographic pattern of a rate (per capita, per area, a percentage) across US states</p>
+        <nav><a href="example-choropleth.html">light</a><a href="example-choropleth-dark.html">dark</a><a href="example-choropleth-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-choropleth.md">reference</a></nav>
+      </article>
+      <article class="card" id="connection-map">
+        <a class="thumb" href="example-connection-map.html" aria-label="Connection map, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/connection-map-dark.png">
+            <img src="thumbs/connection-map.png" alt="Connection map example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Connection map</h3>
+        <p>Routes, shipments or migrations between places, where the geography of the links is the message</p>
+        <nav><a href="example-connection-map.html">light</a><a href="example-connection-map-dark.html">dark</a><a href="example-connection-map-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-connection-map.md">reference</a></nav>
+      </article>
+      <article class="card" id="hexbin-map">
+        <a class="thumb" href="example-hexbin-map.html" aria-label="Hexbin map, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/hexbin-map-dark.png">
+            <img src="thumbs/hexbin-map.png" alt="Hexbin map example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Hexbin map</h3>
+        <p>A state-level rate where small states matter as much as big ones (DC, RI, DE stay visible)</p>
+        <nav><a href="example-hexbin-map.html">light</a><a href="example-hexbin-map-dark.html">dark</a><a href="example-hexbin-map-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-hexbin-map.md">reference</a></nav>
+      </article></div></section><section id="f-process"><header><h2>Process</h2><p>Stages and schedules.</p></header><div class="grid">
+      <article class="card" id="funnel">
+        <a class="thumb" href="example-funnel.html" aria-label="Funnel chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/funnel-dark.png">
+            <img src="thumbs/funnel.png" alt="Funnel chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Funnel chart</h3>
+        <p>How many people or items survive each stage of an ordered process, and where most are lost</p>
+        <nav><a href="example-funnel.html">light</a><a href="example-funnel-dark.html">dark</a><a href="example-funnel-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-funnel.md">reference</a></nav>
+      </article>
+      <article class="card" id="gantt">
+        <a class="thumb" href="example-gantt.html" aria-label="Gantt chart, light example">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/gantt-dark.png">
+            <img src="thumbs/gantt.png" alt="Gantt chart example" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Gantt chart</h3>
+        <p>A schedule: when each task starts and ends, what depends on what, and where today falls</p>
+        <nav><a href="example-gantt.html">light</a><a href="example-gantt-dark.html">dark</a><a href="example-gantt-full.html">full</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/type-gantt.md">reference</a></nav>
+      </article></div></section>
+    <footer>Chart Design · MIT · <a href="https://github.com/ericbernhard/chart-design">github.com/ericbernhard/chart-design</a> · all example data is illustrative</footer>
+  </main>
+</body>
+</html>

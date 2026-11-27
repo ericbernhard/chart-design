@@ -1,0 +1,53 @@
+{
+  "type": "radar",
+  "title": "Our plan wins on price and support but trails the incumbent on integrations",
+  "subtitle": "Buyer-panel scores out of 10 on six evaluation criteria, average of 40 evaluators.",
+  "source": "Illustrative data",
+  "units": "score out of 10",
+  "data": [
+    {
+      "plan": "Incumbent",
+      "Price": 5.1,
+      "Support": 6.0,
+      "Ease of setup": 6.8,
+      "Reporting": 7.2,
+      "Integrations": 8.6,
+      "Content library": 7.4
+    },
+    {
+      "plan": "Our plan",
+      "Price": 8.4,
+      "Support": 8.9,
+      "Ease of setup": 7.6,
+      "Reporting": 6.9,
+      "Integrations": 5.2,
+      "Content library": 7.8
+    }
+  ],
+  "encoding": {
+    "series": "plan",
+    "axes": [
+      "Price",
+      "Support",
+      "Integrations",
+      "Reporting",
+      "Ease of setup",
+      "Content library"
+    ]
+  },
+  "focus": [
+    "Our plan"
+  ],
+  "options": {
+    "max": 10
+  },
+  "annotations": [
+    {
+      "target": "Our plan|Integrations",
+      "text": "Only 6 native connectors against the incumbent's 21",
+      "dx": 210,
+      "dy": -6,
+      "width": 170
+    }
+  ]
+}

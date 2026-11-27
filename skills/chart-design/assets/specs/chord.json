@@ -1,0 +1,31 @@
+{
+  "type": "chord",
+  "title": "Most ICU transfers go to step-down, not straight to the ward",
+  "subtitle": "Patient transfers between five hospital units in October. Ribbons take the color of the unit they leave.",
+  "source": "Illustrative data",
+  "units": "transfers per month",
+  "period": "October 2026",
+  "data": {
+    "nodes": [
+      {"id": "ED", "label": "Emergency"},
+      {"id": "ICU", "label": "ICU"},
+      {"id": "SD", "label": "Step-down"},
+      {"id": "MS", "label": "Med-surg ward"},
+      {"id": "OR", "label": "Surgery"}
+    ],
+    "links": [
+      {"source": "ED", "target": "ICU", "value": 120}, {"source": "ED", "target": "OR", "value": 90},
+      {"source": "ED", "target": "MS", "value": 310}, {"source": "ED", "target": "SD", "value": 40},
+      {"source": "ICU", "target": "SD", "value": 140}, {"source": "ICU", "target": "MS", "value": 35},
+      {"source": "ICU", "target": "OR", "value": 20},
+      {"source": "OR", "target": "ICU", "value": 60}, {"source": "OR", "target": "SD", "value": 70},
+      {"source": "OR", "target": "MS", "value": 150},
+      {"source": "SD", "target": "MS", "value": 160}, {"source": "SD", "target": "ICU", "value": 25},
+      {"source": "MS", "target": "ICU", "value": 30}, {"source": "MS", "target": "SD", "value": 20},
+      {"source": "MS", "target": "OR", "value": 25}
+    ]
+  },
+  "format": "int",
+  "focus": ["ICU → SD"],
+  "annotations": [{"target": "ICU → SD", "text": "Twelve step-down beds opened in March, so ICU patients leave a day sooner", "dy": -60, "width": 200}]
+}
