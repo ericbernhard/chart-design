@@ -1,56 +1,82 @@
 {
   "type": "area",
-  "title": "Storage held quadrupled since 2024, most of it after video upload shipped",
-  "subtitle": "Total customer data stored at month end, January 2024 to June 2026.",
+  "title": "Bookings reached $11.2M by November, 6% ahead of plan",
+  "subtitle": "Cumulative new ARR booked this fiscal year, January to November 2026.",
   "source": "Illustrative data",
-  "units": "terabytes",
+  "units": "US dollars of annual recurring revenue",
   "data": [
-    {"month": "2024-01", "tb": 38},
-    {"month": "2024-02", "tb": 40},
-    {"month": "2024-03", "tb": 41},
-    {"month": "2024-04", "tb": 43},
-    {"month": "2024-05", "tb": 44},
-    {"month": "2024-06", "tb": 46},
-    {"month": "2024-07", "tb": 47},
-    {"month": "2024-08", "tb": 49},
-    {"month": "2024-09", "tb": 50},
-    {"month": "2024-10", "tb": 52},
-    {"month": "2024-11", "tb": 54},
-    {"month": "2024-12", "tb": 55},
-    {"month": "2025-01", "tb": 57},
-    {"month": "2025-02", "tb": 59},
-    {"month": "2025-03", "tb": 61},
-    {"month": "2025-04", "tb": 64},
-    {"month": "2025-05", "tb": 66},
-    {"month": "2025-06", "tb": 70},
-    {"month": "2025-07", "tb": 79},
-    {"month": "2025-08", "tb": 90},
-    {"month": "2025-09", "tb": 99},
-    {"month": "2025-10", "tb": 107},
-    {"month": "2025-11", "tb": 114},
-    {"month": "2025-12", "tb": 121},
-    {"month": "2026-01", "tb": 127},
-    {"month": "2026-02", "tb": 133},
-    {"month": "2026-03", "tb": 138},
-    {"month": "2026-04", "tb": 142},
-    {"month": "2026-05", "tb": 147},
-    {"month": "2026-06", "tb": 151}
+    {
+      "month": "2026-01",
+      "booked": 560000
+    },
+    {
+      "month": "2026-02",
+      "booked": 1280000
+    },
+    {
+      "month": "2026-03",
+      "booked": 2590000
+    },
+    {
+      "month": "2026-04",
+      "booked": 3240000
+    },
+    {
+      "month": "2026-05",
+      "booked": 4070000
+    },
+    {
+      "month": "2026-06",
+      "booked": 5680000
+    },
+    {
+      "month": "2026-07",
+      "booked": 6370000
+    },
+    {
+      "month": "2026-08",
+      "booked": 7150000
+    },
+    {
+      "month": "2026-09",
+      "booked": 8690000
+    },
+    {
+      "month": "2026-10",
+      "booked": 9700000
+    },
+    {
+      "month": "2026-11",
+      "booked": 11200000
+    }
   ],
   "encoding": {
     "x": "month",
-    "y": "tb"
+    "y": "booked"
+  },
+  "format": {
+    "kind": "si",
+    "prefix": "$",
+    "precision": 1
   },
   "options": {
-    "series_label": "Storage held, TB",
-    "value_title": "Terabytes"
+    "series_label": "Booked, fiscal year to date",
+    "value_title": "New ARR booked"
   },
   "annotations": [
     {
-      "target": "2025-07",
-      "text": "Video upload launched in July; growth went from 2.5 TB to 8.5 TB a month",
-      "dx": -24,
-      "dy": -70,
-      "width": 220
+      "target": "2026-11",
+      "text": "Plan to date is $10.6M; $0.8M in December reaches the $12.0M plan for the year",
+      "dx": -290,
+      "dy": -10,
+      "width": 240
+    },
+    {
+      "target": "2026-06",
+      "text": "The last month of each quarter booked about twice a normal month",
+      "dx": -60,
+      "dy": -90,
+      "width": 200
     }
   ]
 }

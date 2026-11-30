@@ -11,13 +11,13 @@
 ```json
 {
   "type": "small-multiples",
-  "title": "Trial conversion rose in every channel except paid social",
+  "title": "International bookings more than doubled while the US regions grew 11%",
   "source": "Illustrative data",
-  "data": [{"month": "2025-01", "channel": "Paid social", "conversion": 0.114},
-           {"month": "2025-01", "channel": "Referral", "conversion": 0.216}],
-  "encoding": {"x": "month", "y": "conversion", "series": "channel"},
-  "focus": ["Paid social"],
-  "format": "pct"
+  "data": [{"month": "2025-01", "region": "International", "booked": 29000},
+           {"month": "2025-01", "region": "West", "booked": 171000}],
+  "encoding": {"x": "month", "y": "booked", "series": "region"},
+  "focus": ["International"],
+  "format": {"kind": "si", "prefix": "$", "precision": 1}
 }
 ```
 

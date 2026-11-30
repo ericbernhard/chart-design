@@ -11,12 +11,14 @@
 ```json
 {
   "type": "sunburst",
-  "title": "Two in five support tickets are about billing",
+  "title": "One webinar series brought in more leads than all of paid social",
   "source": "Illustrative data",
-  "data": {"name": "All tickets", "children": [
-    {"name": "Billing", "children": [{"name": "Refunds", "value": 1840}, {"name": "Invoices", "value": 1210}]},
-    {"name": "Other", "value": 690}]},
-  "focus": ["Billing / Refunds"]
+  "data": {"name": "All leads", "children": [
+    {"name": "Webinars", "children": [{"name": "AI playbook", "value": 1950}]},
+    {"name": "Paid search", "children": [{"name": "Category", "value": 2300}]}]},
+  "focus": ["Webinars / AI playbook"],
+  "format": "si",
+  "options": {"sort": "none"}
 }
 ```
 

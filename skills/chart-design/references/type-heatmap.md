@@ -11,12 +11,12 @@
 ```json
 {
   "type": "heatmap",
-  "title": "Exports adoption quadrupled after the March redesign",
+  "title": "Customers who signed up after the April onboarding change stay active longer",
   "source": "Illustrative data",
-  "data": [{"feature": "Exports", "month": "Jan", "adoption": 13}, {"feature": "Exports", "month": "Dec", "adoption": 52}],
-  "encoding": {"x": "month", "y": "feature", "value": "adoption"},
-  "focus": ["Exports"],
-  "options": {"sort_rows": "value", "sort_cols": "none"}
+  "data": [{"cohort": "Apr 2026", "month": "M1", "active": 96}, {"cohort": "Jan 2026", "month": "M1", "active": 93}],
+  "encoding": {"x": "month", "y": "cohort", "value": "active"},
+  "focus": ["Apr 2026"],
+  "options": {"sort_rows": "none", "sort_cols": "none", "key_title": "% of accounts active", "callout_space": 220}
 }
 ```
 

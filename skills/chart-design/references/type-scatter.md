@@ -1,6 +1,6 @@
 # Scatter plot
 
-**Best for:** whether two numeric variables move together (training hours and retention, price and churn), how strongly, and which observations break the pattern.
+**Best for:** whether two numeric variables move together (campaign spend and pipeline, price and churn), how strongly, and which observations break the pattern.
 
 **Decision-tree route:** NUMERIC → two numeric variables, not ordered, few points → *Scatter plot*.
 **Encoding:** position × position (Cleveland rank 1 on both axes).
@@ -11,12 +11,12 @@
 ```json
 {
   "type": "scatter",
-  "title": "Clinics that train more keep more of their staff",
+  "title": "Pipeline rises with campaign spend, except at the two national trade shows",
   "source": "Illustrative data",
-  "data": [{"clinic": "Lakeside", "training_hours": 17.2, "retention": 0.71}, {"clinic": "Harbor", "training_hours": 3.1, "retention": 0.84}],
-  "encoding": {"x": "training_hours", "y": "retention", "label": "clinic"},
-  "focus": ["Lakeside"],
-  "options": {"trend": true, "y_format": "pct", "label_points": ["Harbor"]}
+  "data": [{"campaign": "Trade show: National A", "spend_k": 118.0, "pipeline_k": 310}, {"campaign": "Webinar 01", "spend_k": 13.2, "pipeline_k": 192}],
+  "encoding": {"x": "spend_k", "y": "pipeline_k", "label": "campaign"},
+  "focus": ["Trade show: National A", "Trade show: National B"],
+  "options": {"x_title": "Campaign spend", "y_title": "Pipeline created", "x_format": {"kind": "int", "prefix": "$", "suffix": "k"}, "y_format": {"kind": "int", "prefix": "$", "suffix": "k"}, "trend": true}
 }
 ```
 

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Render-time lint with real font metrics (Playwright/Chromium).
 
-  python3 scripts/lint-render.py [example.html ...]   # default: every light + dark example
+  python3 scripts/lint-render.py [file.html ...]   # default: every example, dashboard and metric page
 
-For each chart, measures every <text> with the browser's layout and fails on:
+For each chart (every panel on a dashboard), measures every <text> with the browser's layout and fails on:
   - text outside the SVG viewBox
   - two text elements overlapping (intersection > 12% of the smaller box)
 Runs with the network blocked, so it measures the system-font fallback: the
@@ -18,8 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "skills" / "chart-design" / "assets"
 
 JS = """
-() => {
-  const svg = document.querySelector('svg[data-chart-type]');
+() => [...document.querySelectorAll('svg[data-chart-type]')].map(svg => {
   const vb = svg.viewBox.baseVal;
   const out = [];
   for (const t of svg.querySelectorAll('text')) {
@@ -38,7 +37,19 @@ JS = """
               rotated: Math.abs(inv.b) > 1e-6});
   }
   return {W: vb.width, H: vb.height, texts: out};
-}
+})
+"""
+
+# Dashboard KPI tiles are HTML: fail when a tile's text is wider than its tile (clipped or spilling).
+TILES_JS = """
+() => [...document.querySelectorAll('.kpi')].flatMap(t => {
+  const box = t.getBoundingClientRect();
+  return [...t.querySelectorAll('p')].filter(p => {
+    const r = document.createRange(); r.selectNodeContents(p);
+    const b = r.getBoundingClientRect();
+    return b.right > box.right - 1 || b.left < box.left + 1;
+  }).map(p => p.textContent.trim().slice(0, 40));
+})
 """
 
 
@@ -74,7 +85,17 @@ def overlaps(a, b) -> bool:
 
 def lint(page, path: Path) -> list[str]:
     page.goto(path.resolve().as_uri(), wait_until="load")
-    data = page.evaluate(JS)
+    charts = page.evaluate(JS)
+    errs = [f"KPI tile text {t!r} overflows its tile" for t in page.evaluate(TILES_JS)]
+    if not charts and not page.query_selector(".kpi"):
+        return ["no chart <svg data-chart-type> or KPI tile found"]
+    for k, data in enumerate(charts, 1):
+        pre = "" if len(charts) == 1 else f"panel {k}: "
+        errs += [pre + e for e in _lint_chart(data)]
+    return errs
+
+
+def _lint_chart(data) -> list[str]:
     errs = []
     W, H, texts = data["W"], data["H"], data["texts"]
     for t in texts:
@@ -92,7 +113,9 @@ def main(argv=None) -> int:
     from playwright.sync_api import sync_playwright
 
     args = sys.argv[1:] if argv is None else argv
-    paths = [Path(a) for a in args] or sorted(p for p in ASSETS.glob("example-*.html") if not p.stem.endswith("-full"))
+    paths = [Path(a) for a in args] or sorted(
+        [p for p in ASSETS.glob("example-*.html") if not p.stem.endswith("-full")]
+        + list(ASSETS.glob("dashboard-*.html")) + list((ASSETS / "metrics").glob("*.html")))
     bad = 0
     with sync_playwright() as p:
         browser = p.chromium.launch()

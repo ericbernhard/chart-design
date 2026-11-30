@@ -8,7 +8,7 @@
 source (URL / skill / folder / pasted tokens)
   → [1] read or fetch the source
   → [2] extract colors and font families
-  → [3] map them to roles: paper, paper-2, ink, muted, soft, rule, rule-solid, accent, accent-tint, link
+  → [3] map them to roles: paper, paper-2, ink, muted, soft, rule, rule-solid, accent, accent-tint, link, positive, negative
   → [4] derive the dark skin and the series palette
   → [5] propose the style-guide.md diff; write it on approval
   → [6] python3 scripts/verify_palette.py   (fix and repeat until it passes)
@@ -53,13 +53,14 @@ Read `*.css`, `*.scss`, `tokens*.json`, `tailwind.config.*` and Markdown token t
 
 | Role | Take | Then check |
 |---|---|---|
-| `paper` | Page background | Off-white beats pure `#fff` for charts; keep the brand's if it's white |
+| `paper` | Page background | Keep the brand's; white is fine |
 | `paper-2` | Card or surface color | A visible step from `paper` |
 | `ink` | Body or heading text | ≥ 4.5:1 on paper and paper-2 |
 | `muted` | Secondary text | ≥ 4.5:1 (it labels ticks) |
 | `soft` | Tertiary text, captions | ≥ 4.5:1; darken until it passes |
 | `accent` | The brand's primary action color | ≥ 4.5:1 as text. If the raw brand color fails, darken it in the same hue and note the change |
-| `link` | Link color | ≥ 4.5:1; distinct from accent |
+| `link` | Link color; also draws targets and reference lines | ≥ 4.5:1; distinct from accent |
+| `positive`, `negative` | The brand's success and error colors (a green and a red) | ≥ 4.5:1 as text on paper and paper-2: they set KPI changes |
 | `rule`, `rule-solid` | `ink` at 0.10 alpha; a mid grey | Decorative, no minimum |
 | `series-1…6` | Brand secondary colors if they are ≥ 3:1 and CVD-separable; otherwise keep the shipped series | `verify_palette.py` |
 | `seq`, `seq-alt`, `div` | Keep the shipped ramps unless the brand defines data ramps | Strongest stop ≥ 3:1 |
@@ -67,7 +68,7 @@ Read `*.css`, `*.scss`, `tokens*.json`, `tailwind.config.*` and Markdown token t
 
 **Dark skin:** flip paper and ink, lighten accent and series in the same hues until each clears its threshold on the dark paper; ramps run from near-paper to bright.
 
-**Fonts:** if the brand's faces are on Google Fonts, extend the `GOOGLE_FONTS_LINK` constant in `scripts/chartkit/theme.py` to load them; otherwise set `Font source: system` and name the installed families first in each stack.
+**Fonts:** the page loads one Google Fonts stylesheet for the known web families the font tokens name (`WEB_FAMILIES` in `scripts/chartkit/theme.py`: Inter, Newsreader, IBM Plex Mono). If the brand's faces are other Google Fonts, add them to `WEB_FAMILIES`; otherwise set `Font source: system` and name the installed families first in each stack.
 
 ## After writing
 

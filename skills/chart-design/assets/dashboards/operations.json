@@ -1,0 +1,418 @@
+{
+ "title": "NRR reached 112% in Q3, up 5 points on a year ago, while churn fell",
+ "subtitle": "Customer and operations health for Q3 2026 (July to September) against Q3 2025.",
+ "eyebrow": "Operations dashboard · Q3 2026",
+ "source": "Illustrative data",
+ "period": "Q3 2026",
+ "kpis": [
+  {
+   "label": "Net revenue retention",
+   "value": 1.12,
+   "format": {
+    "kind": "pct",
+    "precision": 0
+   },
+   "headline": true,
+   "compare": {
+    "value": 1.068,
+    "as": "pts",
+    "label": "vs Q3 2025"
+   },
+   "good": "up",
+   "spark": [
+    1.061,
+    1.068,
+    1.079,
+    1.092,
+    1.106,
+    1.12
+   ],
+   "note": "Trailing 12 months, last six quarters"
+  },
+  {
+   "label": "Gross revenue retention",
+   "value": 0.915,
+   "format": {
+    "kind": "pct",
+    "precision": 1
+   },
+   "compare": {
+    "value": 0.902,
+    "as": "pts",
+    "label": "vs Q3 2025"
+   },
+   "good": "up"
+  },
+  {
+   "label": "Monthly logo churn",
+   "value": 0.011,
+   "format": {
+    "kind": "pct",
+    "precision": 1
+   },
+   "compare": {
+    "value": 0.014,
+    "as": "pts",
+    "label": "vs Q3 2025"
+   },
+   "good": "down"
+  },
+  {
+   "label": "Median first response",
+   "value": 3.4,
+   "format": {
+    "kind": "fixed1",
+    "suffix": " h"
+   },
+   "compare": {
+    "value": 4.1,
+    "as": "abs",
+    "label": "vs Q3 2025"
+   },
+   "good": "down"
+  },
+  {
+   "label": "Days sales outstanding",
+   "value": 41,
+   "format": {
+    "kind": "int",
+    "suffix": " days"
+   },
+   "compare": {
+    "value": 46,
+    "as": "abs",
+    "label": "vs Q3 2025"
+   },
+   "good": "down"
+  }
+ ],
+ "panels": [
+  {
+   "span": 2,
+   "spec": {
+    "type": "grouped-bar",
+    "title": "Expansion did the work: up 3 points in a year while losses held near 6%",
+    "subtitle": "Trailing-12-month expansion and losses (churn plus contraction) as a share of starting ARR, at each quarter end. NRR = 100% + expansion - losses.",
+    "source": "Illustrative data",
+    "units": "% of starting ARR",
+    "data": [
+     {
+      "quarter": "Q4 2025",
+      "part": "Expansion",
+      "share": 0.151
+     },
+     {
+      "quarter": "Q4 2025",
+      "part": "Churn and contraction",
+      "share": 0.072
+     },
+     {
+      "quarter": "Q1 2026",
+      "part": "Expansion",
+      "share": 0.159
+     },
+     {
+      "quarter": "Q1 2026",
+      "part": "Churn and contraction",
+      "share": 0.067
+     },
+     {
+      "quarter": "Q2 2026",
+      "part": "Expansion",
+      "share": 0.168
+     },
+     {
+      "quarter": "Q2 2026",
+      "part": "Churn and contraction",
+      "share": 0.062
+     },
+     {
+      "quarter": "Q3 2026",
+      "part": "Expansion",
+      "share": 0.182
+     },
+     {
+      "quarter": "Q3 2026",
+      "part": "Churn and contraction",
+      "share": 0.062
+     }
+    ],
+    "encoding": {
+     "x": "quarter",
+     "series": "part",
+     "y": "share"
+    },
+    "focus": [
+     "Expansion"
+    ],
+    "format": {
+     "kind": "pct",
+     "precision": 1
+    },
+    "options": {
+     "value_title": "Share of starting ARR",
+     "sort": "none"
+    }
+   }
+  },
+  {
+   "spec": {
+    "type": "heatmap",
+    "title": "December's cohort is the one losing customers faster",
+    "subtitle": "Share of each signup cohort still a customer, by months since signup.",
+    "source": "Illustrative data",
+    "units": "% of cohort",
+    "data": [
+     {
+      "cohort": "Oct 2025",
+      "month": "M0",
+      "retained": 100
+     },
+     {
+      "cohort": "Oct 2025",
+      "month": "M1",
+      "retained": 96
+     },
+     {
+      "cohort": "Oct 2025",
+      "month": "M2",
+      "retained": 94
+     },
+     {
+      "cohort": "Oct 2025",
+      "month": "M3",
+      "retained": 93
+     },
+     {
+      "cohort": "Oct 2025",
+      "month": "M4",
+      "retained": 92
+     },
+     {
+      "cohort": "Oct 2025",
+      "month": "M5",
+      "retained": 91
+     },
+     {
+      "cohort": "Oct 2025",
+      "month": "M6",
+      "retained": 90
+     },
+     {
+      "cohort": "Nov 2025",
+      "month": "M0",
+      "retained": 100
+     },
+     {
+      "cohort": "Nov 2025",
+      "month": "M1",
+      "retained": 97
+     },
+     {
+      "cohort": "Nov 2025",
+      "month": "M2",
+      "retained": 95
+     },
+     {
+      "cohort": "Nov 2025",
+      "month": "M3",
+      "retained": 94
+     },
+     {
+      "cohort": "Nov 2025",
+      "month": "M4",
+      "retained": 93
+     },
+     {
+      "cohort": "Nov 2025",
+      "month": "M5",
+      "retained": 92
+     },
+     {
+      "cohort": "Nov 2025",
+      "month": "M6",
+      "retained": 91
+     },
+     {
+      "cohort": "Dec 2025",
+      "month": "M0",
+      "retained": 100
+     },
+     {
+      "cohort": "Dec 2025",
+      "month": "M1",
+      "retained": 95
+     },
+     {
+      "cohort": "Dec 2025",
+      "month": "M2",
+      "retained": 93
+     },
+     {
+      "cohort": "Dec 2025",
+      "month": "M3",
+      "retained": 91
+     },
+     {
+      "cohort": "Dec 2025",
+      "month": "M4",
+      "retained": 90
+     },
+     {
+      "cohort": "Dec 2025",
+      "month": "M5",
+      "retained": 89
+     },
+     {
+      "cohort": "Dec 2025",
+      "month": "M6",
+      "retained": 88
+     },
+     {
+      "cohort": "Jan 2026",
+      "month": "M0",
+      "retained": 100
+     },
+     {
+      "cohort": "Jan 2026",
+      "month": "M1",
+      "retained": 97
+     },
+     {
+      "cohort": "Jan 2026",
+      "month": "M2",
+      "retained": 96
+     },
+     {
+      "cohort": "Jan 2026",
+      "month": "M3",
+      "retained": 95
+     },
+     {
+      "cohort": "Jan 2026",
+      "month": "M4",
+      "retained": 94
+     },
+     {
+      "cohort": "Jan 2026",
+      "month": "M5",
+      "retained": 93
+     },
+     {
+      "cohort": "Feb 2026",
+      "month": "M0",
+      "retained": 100
+     },
+     {
+      "cohort": "Feb 2026",
+      "month": "M1",
+      "retained": 98
+     },
+     {
+      "cohort": "Feb 2026",
+      "month": "M2",
+      "retained": 97
+     },
+     {
+      "cohort": "Feb 2026",
+      "month": "M3",
+      "retained": 96
+     },
+     {
+      "cohort": "Feb 2026",
+      "month": "M4",
+      "retained": 95
+     },
+     {
+      "cohort": "Mar 2026",
+      "month": "M0",
+      "retained": 100
+     },
+     {
+      "cohort": "Mar 2026",
+      "month": "M1",
+      "retained": 98
+     },
+     {
+      "cohort": "Mar 2026",
+      "month": "M2",
+      "retained": 97
+     },
+     {
+      "cohort": "Mar 2026",
+      "month": "M3",
+      "retained": 96
+     }
+    ],
+    "encoding": {
+     "x": "month",
+     "y": "cohort",
+     "value": "retained"
+    },
+    "focus": [
+     "Dec 2025"
+    ],
+    "options": {
+     "sort_rows": "none",
+     "sort_cols": "none",
+     "key_title": "% retained",
+     "domain": [
+      80,
+      100
+     ]
+    }
+   }
+  },
+  {
+   "spec": {
+    "type": "lollipop",
+    "title": "Billing tickets wait the longest for a first reply",
+    "subtitle": "Median hours to first response by queue, Q3 2026.",
+    "source": "Illustrative data",
+    "units": "business hours",
+    "period": "Q3 2026",
+    "data": [
+     {
+      "queue": "Billing",
+      "hours": 6.8
+     },
+     {
+      "queue": "Integrations",
+      "hours": 5.2
+     },
+     {
+      "queue": "Data exports",
+      "hours": 4.1
+     },
+     {
+      "queue": "Admin & SSO",
+      "hours": 3.6
+     },
+     {
+      "queue": "Reporting",
+      "hours": 2.9
+     },
+     {
+      "queue": "General",
+      "hours": 2.4
+     },
+     {
+      "queue": "Onboarding",
+      "hours": 1.8
+     }
+    ],
+    "encoding": {
+     "x": "queue",
+     "y": "hours"
+    },
+    "focus": [
+     "Billing"
+    ],
+    "format": "fixed1",
+    "options": {
+     "value_title": "Median hours to first reply"
+    }
+   }
+  }
+ ]
+}

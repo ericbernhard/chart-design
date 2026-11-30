@@ -1,6 +1,6 @@
 # PCA biplot
 
-**Best for:** showing which observations are alike across 4–10 numeric variables, and which variables drive the difference, for a technical audience: clinics across compliance measures, accounts across usage metrics.
+**Best for:** showing which observations are alike across 4–10 numeric variables, and which variables drive the difference, for a technical audience: accounts across usage metrics, reps across scorecard measures.
 
 **Decision-tree route:** NUMERIC → more than three numeric variables, not ordered → *PCA*.
 **Encoding:** position on the first two principal components (equal pixels per unit on both axes); arrows show each variable's loading.
@@ -19,11 +19,12 @@ Use it when the audience knows what a principal component is (analysts, data sci
 ```json
 {
   "type": "pca",
-  "title": "Engagement explains most of how clinics differ, and Lakeside is the outlier",
+  "title": "Usage separates the three segments, and one SMB account already works like Enterprise",
   "source": "Illustrative data",
-  "data": [{"clinic": "Lakeside", "type": "Urgent care", "Staff": 44, "Training completion": 49.5, "Logins per user": 1.6}],
-  "encoding": {"label": "clinic", "group": "type", "columns": ["Staff", "Training completion", "Logins per user"]},
-  "focus": ["Lakeside"]
+  "data": [{"account": "Acct 2078", "segment": "SMB", "Seats": 22, "Integrations": 5, "API calls (k/day)": 21.0, "Features used": 15, "Logins per user": 3.1, "Tickets per 10 seats": 0.9}, {"account": "Acct 2013", "segment": "SMB", "Seats": 13, "Integrations": 1, "API calls (k/day)": 0.2, "Features used": 6, "Logins per user": 3.7, "Tickets per 10 seats": 1.9}],
+  "encoding": {"label": "account", "group": "segment", "columns": ["Seats", "Integrations", "API calls (k/day)", "Features used", "Logins per user", "Tickets per 10 seats"]},
+  "focus": ["Acct 2078"],
+  "options": {"pc_format": "fixed1"}
 }
 ```
 
@@ -37,7 +38,7 @@ Data is wide: one row per observation (at least 10; 30–60 is typical), one col
 
 | Option | Default | Effect |
 |---|---|---|
-| `loadings` | `true` | Draw variable arrows (`link` color) from the origin |
+| `loadings` | `true` | Draw variable arrows (`ink` color, so they never share a hue with a group) from the origin |
 | `pc_format` | auto | Number format for the component ticks |
 
 `focus` takes an observation label (that point turns `accent`, r=5.5, and is labelled) or a group name (that group `accent`, the rest `muted`).

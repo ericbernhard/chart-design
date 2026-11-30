@@ -1,0 +1,28 @@
+{
+  "type": "bar",
+  "eyebrow": "Operations · Gross revenue retention",
+  "title": "Revenue losses jumped in July and stayed higher, pulling GRR down to 89%",
+  "subtitle": "Churn plus contraction each month as a share of ARR on Dec 1, 2025 ($33.0M), Dec 2025 to Nov 2026. The 12 months sum to 10.9%, so GRR = 100% - 10.9% = 89%.",
+  "source": "Illustrative data",
+  "units": "% of starting ARR lost",
+  "period": "Dec 2025 - Nov 2026",
+  "data": [
+    {"month": "Dec", "lost": 0.007},
+    {"month": "Jan", "lost": 0.0072},
+    {"month": "Feb", "lost": 0.007},
+    {"month": "Mar", "lost": 0.0074},
+    {"month": "Apr", "lost": 0.0076},
+    {"month": "May", "lost": 0.0078},
+    {"month": "Jun", "lost": 0.008},
+    {"month": "Jul", "lost": 0.0145},
+    {"month": "Aug", "lost": 0.011},
+    {"month": "Sep", "lost": 0.0098},
+    {"month": "Oct", "lost": 0.0105},
+    {"month": "Nov", "lost": 0.0112}
+  ],
+  "encoding": {"x": "month", "y": "lost"},
+  "focus": ["Jul"],
+  "annotations": [{"target": "Jul", "text": "Legacy plan price rise took effect", "dx": 40, "dy": 34, "width": 200}],
+  "options": {"sort": "none", "orientation": "vertical", "value_title": "ARR lost"},
+  "format": {"kind": "pct", "precision": 1}
+}

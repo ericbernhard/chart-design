@@ -1,36 +1,146 @@
 {
   "type": "dendrogram",
-  "title": "Seattle's climate clusters with Chicago and Boston, not San Francisco",
-  "subtitle": "Average-linkage clustering on January and July temperature, yearly rain and sunny days (standardized).",
+  "title": "Enterprise account ENT-04 uses the product like a light SMB account",
+  "subtitle": "Customer accounts clustered on five product-usage measures, average of August to October 2026.",
   "source": "Illustrative data",
   "data": [
-    {"city": "Seattle", "jan_f": 42, "jul_f": 66, "precip_in": 39, "sunny_days": 152},
-    {"city": "Portland", "jan_f": 41, "jul_f": 69, "precip_in": 43, "sunny_days": 144},
-    {"city": "San Francisco", "jan_f": 51, "jul_f": 63, "precip_in": 23, "sunny_days": 260},
-    {"city": "Los Angeles", "jan_f": 58, "jul_f": 74, "precip_in": 14, "sunny_days": 284},
-    {"city": "San Diego", "jan_f": 58, "jul_f": 72, "precip_in": 10, "sunny_days": 266},
-    {"city": "Phoenix", "jan_f": 56, "jul_f": 95, "precip_in": 8, "sunny_days": 299},
-    {"city": "Las Vegas", "jan_f": 49, "jul_f": 92, "precip_in": 4, "sunny_days": 294},
-    {"city": "Miami", "jan_f": 68, "jul_f": 84, "precip_in": 62, "sunny_days": 248},
-    {"city": "Houston", "jan_f": 54, "jul_f": 85, "precip_in": 50, "sunny_days": 204},
-    {"city": "New Orleans", "jan_f": 54, "jul_f": 83, "precip_in": 62, "sunny_days": 220},
-    {"city": "Atlanta", "jan_f": 44, "jul_f": 80, "precip_in": 50, "sunny_days": 217},
-    {"city": "Chicago", "jan_f": 25, "jul_f": 74, "precip_in": 38, "sunny_days": 189},
-    {"city": "Minneapolis", "jan_f": 16, "jul_f": 73, "precip_in": 31, "sunny_days": 198},
-    {"city": "Boston", "jan_f": 30, "jul_f": 74, "precip_in": 44, "sunny_days": 200},
-    {"city": "Denver", "jan_f": 31, "jul_f": 74, "precip_in": 15, "sunny_days": 245}
+    {
+      "account": "ENT-01",
+      "seat_activation_pct": 84,
+      "sessions_per_user_wk": 6.1,
+      "integrations": 9,
+      "reports_per_100_seats": 42,
+      "api_calls_per_seat_k": 3.8
+    },
+    {
+      "account": "ENT-02",
+      "seat_activation_pct": 79,
+      "sessions_per_user_wk": 5.6,
+      "integrations": 8,
+      "reports_per_100_seats": 38,
+      "api_calls_per_seat_k": 3.1
+    },
+    {
+      "account": "ENT-03",
+      "seat_activation_pct": 81,
+      "sessions_per_user_wk": 5.9,
+      "integrations": 7,
+      "reports_per_100_seats": 45,
+      "api_calls_per_seat_k": 3.4
+    },
+    {
+      "account": "ENT-04",
+      "seat_activation_pct": 33,
+      "sessions_per_user_wk": 1.9,
+      "integrations": 1,
+      "reports_per_100_seats": 7,
+      "api_calls_per_seat_k": 0.2
+    },
+    {
+      "account": "ENT-05",
+      "seat_activation_pct": 76,
+      "sessions_per_user_wk": 5.2,
+      "integrations": 8,
+      "reports_per_100_seats": 36,
+      "api_calls_per_seat_k": 2.9
+    },
+    {
+      "account": "MM-11",
+      "seat_activation_pct": 72,
+      "sessions_per_user_wk": 4.4,
+      "integrations": 4,
+      "reports_per_100_seats": 24,
+      "api_calls_per_seat_k": 1.1
+    },
+    {
+      "account": "MM-12",
+      "seat_activation_pct": 68,
+      "sessions_per_user_wk": 4.1,
+      "integrations": 3,
+      "reports_per_100_seats": 21,
+      "api_calls_per_seat_k": 0.9
+    },
+    {
+      "account": "MM-13",
+      "seat_activation_pct": 74,
+      "sessions_per_user_wk": 4.7,
+      "integrations": 5,
+      "reports_per_100_seats": 27,
+      "api_calls_per_seat_k": 1.3
+    },
+    {
+      "account": "MM-14",
+      "seat_activation_pct": 70,
+      "sessions_per_user_wk": 4.0,
+      "integrations": 4,
+      "reports_per_100_seats": 19,
+      "api_calls_per_seat_k": 1.0
+    },
+    {
+      "account": "SMB-21",
+      "seat_activation_pct": 41,
+      "sessions_per_user_wk": 2.2,
+      "integrations": 1,
+      "reports_per_100_seats": 9,
+      "api_calls_per_seat_k": 0.1
+    },
+    {
+      "account": "SMB-22",
+      "seat_activation_pct": 37,
+      "sessions_per_user_wk": 2.0,
+      "integrations": 0,
+      "reports_per_100_seats": 6,
+      "api_calls_per_seat_k": 0.0
+    },
+    {
+      "account": "SMB-23",
+      "seat_activation_pct": 66,
+      "sessions_per_user_wk": 3.9,
+      "integrations": 3,
+      "reports_per_100_seats": 18,
+      "api_calls_per_seat_k": 0.7
+    },
+    {
+      "account": "SMB-24",
+      "seat_activation_pct": 39,
+      "sessions_per_user_wk": 2.4,
+      "integrations": 1,
+      "reports_per_100_seats": 8,
+      "api_calls_per_seat_k": 0.2
+    },
+    {
+      "account": "MM-15",
+      "seat_activation_pct": 44,
+      "sessions_per_user_wk": 2.1,
+      "integrations": 1,
+      "reports_per_100_seats": 10,
+      "api_calls_per_seat_k": 0.3
+    }
   ],
   "encoding": {
-    "label": "city",
+    "label": "account",
     "features": [
-      "jan_f",
-      "jul_f",
-      "precip_in",
-      "sunny_days"
+      "seat_activation_pct",
+      "sessions_per_user_wk",
+      "integrations",
+      "reports_per_100_seats",
+      "api_calls_per_seat_k"
     ]
   },
-  "options": {"cut": 2.4},
-  "focus": ["Seattle"],
-  "annotations": [{"target": "Seattle", "text": "Gray skies decide it: about 150 sunny days a year, against 260 in San Francisco", "dy": 40, "width": 190}],
-  "format": "fixed1"
+  "options": {
+    "cut": 2.4,
+    "callout_width": 250
+  },
+  "focus": [
+    "ENT-04"
+  ],
+  "format": "fixed1",
+  "annotations": [
+    {
+      "target": "ENT-04",
+      "text": "Renews in February with 33% of seats active; its Enterprise peers average 80%",
+      "dy": 40,
+      "width": 230
+    }
+  ]
 }

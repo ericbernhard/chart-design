@@ -2,14 +2,14 @@
 
 <h1>Chart Design</h1>
 
-**An agent skill that draws honest, editorial data charts as one self-contained HTML + SVG file, in your brand.<br>52 chart types. Every mark proportional to its value. No chartjunk.**
+**An agent skill that charts Sales, Marketing and Operations metrics in one clean, honest style.<br>A metric playbook, KPI tiles and dashboards, and 52 chart types. Every mark proportional to its value; every value axis starts at zero.**
 
 [![CI](https://img.shields.io/github/actions/workflow/status/ericbernhard/chart-design/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/ericbernhard/chart-design/actions/workflows/ci.yml)
 [![MIT license](https://img.shields.io/badge/license-MIT-555555?style=flat-square)](LICENSE)
 
 **[Gallery](https://ericbernhard.github.io/chart-design/) · [Changelog](CHANGELOG.md)**
 
-[Install](#install) · [What it makes](#what-it-makes) · [Quickstart](#quickstart) · [Honest by construction](#honest-by-construction) · [Match your brand](#match-your-brand) · [Import data](#import-data) · [Export](#export) · [Contributing](#contributing)
+[Install](#install) · [Dashboards](#dashboards) · [Metric playbook](#metric-playbook) · [Chart types](#chart-types) · [Quickstart](#quickstart) · [Honest by construction](#honest-by-construction) · [Match your brand](#match-your-brand) · [Import data](#import-data) · [Export](#export)
 
 <code>npx skills add ericbernhard/chart-design</code>
 
@@ -19,13 +19,15 @@
 
 Ask your agent in plain words:
 
+- *"Build a Q3 sales dashboard from this pipeline export."*
+- *"How should I show NRR and churn to the board?"*
+- *"Chart MQLs by channel, this year against last."*
+- *"This win-rate chart starts its axis at 18%. Fix it."*
 - *"Chart this CSV and tell me what it shows."*
-- *"What chart should I use for churn by plan tier over the last six quarters?"*
-- *"Make a choropleth of uninsured rate by state from this sheet."*
-- *"This dashboard chart starts its bars at 40. Fix it."*
-- *"Onboard chart-design to https://yoursite.com"* (pulls your palette and fonts, so every chart after it matches your site)
 
-The agent identifies your variable types, picks the chart by the perceptual hierarchy, states its plan (type, the runner-up it rejected, the takeaway title, the focal item), and writes one `.html` file you can open by double-clicking.
+The agent works out what the metric is, picks the chart from the playbook (or from your data's shape), states its plan (chart, the runner-up it rejected, the takeaway title, the focal item), and writes one `.html` file you can open by double-clicking.
+
+**The look:** white paper and `#f8fafc` panels, `#1f2937` text, slate for everything that isn't the point, one navy accent (`#1b1464`) for what is, green and red only for good and bad change, Inter throughout. No gradients, glows or shadows. Light by default, with a dark variant.
 
 ---
 
@@ -95,9 +97,31 @@ python3 scripts/build-claude-skill-zip.py   # → dist/chart-design-claude-skill
 
 ---
 
-## What it makes
+## Dashboards
 
-Fifty-two chart types, grouped by what the data is. Click any chart for its type reference; the [gallery](https://ericbernhard.github.io/chart-design/) has light, dark and full editorial versions of each.
+One page per team and period: a takeaway title, one headline number (the biggest thing on the page), up to five more KPI tiles with their change against plan or last year, then up to six chart panels. Changes are green when they are good and red when they are bad, so churn going down is green, and every change carries ▲/▼ and a sign so color is never the only signal.
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://ericbernhard.github.io/chart-design/dashboard-sales.html"><img src="skills/chart-design/assets/thumbs/dashboard-sales.png" alt="Sales dashboard" width="100%"></a><br><b>Sales</b><br><sub>bookings vs plan, win rate, deal size, cycle, coverage</sub></td>
+<td width="33%" valign="top"><a href="https://ericbernhard.github.io/chart-design/dashboard-marketing.html"><img src="skills/chart-design/assets/thumbs/dashboard-marketing.png" alt="Marketing dashboard" width="100%"></a><br><b>Marketing</b><br><sub>sourced pipeline, MQLs, MQL to SQL, CAC, cost per lead</sub></td>
+<td width="33%" valign="top"><a href="https://ericbernhard.github.io/chart-design/dashboard-operations.html"><img src="skills/chart-design/assets/thumbs/dashboard-operations.png" alt="Operations dashboard" width="100%"></a><br><b>Operations</b><br><sub>NRR, GRR, churn, first response, DSO</sub></td>
+</tr>
+</table>
+
+```bash
+python3 skills/chart-design/scripts/render_dashboard.py dash.json -o dash.html --variant all
+```
+
+Format and rules: [`references/dashboards.md`](skills/chart-design/references/dashboards.md). A panel can point at any chart spec, including the playbook's.
+
+## Metric playbook
+
+[`references/metrics.md`](skills/chart-design/references/metrics.md) covers about 40 Sales, Marketing and Operations metrics. For each one: the definition and formula, the question it answers, the chart that shows it and why, the usual way it gets charted badly (a truncated win-rate axis, raw counts on a map, an "Other" bar bigger than the leader, averaged rates), how to show it as a KPI tile, and a ready spec in [`assets/metrics/`](skills/chart-design/assets/metrics) to copy and fill with your own numbers.
+
+## Chart types
+
+Fifty-two chart types, grouped by what the data is. Click any chart for its type reference; the [gallery](https://ericbernhard.github.io/chart-design/) has light, dark and full editorial versions of each. Every example uses a Sales, Marketing or Operations metric.
 
 <!-- types:start -->
 <table>
@@ -124,10 +148,10 @@ Types the underlying principles say to use rarely (pie beyond four slices, radar
 ## Quickstart
 
 ```text
-You:   Chart weekly active users from wau.csv.
-Agent: Plan: line chart (one numeric over continuous time; area rejected, since volume isn't the message).
-       Title: "Weekly active users doubled in eighteen months". Focal: the latest value. Size: doc-inline.
-       → wau.html  (self_check ✓, verify_marks ✓, preview reviewed)
+You:   Chart win rate by segment from closed_deals.csv.
+Agent: Plan: bar chart, sorted (one rate per category; a pie rejected, since these aren't shares of a whole).
+       Title: "Enterprise wins one deal in three, twice the SMB rate". Focal: Enterprise. Axis from 0%.
+       → win-rate.html  (self_check ✓, verify_marks ✓, preview reviewed)
 ```
 
 Under the hood the agent writes a JSON spec and renders it:
@@ -135,12 +159,13 @@ Under the hood the agent writes a JSON spec and renders it:
 ```json
 {
   "type": "bar",
-  "title": "Support tickets fell fastest in the self-serve tier",
-  "source": "Helpdesk export, 2026-10-01",
-  "data_file": "tickets.csv",
-  "encoding": {"x": "tier", "y": "tickets"},
-  "focus": ["Self-serve"],
-  "annotations": [{"target": "Self-serve", "text": "Down from 23 after in-app guides shipped"}]
+  "title": "Enterprise wins one deal in three, twice the SMB rate",
+  "source": "CRM closed opportunities, FY2026",
+  "data_file": "win_rate.csv",
+  "encoding": {"x": "segment", "y": "win_rate"},
+  "format": "pct",
+  "focus": ["Enterprise"],
+  "annotations": [{"target": "Enterprise", "text": "Solutions engineers joined every Enterprise deal from Q2"}]
 }
 ```
 
@@ -158,7 +183,8 @@ The skill is distilled from twelve practitioners (Tufte, Cleveland, Robbins, Kna
 
 | Rule | Enforced by |
 |---|---|
-| Bar axes start at zero (rule 9) | The renderer forces zero into every length scale; `verify_marks.py` fails a length-encoded chart that doesn't declare it |
+| Bar axes start at zero (rule 9) | The renderer forces zero into every length scale; `verify_marks.py` fails a length-encoded chart that doesn't declare it. Line and area charts of money, rates and retention start at zero too; when that flattens the line, the playbook shows the components instead |
+| Good and bad, never color alone | KPI changes carry ▲/▼ and a sign; `self_check.py` fails a colored change without them |
 | Lie factor ≈ 1.0 (rule 10) | `verify_marks.py` re-measures every bar's length, bubble's area and wedge's angle **from its geometry** and requires one ratio per scale within ±5% |
 | Choropleths map rates (rule 11) | The choropleth type refuses data not marked `normalized` |
 | Disclose the source (rule 20) | `source` is a required spec field; the source line is printed inside the SVG, so it survives export |
@@ -200,8 +226,8 @@ Size presets (`doc-inline`, `doc-wide`, `slide-16x9`, `social-og`, `social-squar
 
 ```
 skills/chart-design/
-  SKILL.md                 router: setup gate, 20 rules, 52-type guide, audience routing, checklist
-  references/              style guide, spec format, onboarding, profiles, import, export,
+  SKILL.md                 router: setup gate, 20 rules, metrics + dashboards, 52-type guide, checklist
+  references/              metrics (the playbook), dashboards, style guide, spec format, onboarding, profiles, import, export,
                            decision tree, rules framework, practitioners, color palettes,
                            and type-<slug>.md for every chart
   scripts/render.py        spec → HTML + SVG (stdlib only)
@@ -211,8 +237,11 @@ skills/chart-design/
   scripts/verify_palette.py contrast + color-blind separation
   scripts/import_data.py   dataset digest and chart candidates
   scripts/export_svg.py, export_png.py, doctor.py
+  scripts/render_dashboard.py  dashboard spec → KPI tiles + chart panels
   assets/specs/            the spec behind every example
   assets/example-*.html    52 × light, dark, full
+  assets/dashboards/       Sales, Marketing and Operations dashboard specs (rendered as dashboard-*.html)
+  assets/metrics/          one ready spec (and render) per playbook metric
   assets/index.html        gallery (GitHub Pages)
 commands/                  /import-data, /export-chart, /profile, /doctor
 scripts/                   maintainer tools: build examples, thumbs, gallery, README, manifests, lint, tests

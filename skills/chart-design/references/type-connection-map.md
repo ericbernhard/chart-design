@@ -13,14 +13,14 @@ Data is a node list with coordinates plus a link list:
 ```json
 {
   "type": "connection-map",
-  "title": "Memphis now routes half of all overnight lab samples",
+  "title": "Denver makes more than half of all customer site visits, mostly by plane",
   "source": "Illustrative data",
   "data": {
-    "nodes": [{"id": "MEM", "label": "Memphis", "lon": -90.05, "lat": 35.15},
-              {"id": "LAX", "label": "Los Angeles", "lon": -118.24, "lat": 34.05}],
-    "links": [{"source": "LAX", "target": "MEM", "value": 410}]
+    "nodes": [{"id": "DEN", "label": "Denver", "lon": -104.99, "lat": 39.74}, {"id": "SEA", "label": "Seattle", "lon": -122.33, "lat": 47.61}],
+    "links": [{"source": "DEN", "target": "SEA", "value": 14}]
   },
-  "focus": ["MEM"]
+  "focus": ["DEN"],
+  "options": {"key_unit": "visits"}
 }
 ```
 

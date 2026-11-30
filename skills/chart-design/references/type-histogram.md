@@ -11,13 +11,13 @@
 ```json
 {
   "type": "histogram",
-  "title": "Nearly one support ticket in ten waited past the 24-hour response target",
+  "title": "Most new deals land under $20k ACV; one in 16 goes to deal-desk review above $50k",
   "source": "Illustrative data",
-  "data": [{"hours": 3.2}, {"hours": 7.9}, {"hours": 31.0}],
-  "encoding": {"x": "hours"},
-  "x_format": {"suffix": " h"},
-  "options": {"bin_width": 4, "bin_start": 0,
-              "threshold": {"value": 24, "label": "24-hour target", "highlight": "above"}}
+  "data": [{"acv": 13100}, {"acv": 12800}, {"acv": 13400}],
+  "encoding": {"x": "acv"},
+  "format": "int",
+  "x_format": {"kind": "si", "prefix": "$"},
+  "options": {"bin_width": 5000, "bin_start": 0, "threshold": {"value": 50000, "label": "Deal-desk review", "highlight": "above"}}
 }
 ```
 

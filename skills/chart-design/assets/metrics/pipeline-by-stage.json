@@ -1,0 +1,21 @@
+{
+  "type": "bar",
+  "eyebrow": "Sales · Pipeline by stage",
+  "title": "Six of every ten open pipeline dollars are still in the first two stages",
+  "subtitle": "Open pipeline (ARR) by current stage, in stage order, as of Nov 30, 2026. Total $16.0M.",
+  "source": "Illustrative data",
+  "units": "USD ARR",
+  "period": "Nov 30, 2026",
+  "data": [
+    {"stage": "Qualified", "pipeline": 5600000.0},
+    {"stage": "Discovery", "pipeline": 4100000.0},
+    {"stage": "Demo", "pipeline": 2900000.0},
+    {"stage": "Proposal", "pipeline": 1900000.0},
+    {"stage": "Negotiation", "pipeline": 1000000.0},
+    {"stage": "Commit", "pipeline": 500000.0}
+  ],
+  "encoding": {"x": "stage", "y": "pipeline"},
+  "focus": ["Qualified", "Discovery"],
+  "options": {"sort": "none", "orientation": "horizontal"},
+  "format": {"kind": "si", "prefix": "$", "precision": 1}
+}

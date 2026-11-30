@@ -11,13 +11,13 @@
 ```json
 {
   "type": "slope",
-  "title": "Every region got faster except the North-East",
+  "title": "Enterprise win rate doubled to 30% after the pricing change",
   "source": "Illustrative data",
-  "data": [{"year": "2024", "region": "North-East", "on_time": 0.91},
-           {"year": "2026", "region": "North-East", "on_time": 0.86}],
-  "encoding": {"x": "year", "y": "on_time", "series": "region"},
-  "focus": ["North-East"],
-  "format": "pct"
+  "data": [{"period": "FY2025", "segment": "Enterprise", "win_rate": 0.151},
+           {"period": "FY2025", "segment": "SMB", "win_rate": 0.27}],
+  "encoding": {"x": "period", "y": "win_rate", "series": "segment"},
+  "focus": ["Enterprise"],
+  "format": {"kind": "pct", "precision": 0}
 }
 ```
 

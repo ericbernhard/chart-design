@@ -1,0 +1,24 @@
+{
+  "type": "percent-stacked-bar",
+  "eyebrow": "Operations · CSAT / NPS",
+  "title": "A third of SMB customers are detractors, which holds its NPS to 12",
+  "subtitle": "Share of survey respondents by NPS group and segment, Q3 2026. NPS = % promoters - % detractors.",
+  "source": "Illustrative data",
+  "units": "% of respondents",
+  "period": "Q3 2026",
+  "note": "n = 910 responses",
+  "data": [
+    {"segment": "SMB (NPS 12)", "group": "Detractors (0-6)", "respondents": 102},
+    {"segment": "SMB (NPS 12)", "group": "Passives (7-8)", "respondents": 68},
+    {"segment": "SMB (NPS 12)", "group": "Promoters (9-10)", "respondents": 140},
+    {"segment": "Mid-Market (NPS 34)", "group": "Detractors (0-6)", "respondents": 76},
+    {"segment": "Mid-Market (NPS 34)", "group": "Passives (7-8)", "respondents": 126},
+    {"segment": "Mid-Market (NPS 34)", "group": "Promoters (9-10)", "respondents": 218},
+    {"segment": "Enterprise (NPS 49)", "group": "Detractors (0-6)", "respondents": 22},
+    {"segment": "Enterprise (NPS 49)", "group": "Passives (7-8)", "respondents": 49},
+    {"segment": "Enterprise (NPS 49)", "group": "Promoters (9-10)", "respondents": 110}
+  ],
+  "encoding": {"x": "segment", "series": "group", "y": "respondents"},
+  "focus": ["Detractors (0-6)"],
+  "options": {"sort": "desc"}
+}

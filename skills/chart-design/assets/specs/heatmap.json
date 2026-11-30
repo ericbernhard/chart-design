@@ -1,453 +1,78 @@
 {
- "type": "heatmap",
- "title": "Exports adoption quadrupled after the March redesign",
- "subtitle": "Share of active accounts using each feature at least once a week, by month, 2026.",
- "source": "Illustrative data",
- "units": "% of active accounts",
- "period": "2026",
- "data": [
-  {
-   "feature": "Dashboards",
-   "month": "Jan",
-   "adoption": 62
-  },
-  {
-   "feature": "Dashboards",
-   "month": "Feb",
-   "adoption": 63
-  },
-  {
-   "feature": "Dashboards",
-   "month": "Mar",
-   "adoption": 65
-  },
-  {
-   "feature": "Dashboards",
-   "month": "Apr",
-   "adoption": 64
-  },
-  {
-   "feature": "Dashboards",
-   "month": "May",
-   "adoption": 64
-  },
-  {
-   "feature": "Dashboards",
-   "month": "Jun",
-   "adoption": 65
-  },
-  {
-   "feature": "Dashboards",
-   "month": "Jul",
-   "adoption": 64
-  },
-  {
-   "feature": "Dashboards",
-   "month": "Aug",
-   "adoption": 66
-  },
-  {
-   "feature": "Dashboards",
-   "month": "Sep",
-   "adoption": 67
-  },
-  {
-   "feature": "Dashboards",
-   "month": "Oct",
-   "adoption": 69
-  },
-  {
-   "feature": "Dashboards",
-   "month": "Nov",
-   "adoption": 66
-  },
-  {
-   "feature": "Dashboards",
-   "month": "Dec",
-   "adoption": 68
-  },
-  {
-   "feature": "Course assign",
-   "month": "Jan",
-   "adoption": 53
-  },
-  {
-   "feature": "Course assign",
-   "month": "Feb",
-   "adoption": 57
-  },
-  {
-   "feature": "Course assign",
-   "month": "Mar",
-   "adoption": 57
-  },
-  {
-   "feature": "Course assign",
-   "month": "Apr",
-   "adoption": 54
-  },
-  {
-   "feature": "Course assign",
-   "month": "May",
-   "adoption": 59
-  },
-  {
-   "feature": "Course assign",
-   "month": "Jun",
-   "adoption": 60
-  },
-  {
-   "feature": "Course assign",
-   "month": "Jul",
-   "adoption": 59
-  },
-  {
-   "feature": "Course assign",
-   "month": "Aug",
-   "adoption": 59
-  },
-  {
-   "feature": "Course assign",
-   "month": "Sep",
-   "adoption": 57
-  },
-  {
-   "feature": "Course assign",
-   "month": "Oct",
-   "adoption": 57
-  },
-  {
-   "feature": "Course assign",
-   "month": "Nov",
-   "adoption": 60
-  },
-  {
-   "feature": "Course assign",
-   "month": "Dec",
-   "adoption": 59
-  },
-  {
-   "feature": "Reminders",
-   "month": "Jan",
-   "adoption": 46
-  },
-  {
-   "feature": "Reminders",
-   "month": "Feb",
-   "adoption": 47
-  },
-  {
-   "feature": "Reminders",
-   "month": "Mar",
-   "adoption": 47
-  },
-  {
-   "feature": "Reminders",
-   "month": "Apr",
-   "adoption": 50
-  },
-  {
-   "feature": "Reminders",
-   "month": "May",
-   "adoption": 50
-  },
-  {
-   "feature": "Reminders",
-   "month": "Jun",
-   "adoption": 53
-  },
-  {
-   "feature": "Reminders",
-   "month": "Jul",
-   "adoption": 52
-  },
-  {
-   "feature": "Reminders",
-   "month": "Aug",
-   "adoption": 54
-  },
-  {
-   "feature": "Reminders",
-   "month": "Sep",
-   "adoption": 54
-  },
-  {
-   "feature": "Reminders",
-   "month": "Oct",
-   "adoption": 56
-  },
-  {
-   "feature": "Reminders",
-   "month": "Nov",
-   "adoption": 56
-  },
-  {
-   "feature": "Reminders",
-   "month": "Dec",
-   "adoption": 56
-  },
-  {
-   "feature": "Certificates",
-   "month": "Jan",
-   "adoption": 40
-  },
-  {
-   "feature": "Certificates",
-   "month": "Feb",
-   "adoption": 41
-  },
-  {
-   "feature": "Certificates",
-   "month": "Mar",
-   "adoption": 40
-  },
-  {
-   "feature": "Certificates",
-   "month": "Apr",
-   "adoption": 40
-  },
-  {
-   "feature": "Certificates",
-   "month": "May",
-   "adoption": 39
-  },
-  {
-   "feature": "Certificates",
-   "month": "Jun",
-   "adoption": 39
-  },
-  {
-   "feature": "Certificates",
-   "month": "Jul",
-   "adoption": 39
-  },
-  {
-   "feature": "Certificates",
-   "month": "Aug",
-   "adoption": 39
-  },
-  {
-   "feature": "Certificates",
-   "month": "Sep",
-   "adoption": 42
-  },
-  {
-   "feature": "Certificates",
-   "month": "Oct",
-   "adoption": 41
-  },
-  {
-   "feature": "Certificates",
-   "month": "Nov",
-   "adoption": 44
-  },
-  {
-   "feature": "Certificates",
-   "month": "Dec",
-   "adoption": 42
-  },
-  {
-   "feature": "Exports",
-   "month": "Jan",
-   "adoption": 13
-  },
-  {
-   "feature": "Exports",
-   "month": "Feb",
-   "adoption": 13
-  },
-  {
-   "feature": "Exports",
-   "month": "Mar",
-   "adoption": 10
-  },
-  {
-   "feature": "Exports",
-   "month": "Apr",
-   "adoption": 23
-  },
-  {
-   "feature": "Exports",
-   "month": "May",
-   "adoption": 29
-  },
-  {
-   "feature": "Exports",
-   "month": "Jun",
-   "adoption": 31
-  },
-  {
-   "feature": "Exports",
-   "month": "Jul",
-   "adoption": 37
-  },
-  {
-   "feature": "Exports",
-   "month": "Aug",
-   "adoption": 38
-  },
-  {
-   "feature": "Exports",
-   "month": "Sep",
-   "adoption": 40
-  },
-  {
-   "feature": "Exports",
-   "month": "Oct",
-   "adoption": 46
-  },
-  {
-   "feature": "Exports",
-   "month": "Nov",
-   "adoption": 50
-  },
-  {
-   "feature": "Exports",
-   "month": "Dec",
-   "adoption": 52
-  },
-  {
-   "feature": "Audit log",
-   "month": "Jan",
-   "adoption": 16
-  },
-  {
-   "feature": "Audit log",
-   "month": "Feb",
-   "adoption": 18
-  },
-  {
-   "feature": "Audit log",
-   "month": "Mar",
-   "adoption": 21
-  },
-  {
-   "feature": "Audit log",
-   "month": "Apr",
-   "adoption": 21
-  },
-  {
-   "feature": "Audit log",
-   "month": "May",
-   "adoption": 19
-  },
-  {
-   "feature": "Audit log",
-   "month": "Jun",
-   "adoption": 20
-  },
-  {
-   "feature": "Audit log",
-   "month": "Jul",
-   "adoption": 20
-  },
-  {
-   "feature": "Audit log",
-   "month": "Aug",
-   "adoption": 21
-  },
-  {
-   "feature": "Audit log",
-   "month": "Sep",
-   "adoption": 25
-  },
-  {
-   "feature": "Audit log",
-   "month": "Oct",
-   "adoption": 23
-  },
-  {
-   "feature": "Audit log",
-   "month": "Nov",
-   "adoption": 25
-  },
-  {
-   "feature": "Audit log",
-   "month": "Dec",
-   "adoption": 25
-  },
-  {
-   "feature": "Custom roles",
-   "month": "Jan",
-   "adoption": 8
-  },
-  {
-   "feature": "Custom roles",
-   "month": "Feb",
-   "adoption": 11
-  },
-  {
-   "feature": "Custom roles",
-   "month": "Mar",
-   "adoption": 8
-  },
-  {
-   "feature": "Custom roles",
-   "month": "Apr",
-   "adoption": 11
-  },
-  {
-   "feature": "Custom roles",
-   "month": "May",
-   "adoption": 9
-  },
-  {
-   "feature": "Custom roles",
-   "month": "Jun",
-   "adoption": 11
-  },
-  {
-   "feature": "Custom roles",
-   "month": "Jul",
-   "adoption": 11
-  },
-  {
-   "feature": "Custom roles",
-   "month": "Aug",
-   "adoption": 11
-  },
-  {
-   "feature": "Custom roles",
-   "month": "Sep",
-   "adoption": 15
-  },
-  {
-   "feature": "Custom roles",
-   "month": "Oct",
-   "adoption": 15
-  },
-  {
-   "feature": "Custom roles",
-   "month": "Nov",
-   "adoption": 13
-  },
-  {
-   "feature": "Custom roles",
-   "month": "Dec",
-   "adoption": 16
-  }
- ],
- "encoding": {
-  "x": "month",
-  "y": "feature",
-  "value": "adoption"
- },
- "focus": [
-  "Exports"
- ],
- "options": {
-  "sort_rows": "value",
-  "sort_cols": "none",
-  "key_title": "% of accounts",
-  "callout_space": 240
- },
- "annotations": [
-  {
-   "target": "Exports",
-   "text": "Redesign shipped 31 March: one-click CSV from every report",
-   "dx": 22,
-   "dy": -56,
-   "width": 180
-  }
- ]
+  "type": "heatmap",
+  "title": "Customers who signed up after the April onboarding change stay active longer",
+  "subtitle": "Share of each monthly signup cohort's accounts active in each month since signup (M1 = first full month), January to September 2026 cohorts. Blank cells are months not yet reached.",
+  "source": "Illustrative data",
+  "units": "% of cohort accounts active",
+  "period": "Data through October 2026",
+  "encoding": {
+    "x": "month",
+    "y": "cohort",
+    "value": "active"
+  },
+  "focus": [
+    "Apr 2026"
+  ],
+  "options": {
+    "sort_rows": "none",
+    "sort_cols": "none",
+    "key_title": "% of accounts active",
+    "callout_space": 220
+  },
+  "annotations": [
+    {
+      "target": "Apr 2026",
+      "text": "Kickoff call and a 30-day success plan started in April",
+      "dx": 22,
+      "dy": -40,
+      "width": 180
+    }
+  ],
+  "data": [
+    {"cohort": "Jan 2026", "month": "M1", "active": 93},
+    {"cohort": "Jan 2026", "month": "M2", "active": 86},
+    {"cohort": "Jan 2026", "month": "M3", "active": 81},
+    {"cohort": "Jan 2026", "month": "M4", "active": 79},
+    {"cohort": "Jan 2026", "month": "M5", "active": 75},
+    {"cohort": "Jan 2026", "month": "M6", "active": 74},
+    {"cohort": "Jan 2026", "month": "M7", "active": 75},
+    {"cohort": "Jan 2026", "month": "M8", "active": 73},
+    {"cohort": "Jan 2026", "month": "M9", "active": 72},
+    {"cohort": "Feb 2026", "month": "M1", "active": 93},
+    {"cohort": "Feb 2026", "month": "M2", "active": 87},
+    {"cohort": "Feb 2026", "month": "M3", "active": 82},
+    {"cohort": "Feb 2026", "month": "M4", "active": 79},
+    {"cohort": "Feb 2026", "month": "M5", "active": 76},
+    {"cohort": "Feb 2026", "month": "M6", "active": 75},
+    {"cohort": "Feb 2026", "month": "M7", "active": 74},
+    {"cohort": "Feb 2026", "month": "M8", "active": 74},
+    {"cohort": "Mar 2026", "month": "M1", "active": 92},
+    {"cohort": "Mar 2026", "month": "M2", "active": 85},
+    {"cohort": "Mar 2026", "month": "M3", "active": 81},
+    {"cohort": "Mar 2026", "month": "M4", "active": 77},
+    {"cohort": "Mar 2026", "month": "M5", "active": 76},
+    {"cohort": "Mar 2026", "month": "M6", "active": 74},
+    {"cohort": "Mar 2026", "month": "M7", "active": 74},
+    {"cohort": "Apr 2026", "month": "M1", "active": 96},
+    {"cohort": "Apr 2026", "month": "M2", "active": 93},
+    {"cohort": "Apr 2026", "month": "M3", "active": 90},
+    {"cohort": "Apr 2026", "month": "M4", "active": 88},
+    {"cohort": "Apr 2026", "month": "M5", "active": 87},
+    {"cohort": "Apr 2026", "month": "M6", "active": 85},
+    {"cohort": "May 2026", "month": "M1", "active": 95},
+    {"cohort": "May 2026", "month": "M2", "active": 91},
+    {"cohort": "May 2026", "month": "M3", "active": 88},
+    {"cohort": "May 2026", "month": "M4", "active": 87},
+    {"cohort": "May 2026", "month": "M5", "active": 87},
+    {"cohort": "Jun 2026", "month": "M1", "active": 95},
+    {"cohort": "Jun 2026", "month": "M2", "active": 92},
+    {"cohort": "Jun 2026", "month": "M3", "active": 90},
+    {"cohort": "Jun 2026", "month": "M4", "active": 87},
+    {"cohort": "Jul 2026", "month": "M1", "active": 96},
+    {"cohort": "Jul 2026", "month": "M2", "active": 93},
+    {"cohort": "Jul 2026", "month": "M3", "active": 89},
+    {"cohort": "Aug 2026", "month": "M1", "active": 96},
+    {"cohort": "Aug 2026", "month": "M2", "active": 92},
+    {"cohort": "Sep 2026", "month": "M1", "active": 95}
+  ]
 }

@@ -1,0 +1,18 @@
+{
+  "type": "bullet",
+  "eyebrow": "Operations · Net revenue retention",
+  "title": "SMB is the only segment shrinking: its customers' revenue retained fell to 96%",
+  "subtitle": "Net revenue retention by segment, trailing 12 months to Nov 2026. Company: 105%.",
+  "source": "Illustrative data",
+  "units": "% of starting ARR",
+  "period": "Dec 2025 - Nov 2026",
+  "data": [
+    {"segment": "SMB", "nrr": 0.96, "target": 1.1, "poor": 1.0, "fair": 1.1, "good": 1.3},
+    {"segment": "Mid-Market", "nrr": 1.05, "target": 1.1, "poor": 1.0, "fair": 1.1, "good": 1.3},
+    {"segment": "Enterprise", "nrr": 1.12, "target": 1.1, "poor": 1.0, "fair": 1.1, "good": 1.3}
+  ],
+  "encoding": {"x": "segment", "y": "nrr", "target": "target", "ranges": ["poor", "fair", "good"]},
+  "focus": ["SMB"],
+  "options": {"range_labels": ["Shrinking", "100-110%", "110%+"], "shared_scale": true},
+  "format": "pct"
+}

@@ -1,6 +1,6 @@
 # Pie chart
 
-**Best for:** two to four parts of one whole, when "what share of the total" is the literal message: support conversations by first channel, budget split across three programs.
+**Best for:** two to four parts of one whole, when "what share of the total" is the literal message: pipeline by source, budget split across three programs.
 
 **Decision-tree route:** CATEGORIC → one categoric variable → *Pie chart*, passed only by the §4 edge-case test below.
 **Encoding:** angle (and arc length) of each wedge (Cleveland rank 4).
@@ -19,11 +19,14 @@ The renderer enforces (a): five or more slices raise a `SpecError` citing rule A
 ```json
 {
   "type": "pie",
-  "title": "Two of every three support conversations now start in chat",
+  "title": "Inbound marketing sourced more than half of this year's new pipeline",
   "source": "Illustrative data",
-  "data": [{"channel": "Chat", "conversations": 8120}, {"channel": "Email", "conversations": 2540}, {"channel": "Phone", "conversations": 1310}],
-  "encoding": {"x": "channel", "y": "conversations"},
-  "focus": ["Chat"]
+  "data": [{"source": "Inbound marketing", "pipeline": 10300000},
+           {"source": "Outbound", "pipeline": 4900000},
+           {"source": "Partners", "pipeline": 2300000}],
+  "encoding": {"x": "source", "y": "pipeline"},
+  "focus": ["Inbound marketing"],
+  "format": {"kind": "si", "prefix": "$", "precision": 1}
 }
 ```
 

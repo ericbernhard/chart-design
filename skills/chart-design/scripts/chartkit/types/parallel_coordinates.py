@@ -54,12 +54,18 @@ def render(ctx) -> None:
     right = 28 + max((sans_w(s, FONT_LABEL) for s in right_names), default=0) + float(ctx.opt.get("callout_space", 0))
     head_lines = {c: textlib.wrap(c, 130, FONT_LABEL, "sans", max_lines=2) for c in cols}
     top = 34 + 15 * (max(len(v) for v in head_lines.values()) - 1)
-    plot = ctx.plot_rect(left=56, right=right, top=top + 12, bottom=30)
+    # the first header is centered on the first axis: keep its left half inside the frame
+    first_half = max(sans_w(ln, FONT_LABEL) for ln in head_lines[cols[0]]) / 2
+    plot = ctx.plot_rect(left=max(56, first_half + 16), right=right, top=top + 12, bottom=30)
     xs = Point(cols, [plot.x, plot.x1], padding=0)
+    zero = ctx.opt.get("zero", [])
+    zero = cols if zero is True else zero
+    if not isinstance(zero, list) or any(c not in cols for c in zero):
+        raise SpecError(f"parallel-coordinates: options.zero must be true or list axis columns (have: {', '.join(cols)})")
     scales = {}
     for c, col in zip(cols, matrix):
         rng = [plot.y, plot.y1] if c in invert else [plot.y1, plot.y]
-        scales[c] = Linear([min(col), max(col)], rng, count=4)
+        scales[c] = Linear([min(col), max(col)], rng, count=4, zero=c in zero)
     ctx.svg_attrs["baseline-zero"] = "false"
     _axes(ctx, cols, xs, scales, plot, head_lines, invert)
 

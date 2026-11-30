@@ -1,53 +1,38 @@
 {
   "type": "radar",
-  "title": "Our plan wins on price and support but trails the incumbent on integrations",
-  "subtitle": "Buyer-panel scores out of 10 on six evaluation criteria, average of 40 evaluators.",
+  "title": "Our newest account executive out-prospects the team but trails it on negotiation",
+  "subtitle": "Manager call-review scores out of 5 on six selling skills, Q3 2026: one rep against the team average of 12 reps.",
   "source": "Illustrative data",
-  "units": "score out of 10",
-  "data": [
-    {
-      "plan": "Incumbent",
-      "Price": 5.1,
-      "Support": 6.0,
-      "Ease of setup": 6.8,
-      "Reporting": 7.2,
-      "Integrations": 8.6,
-      "Content library": 7.4
-    },
-    {
-      "plan": "Our plan",
-      "Price": 8.4,
-      "Support": 8.9,
-      "Ease of setup": 7.6,
-      "Reporting": 6.9,
-      "Integrations": 5.2,
-      "Content library": 7.8
-    }
-  ],
+  "units": "score out of 5",
+  "period": "Q3 2026",
   "encoding": {
-    "series": "plan",
+    "series": "rep",
     "axes": [
-      "Price",
-      "Support",
-      "Integrations",
-      "Reporting",
-      "Ease of setup",
-      "Content library"
+      "Discovery",
+      "Demo",
+      "Objection handling",
+      "Negotiation",
+      "Forecast accuracy",
+      "Pipeline generation"
     ]
   },
   "focus": [
-    "Our plan"
+    "Jordan P."
   ],
   "options": {
-    "max": 10
+    "max": 5
   },
   "annotations": [
     {
-      "target": "Our plan|Integrations",
-      "text": "Only 6 native connectors against the incumbent's 21",
-      "dx": 210,
-      "dy": -6,
+      "target": "Jordan P.|Negotiation",
+      "text": "Has not yet led a multi-stakeholder pricing call",
+      "dx": 120,
+      "dy": 75,
       "width": 170
     }
+  ],
+  "data": [
+    {"rep": "Team average", "Discovery": 3.9, "Demo": 4.0, "Objection handling": 3.6, "Negotiation": 3.7, "Forecast accuracy": 3.5, "Pipeline generation": 3.4},
+    {"rep": "Jordan P.", "Discovery": 4.1, "Demo": 3.8, "Objection handling": 3.0, "Negotiation": 2.1, "Forecast accuracy": 2.6, "Pipeline generation": 4.4}
   ]
 }

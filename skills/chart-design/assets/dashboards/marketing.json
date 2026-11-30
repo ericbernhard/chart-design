@@ -1,0 +1,295 @@
+{
+ "title": "Marketing sourced $9.8M of pipeline, 9% over goal, at a lower cost per customer",
+ "subtitle": "Marketing performance for Q3 2026 (July to September) against goal and Q3 2025.",
+ "eyebrow": "Marketing dashboard · Q3 2026",
+ "source": "Illustrative data",
+ "period": "Q3 2026",
+ "kpis": [
+  {
+   "label": "Marketing-sourced pipeline",
+   "value": 9800000,
+   "format": {
+    "kind": "si",
+    "prefix": "$"
+   },
+   "headline": true,
+   "compare": {
+    "value": 9000000,
+    "as": "attain",
+    "label": "of the $9.0M goal"
+   },
+   "good": "up",
+   "spark": [
+    6400000,
+    7100000,
+    7600000,
+    8200000,
+    8900000,
+    9800000
+   ],
+   "note": "Last six quarters"
+  },
+  {
+   "label": "MQLs",
+   "value": 3420,
+   "format": "int",
+   "compare": {
+    "value": 2960,
+    "as": "pct",
+    "label": "vs Q3 2025"
+   },
+   "good": "up"
+  },
+  {
+   "label": "MQL to SQL",
+   "value": 0.312,
+   "format": {
+    "kind": "pct",
+    "precision": 1
+   },
+   "compare": {
+    "value": 0.275,
+    "as": "pts",
+    "label": "vs Q3 2025"
+   },
+   "good": "up"
+  },
+  {
+   "label": "Blended CAC",
+   "value": 14800,
+   "format": {
+    "kind": "si",
+    "prefix": "$"
+   },
+   "compare": {
+    "value": 16100,
+    "as": "pct",
+    "label": "vs Q3 2025"
+   },
+   "good": "down"
+  },
+  {
+   "label": "Cost per lead",
+   "value": 142,
+   "format": {
+    "kind": "int",
+    "prefix": "$"
+   },
+   "compare": {
+    "value": 155,
+    "as": "pct",
+    "label": "vs Q3 2025"
+   },
+   "good": "down"
+  }
+ ],
+ "panels": [
+  {
+   "span": 2,
+   "spec": {
+    "type": "grouped-bar",
+    "title": "Organic and webinars drove 270 of the 460 extra MQLs",
+    "subtitle": "MQLs by channel, Q3 2026 vs Q3 2025.",
+    "source": "Illustrative data",
+    "units": "MQLs",
+    "period": "Q3",
+    "data": [
+     {
+      "channel": "Paid search",
+      "quarter": "Q3 2025",
+      "mqls": 920
+     },
+     {
+      "channel": "Paid search",
+      "quarter": "Q3 2026",
+      "mqls": 980
+     },
+     {
+      "channel": "Organic",
+      "quarter": "Q3 2025",
+      "mqls": 610
+     },
+     {
+      "channel": "Organic",
+      "quarter": "Q3 2026",
+      "mqls": 760
+     },
+     {
+      "channel": "Events",
+      "quarter": "Q3 2025",
+      "mqls": 430
+     },
+     {
+      "channel": "Events",
+      "quarter": "Q3 2026",
+      "mqls": 520
+     },
+     {
+      "channel": "Webinars",
+      "quarter": "Q3 2025",
+      "mqls": 330
+     },
+     {
+      "channel": "Webinars",
+      "quarter": "Q3 2026",
+      "mqls": 450
+     },
+     {
+      "channel": "Partners",
+      "quarter": "Q3 2025",
+      "mqls": 380
+     },
+     {
+      "channel": "Partners",
+      "quarter": "Q3 2026",
+      "mqls": 410
+     },
+     {
+      "channel": "Paid social",
+      "quarter": "Q3 2025",
+      "mqls": 290
+     },
+     {
+      "channel": "Paid social",
+      "quarter": "Q3 2026",
+      "mqls": 300
+     }
+    ],
+    "encoding": {
+     "x": "channel",
+     "series": "quarter",
+     "y": "mqls"
+    },
+    "focus": [
+     "Q3 2026"
+    ],
+    "format": "int",
+    "options": {
+     "value_title": "MQLs"
+    }
+   }
+  },
+  {
+   "spec": {
+    "type": "bar",
+    "title": "Organic customers cost a quarter of paid social ones",
+    "subtitle": "Customer acquisition cost by first-touch channel, Q3 2026.",
+    "source": "Illustrative data",
+    "units": "$ per new customer",
+    "period": "Q3 2026",
+    "data": [
+     {
+      "channel": "Paid social",
+      "cac": 24900
+     },
+     {
+      "channel": "Paid search",
+      "cac": 21400
+     },
+     {
+      "channel": "Events",
+      "cac": 18200
+     },
+     {
+      "channel": "Partners",
+      "cac": 9600
+     },
+     {
+      "channel": "Webinars",
+      "cac": 8300
+     },
+     {
+      "channel": "Organic",
+      "cac": 6100
+     }
+    ],
+    "encoding": {
+     "x": "channel",
+     "y": "cac"
+    },
+    "focus": [
+     "Organic"
+    ],
+    "format": {
+     "kind": "si",
+     "prefix": "$"
+    },
+    "options": {
+     "orientation": "horizontal",
+     "value_title": "CAC"
+    }
+   }
+  },
+  {
+   "spec": {
+    "type": "line",
+    "title": "MQL to SQL conversion rose every quarter this year",
+    "subtitle": "Share of MQLs accepted by sales as SQLs, by month.",
+    "source": "Illustrative data",
+    "units": "share of MQLs",
+    "data": [
+     {
+      "month": "2025-10",
+      "rate": 0.262
+     },
+     {
+      "month": "2025-11",
+      "rate": 0.268
+     },
+     {
+      "month": "2025-12",
+      "rate": 0.259
+     },
+     {
+      "month": "2026-01",
+      "rate": 0.271
+     },
+     {
+      "month": "2026-02",
+      "rate": 0.275
+     },
+     {
+      "month": "2026-03",
+      "rate": 0.281
+     },
+     {
+      "month": "2026-04",
+      "rate": 0.279
+     },
+     {
+      "month": "2026-05",
+      "rate": 0.288
+     },
+     {
+      "month": "2026-06",
+      "rate": 0.296
+     },
+     {
+      "month": "2026-07",
+      "rate": 0.305
+     },
+     {
+      "month": "2026-08",
+      "rate": 0.311
+     },
+     {
+      "month": "2026-09",
+      "rate": 0.32
+     }
+    ],
+    "encoding": {
+     "x": "month",
+     "y": "rate"
+    },
+    "format": {
+     "kind": "pct",
+     "precision": 0
+    },
+    "options": {
+     "series_label": "MQL to SQL",
+     "value_title": "Conversion"
+    }
+   }
+  }
+ ]
+}

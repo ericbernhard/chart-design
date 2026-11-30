@@ -1,471 +1,67 @@
 {
- "type": "parallel-coordinates",
- "title": "Dental groups are the smallest clinics and lead on every compliance measure",
- "subtitle": "48 clinics across five measures, last 12 months. Overdue certifications and incidents are inverted so higher is better on every axis.",
- "source": "Illustrative data",
- "note": "n = 48 clinics",
- "data": [
-  {
-   "clinic": "Redwood",
-   "type": "Hospital outpatient",
-   "Staff": 127,
-   "Training completion": 62.9,
-   "Logins per user": 1.9,
-   "Overdue certifications": 9.9,
-   "Incidents per 100 staff": 8.0
+  "type": "parallel-coordinates",
+  "title": "Dana R. tops quota attainment on mid-pack pipeline by winning over a third of her deals",
+  "subtitle": "23 account executives across five scorecard measures, FY2026 to date. Attainment is new ARR won against a $650k annual quota; cycle is inverted so higher is better; every other axis starts at zero.",
+  "source": "Illustrative data",
+  "period": "FY2026 to date",
+  "note": "n = 23 reps",
+  "encoding": {
+    "label": "rep",
+    "columns": [
+      "Pipeline created ($k)",
+      "Win rate (%)",
+      "Avg deal ($k)",
+      "Cycle (days)",
+      "Quota attainment (%)"
+    ]
   },
-  {
-   "clinic": "Parkside",
-   "type": "Hospital outpatient",
-   "Staff": 73,
-   "Training completion": 70.0,
-   "Logins per user": 2.4,
-   "Overdue certifications": 6.0,
-   "Incidents per 100 staff": 6.0
-  },
-  {
-   "clinic": "Mesa",
-   "type": "Hospital outpatient",
-   "Staff": 103,
-   "Training completion": 78.6,
-   "Logins per user": 6.4,
-   "Overdue certifications": 6.2,
-   "Incidents per 100 staff": 5.4
-  },
-  {
-   "clinic": "Pine Valley",
-   "type": "Hospital outpatient",
-   "Staff": 157,
-   "Training completion": 74.7,
-   "Logins per user": 4.8,
-   "Overdue certifications": 7.3,
-   "Incidents per 100 staff": 6.5
-  },
-  {
-   "clinic": "Silver Lake",
-   "type": "Hospital outpatient",
-   "Staff": 109,
-   "Training completion": 65.7,
-   "Logins per user": 1.9,
-   "Overdue certifications": 9.1,
-   "Incidents per 100 staff": 7.1
-  },
-  {
-   "clinic": "Highland",
-   "type": "Hospital outpatient",
-   "Staff": 83,
-   "Training completion": 62.1,
-   "Logins per user": 3.5,
-   "Overdue certifications": 8.4,
-   "Incidents per 100 staff": 6.7
-  },
-  {
-   "clinic": "Clearwater",
-   "type": "Hospital outpatient",
-   "Staff": 80,
-   "Training completion": 70.1,
-   "Logins per user": 5.3,
-   "Overdue certifications": 4.9,
-   "Incidents per 100 staff": 5.9
-  },
-  {
-   "clinic": "Rockport",
-   "type": "Hospital outpatient",
-   "Staff": 66,
-   "Training completion": 80.7,
-   "Logins per user": 5.6,
-   "Overdue certifications": 7.8,
-   "Incidents per 100 staff": 4.1
-  },
-  {
-   "clinic": "Crestwood",
-   "type": "Hospital outpatient",
-   "Staff": 80,
-   "Training completion": 91.4,
-   "Logins per user": 7.2,
-   "Overdue certifications": 0.7,
-   "Incidents per 100 staff": 4.3
-  },
-  {
-   "clinic": "Bayview",
-   "type": "Hospital outpatient",
-   "Staff": 161,
-   "Training completion": 69.0,
-   "Logins per user": 4.8,
-   "Overdue certifications": 11.7,
-   "Incidents per 100 staff": 8.2
-  },
-  {
-   "clinic": "Juniper",
-   "type": "Hospital outpatient",
-   "Staff": 66,
-   "Training completion": 76.6,
-   "Logins per user": 4.7,
-   "Overdue certifications": 8.3,
-   "Incidents per 100 staff": 5.6
-  },
-  {
-   "clinic": "Laurel",
-   "type": "Hospital outpatient",
-   "Staff": 91,
-   "Training completion": 74.4,
-   "Logins per user": 6.0,
-   "Overdue certifications": 6.1,
-   "Incidents per 100 staff": 5.3
-  },
-  {
-   "clinic": "Oak Hollow",
-   "type": "Hospital outpatient",
-   "Staff": 64,
-   "Training completion": 63.9,
-   "Logins per user": 2.6,
-   "Overdue certifications": 9.1,
-   "Incidents per 100 staff": 6.9
-  },
-  {
-   "clinic": "Southpoint",
-   "type": "Hospital outpatient",
-   "Staff": 165,
-   "Training completion": 67.7,
-   "Logins per user": 2.0,
-   "Overdue certifications": 11.0,
-   "Incidents per 100 staff": 5.9
-  },
-  {
-   "clinic": "Maple Grove",
-   "type": "Hospital outpatient",
-   "Staff": 85,
-   "Training completion": 75.8,
-   "Logins per user": 6.4,
-   "Overdue certifications": 8.1,
-   "Incidents per 100 staff": 6.0
-  },
-  {
-   "clinic": "Lakeside",
-   "type": "Urgent care",
-   "Staff": 44,
-   "Training completion": 49.5,
-   "Logins per user": 1.6,
-   "Overdue certifications": 12.4,
-   "Incidents per 100 staff": 7.9
-  },
-  {
-   "clinic": "Granite Falls",
-   "type": "Urgent care",
-   "Staff": 41,
-   "Training completion": 73.2,
-   "Logins per user": 4.7,
-   "Overdue certifications": 4.4,
-   "Incidents per 100 staff": 3.9
-  },
-  {
-   "clinic": "Elm Ridge",
-   "type": "Urgent care",
-   "Staff": 28,
-   "Training completion": 79.1,
-   "Logins per user": 6.7,
-   "Overdue certifications": 4.4,
-   "Incidents per 100 staff": 3.0
-  },
-  {
-   "clinic": "Harbor",
-   "type": "Urgent care",
-   "Staff": 15,
-   "Training completion": 68.5,
-   "Logins per user": 4.6,
-   "Overdue certifications": 7.0,
-   "Incidents per 100 staff": 3.6
-  },
-  {
-   "clinic": "Canyon",
-   "type": "Urgent care",
-   "Staff": 14,
-   "Training completion": 67.4,
-   "Logins per user": 5.1,
-   "Overdue certifications": 5.3,
-   "Incidents per 100 staff": 4.3
-  },
-  {
-   "clinic": "Glenwood",
-   "type": "Urgent care",
-   "Staff": 31,
-   "Training completion": 75.7,
-   "Logins per user": 5.6,
-   "Overdue certifications": 6.3,
-   "Incidents per 100 staff": 3.3
-  },
-  {
-   "clinic": "Greenfield",
-   "type": "Urgent care",
-   "Staff": 25,
-   "Training completion": 72.6,
-   "Logins per user": 3.3,
-   "Overdue certifications": 6.8,
-   "Incidents per 100 staff": 2.4
-  },
-  {
-   "clinic": "Northgate",
-   "type": "Urgent care",
-   "Staff": 47,
-   "Training completion": 87.2,
-   "Logins per user": 9.4,
-   "Overdue certifications": 3.2,
-   "Incidents per 100 staff": 1.6
-  },
-  {
-   "clinic": "Sunnyvale",
-   "type": "Urgent care",
-   "Staff": 55,
-   "Training completion": 72.9,
-   "Logins per user": 3.5,
-   "Overdue certifications": 9.2,
-   "Incidents per 100 staff": 6.1
-  },
-  {
-   "clinic": "Fox Run",
-   "type": "Urgent care",
-   "Staff": 25,
-   "Training completion": 70.3,
-   "Logins per user": 4.6,
-   "Overdue certifications": 7.6,
-   "Incidents per 100 staff": 4.6
-  },
-  {
-   "clinic": "Summit",
-   "type": "Urgent care",
-   "Staff": 40,
-   "Training completion": 64.2,
-   "Logins per user": 3.5,
-   "Overdue certifications": 6.4,
-   "Incidents per 100 staff": 4.3
-  },
-  {
-   "clinic": "Westbrook",
-   "type": "Urgent care",
-   "Staff": 32,
-   "Training completion": 89.0,
-   "Logins per user": 7.9,
-   "Overdue certifications": 0.7,
-   "Incidents per 100 staff": 3.6
-  },
-  {
-   "clinic": "Fairview",
-   "type": "Urgent care",
-   "Staff": 42,
-   "Training completion": 63.0,
-   "Logins per user": 2.6,
-   "Overdue certifications": 8.2,
-   "Incidents per 100 staff": 4.6
-  },
-  {
-   "clinic": "Cedar Park",
-   "type": "Urgent care",
-   "Staff": 51,
-   "Training completion": 63.4,
-   "Logins per user": 2.8,
-   "Overdue certifications": 8.9,
-   "Incidents per 100 staff": 5.0
-  },
-  {
-   "clinic": "Briar Hill",
-   "type": "Urgent care",
-   "Staff": 54,
-   "Training completion": 78.8,
-   "Logins per user": 4.8,
-   "Overdue certifications": 3.6,
-   "Incidents per 100 staff": 2.1
-  },
-  {
-   "clinic": "Meadowbrook",
-   "type": "Urgent care",
-   "Staff": 17,
-   "Training completion": 87.9,
-   "Logins per user": 7.1,
-   "Overdue certifications": 2.2,
-   "Incidents per 100 staff": 1.5
-  },
-  {
-   "clinic": "Ashford",
-   "type": "Urgent care",
-   "Staff": 79,
-   "Training completion": 71.4,
-   "Logins per user": 5.1,
-   "Overdue certifications": 7.6,
-   "Incidents per 100 staff": 5.8
-  },
-  {
-   "clinic": "Kingsley",
-   "type": "Dental group",
-   "Staff": 11,
-   "Training completion": 78.4,
-   "Logins per user": 5.6,
-   "Overdue certifications": 2.2,
-   "Incidents per 100 staff": 2.7
-  },
-  {
-   "clinic": "Seaside",
-   "type": "Dental group",
-   "Staff": 14,
-   "Training completion": 76.8,
-   "Logins per user": 6.4,
-   "Overdue certifications": 2.6,
-   "Incidents per 100 staff": 2.5
-  },
-  {
-   "clinic": "Springfield",
-   "type": "Dental group",
-   "Staff": 18,
-   "Training completion": 80.1,
-   "Logins per user": 7.1,
-   "Overdue certifications": 1.9,
-   "Incidents per 100 staff": 2.3
-  },
-  {
-   "clinic": "Woodland",
-   "type": "Dental group",
-   "Staff": 19,
-   "Training completion": 81.3,
-   "Logins per user": 8.3,
-   "Overdue certifications": 1.4,
-   "Incidents per 100 staff": 1.6
-  },
-  {
-   "clinic": "Valley View",
-   "type": "Dental group",
-   "Staff": 12,
-   "Training completion": 75.2,
-   "Logins per user": 6.6,
-   "Overdue certifications": 3.1,
-   "Incidents per 100 staff": 1.0
-  },
-  {
-   "clinic": "Riverside",
-   "type": "Dental group",
-   "Staff": 18,
-   "Training completion": 78.4,
-   "Logins per user": 5.9,
-   "Overdue certifications": 5.0,
-   "Incidents per 100 staff": 0.8
-  },
-  {
-   "clinic": "Thornton",
-   "type": "Dental group",
-   "Staff": 31,
-   "Training completion": 74.2,
-   "Logins per user": 6.8,
-   "Overdue certifications": 4.2,
-   "Incidents per 100 staff": 3.5
-  },
-  {
-   "clinic": "Willow Creek",
-   "type": "Dental group",
-   "Staff": 10,
-   "Training completion": 87.6,
-   "Logins per user": 7.2,
-   "Overdue certifications": 1.0,
-   "Incidents per 100 staff": 1.7
-  },
-  {
-   "clinic": "Westfield",
-   "type": "Dental group",
-   "Staff": 31,
-   "Training completion": 92.0,
-   "Logins per user": 8.3,
-   "Overdue certifications": 0.9,
-   "Incidents per 100 staff": 0.3
-  },
-  {
-   "clinic": "Hillcrest",
-   "type": "Dental group",
-   "Staff": 21,
-   "Training completion": 82.0,
-   "Logins per user": 4.2,
-   "Overdue certifications": 3.4,
-   "Incidents per 100 staff": 2.2
-  },
-  {
-   "clinic": "Dunmore",
-   "type": "Dental group",
-   "Staff": 15,
-   "Training completion": 67.5,
-   "Logins per user": 5.8,
-   "Overdue certifications": 3.9,
-   "Incidents per 100 staff": 3.4
-  },
-  {
-   "clinic": "Brookfield",
-   "type": "Dental group",
-   "Staff": 25,
-   "Training completion": 90.9,
-   "Logins per user": 8.6,
-   "Overdue certifications": 3.1,
-   "Incidents per 100 staff": 1.9
-  },
-  {
-   "clinic": "Ironwood",
-   "type": "Dental group",
-   "Staff": 16,
-   "Training completion": 79.6,
-   "Logins per user": 7.0,
-   "Overdue certifications": 5.0,
-   "Incidents per 100 staff": 3.9
-  },
-  {
-   "clinic": "Stonebridge",
-   "type": "Dental group",
-   "Staff": 22,
-   "Training completion": 81.1,
-   "Logins per user": 4.9,
-   "Overdue certifications": 7.8,
-   "Incidents per 100 staff": 2.5
-  },
-  {
-   "clinic": "Millbrook",
-   "type": "Dental group",
-   "Staff": 21,
-   "Training completion": 92.4,
-   "Logins per user": 9.6,
-   "Overdue certifications": 0.2,
-   "Incidents per 100 staff": 1.4
-  },
-  {
-   "clinic": "Eastgate",
-   "type": "Dental group",
-   "Staff": 14,
-   "Training completion": 82.0,
-   "Logins per user": 6.7,
-   "Overdue certifications": 2.6,
-   "Incidents per 100 staff": 1.9
-  }
- ],
- "encoding": {
-  "label": "clinic",
-  "group": "type",
-  "columns": [
-   "Staff",
-   "Training completion",
-   "Logins per user",
-   "Overdue certifications",
-   "Incidents per 100 staff"
-  ]
- },
- "focus": [
-  "Dental group"
- ],
- "options": {
-  "invert": [
-   "Overdue certifications",
-   "Incidents per 100 staff"
+  "focus": [
+    "Dana R."
   ],
-  "callout_space": 190
- },
- "annotations": [
-  {
-   "target": "Dental group",
-   "text": "Small teams: one office manager chases every certification",
-   "dx": 16,
-   "dy": 44,
-   "width": 175
-  }
- ]
+  "options": {
+    "invert": [
+      "Cycle (days)"
+    ],
+    "callout_space": 215,
+    "zero": [
+      "Pipeline created ($k)",
+      "Win rate (%)",
+      "Avg deal ($k)",
+      "Quota attainment (%)"
+    ]
+  },
+  "annotations": [
+    {
+      "target": "Dana R.",
+      "text": "Runs a mutual close plan on every deal past the demo stage",
+      "dx": 14,
+      "dy": 46,
+      "width": 150
+    }
+  ],
+  "data": [
+    {"rep": "Avery B.", "Pipeline created ($k)": 2033, "Win rate (%)": 19, "Avg deal ($k)": 14.8, "Cycle (days)": 96, "Quota attainment (%)": 60},
+    {"rep": "Blake C.", "Pipeline created ($k)": 2309, "Win rate (%)": 24, "Avg deal ($k)": 19.1, "Cycle (days)": 72, "Quota attainment (%)": 85},
+    {"rep": "Casey D.", "Pipeline created ($k)": 2524, "Win rate (%)": 23, "Avg deal ($k)": 21.6, "Cycle (days)": 85, "Quota attainment (%)": 88},
+    {"rep": "Dana R.", "Pipeline created ($k)": 2150, "Win rate (%)": 35, "Avg deal ($k)": 17.5, "Cycle (days)": 58, "Quota attainment (%)": 116},
+    {"rep": "Drew F.", "Pipeline created ($k)": 2675, "Win rate (%)": 21, "Avg deal ($k)": 14.7, "Cycle (days)": 62, "Quota attainment (%)": 88},
+    {"rep": "Emery G.", "Pipeline created ($k)": 2512, "Win rate (%)": 19, "Avg deal ($k)": 20.2, "Cycle (days)": 83, "Quota attainment (%)": 72},
+    {"rep": "Finley H.", "Pipeline created ($k)": 1583, "Win rate (%)": 25, "Avg deal ($k)": 13.4, "Cycle (days)": 94, "Quota attainment (%)": 61},
+    {"rep": "Gray J.", "Pipeline created ($k)": 2677, "Win rate (%)": 19, "Avg deal ($k)": 21.0, "Cycle (days)": 88, "Quota attainment (%)": 79},
+    {"rep": "Harper K.", "Pipeline created ($k)": 1675, "Win rate (%)": 24, "Avg deal ($k)": 14.4, "Cycle (days)": 96, "Quota attainment (%)": 61},
+    {"rep": "Jordan L.", "Pipeline created ($k)": 2464, "Win rate (%)": 27, "Avg deal ($k)": 13.6, "Cycle (days)": 69, "Quota attainment (%)": 102},
+    {"rep": "Kai M.", "Pipeline created ($k)": 2368, "Win rate (%)": 23, "Avg deal ($k)": 15.0, "Cycle (days)": 95, "Quota attainment (%)": 84},
+    {"rep": "Logan N.", "Pipeline created ($k)": 2685, "Win rate (%)": 20, "Avg deal ($k)": 14.6, "Cycle (days)": 85, "Quota attainment (%)": 83},
+    {"rep": "Morgan P.", "Pipeline created ($k)": 2070, "Win rate (%)": 24, "Avg deal ($k)": 18.4, "Cycle (days)": 73, "Quota attainment (%)": 75},
+    {"rep": "Noel R.", "Pipeline created ($k)": 1530, "Win rate (%)": 18, "Avg deal ($k)": 18.0, "Cycle (days)": 88, "Quota attainment (%)": 43},
+    {"rep": "Parker S.", "Pipeline created ($k)": 2096, "Win rate (%)": 24, "Avg deal ($k)": 18.9, "Cycle (days)": 95, "Quota attainment (%)": 79},
+    {"rep": "Quinn T.", "Pipeline created ($k)": 2417, "Win rate (%)": 20, "Avg deal ($k)": 14.5, "Cycle (days)": 58, "Quota attainment (%)": 75},
+    {"rep": "Reese V.", "Pipeline created ($k)": 1555, "Win rate (%)": 26, "Avg deal ($k)": 22.6, "Cycle (days)": 89, "Quota attainment (%)": 61},
+    {"rep": "Rowan W.", "Pipeline created ($k)": 1653, "Win rate (%)": 24, "Avg deal ($k)": 14.4, "Cycle (days)": 95, "Quota attainment (%)": 60},
+    {"rep": "Sage B.", "Pipeline created ($k)": 2418, "Win rate (%)": 24, "Avg deal ($k)": 19.7, "Cycle (days)": 74, "Quota attainment (%)": 91},
+    {"rep": "Skyler C.", "Pipeline created ($k)": 2688, "Win rate (%)": 27, "Avg deal ($k)": 15.7, "Cycle (days)": 75, "Quota attainment (%)": 110},
+    {"rep": "Taylor D.", "Pipeline created ($k)": 2527, "Win rate (%)": 24, "Avg deal ($k)": 17.5, "Cycle (days)": 75, "Quota attainment (%)": 93},
+    {"rep": "Toby F.", "Pipeline created ($k)": 2855, "Win rate (%)": 20, "Avg deal ($k)": 15.3, "Cycle (days)": 86, "Quota attainment (%)": 87},
+    {"rep": "Wren G.", "Pipeline created ($k)": 1888, "Win rate (%)": 26, "Avg deal ($k)": 16.6, "Cycle (days)": 97, "Quota attainment (%)": 75}
+  ]
 }

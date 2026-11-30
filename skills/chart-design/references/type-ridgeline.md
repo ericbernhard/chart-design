@@ -11,12 +11,12 @@
 ```json
 {
   "type": "ridgeline",
-  "title": "December deliveries took two days longer than usual and spread three times as wide",
+  "title": "Webinar leads reach sales in a median 3.5 days; content leads take three weeks",
   "source": "Illustrative data",
-  "data": [{"month": "Jan", "days": 3.4}, {"month": "Dec", "days": 6.8}],
-  "encoding": {"x": "days", "group": "month"},
-  "focus": ["Dec"],
-  "options": {"domain": [0, null], "x_title": "Days to delivery"}
+  "data": [{"channel": "Webinars", "days": 4.2}, {"channel": "Content", "days": 30.2}],
+  "encoding": {"x": "days", "group": "channel"},
+  "focus": ["Content"],
+  "options": {"domain": [0, null], "sort": "median-asc", "x_title": "Days from MQL to SQL"}
 }
 ```
 

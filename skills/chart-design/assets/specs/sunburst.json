@@ -1,26 +1,119 @@
 {
   "type": "sunburst",
-  "title": "Two in five support tickets are about billing",
-  "subtitle": "Support tickets by topic and subtopic, third quarter.",
+  "title": "One webinar series brought in more leads than all of paid social",
+  "subtitle": "New leads by channel (inner ring) and campaign (outer ring), January to October 2026.",
   "source": "Illustrative data",
-  "units": "tickets",
-  "period": "Q3 2026",
+  "units": "leads",
+  "period": "January to October 2026",
   "data": {
-    "name": "All tickets",
+    "name": "All leads",
     "children": [
-      {"name": "Billing", "children": [
-        {"name": "Refunds", "value": 1840}, {"name": "Invoices", "value": 1210},
-        {"name": "Plan changes", "value": 960}, {"name": "Failed cards", "value": 640}]},
-      {"name": "Login", "children": [
-        {"name": "Password reset", "value": 1520}, {"name": "SSO", "value": 880}, {"name": "2FA", "value": 470}]},
-      {"name": "Integrations", "children": [
-        {"name": "EHR sync", "value": 1150}, {"name": "Calendar", "value": 540}, {"name": "API keys", "value": 310}]},
-      {"name": "Reports", "children": [
-        {"name": "Exports", "value": 720}, {"name": "Dashboards", "value": 480}]},
-      {"name": "Other", "value": 690}
+      {
+        "name": "Webinars",
+        "children": [
+          {
+            "name": "AI playbook",
+            "value": 1950
+          },
+          {
+            "name": "Live demos",
+            "value": 820
+          },
+          {
+            "name": "Panels",
+            "value": 430
+          }
+        ]
+      },
+      {
+        "name": "Paid search",
+        "children": [
+          {
+            "name": "Category",
+            "value": 2300
+          },
+          {
+            "name": "Brand",
+            "value": 2100
+          },
+          {
+            "name": "Competitor",
+            "value": 1400
+          }
+        ]
+      },
+      {
+        "name": "Organic",
+        "children": [
+          {
+            "name": "Blog",
+            "value": 2400
+          },
+          {
+            "name": "Comparison",
+            "value": 1300
+          },
+          {
+            "name": "Templates",
+            "value": 900
+          }
+        ]
+      },
+      {
+        "name": "Paid social",
+        "children": [
+          {
+            "name": "Lead forms",
+            "value": 1150
+          },
+          {
+            "name": "Retargeting",
+            "value": 520
+          }
+        ]
+      },
+      {
+        "name": "Partners",
+        "children": [
+          {
+            "name": "Referrals",
+            "value": 760
+          },
+          {
+            "name": "Marketplace",
+            "value": 540
+          }
+        ]
+      },
+      {
+        "name": "Events",
+        "children": [
+          {
+            "name": "Trade shows",
+            "value": 940
+          },
+          {
+            "name": "Dinners",
+            "value": 310
+          }
+        ]
+      }
     ]
   },
   "format": "si",
-  "focus": ["Billing / Refunds"],
-  "annotations": [{"target": "Billing / Refunds", "text": "Refund requests doubled after the annual-plan price change in July", "dy": -40, "width": 200}]
+  "options": {
+    "sort": "none",
+    "callout_width": 250
+  },
+  "focus": [
+    "Webinars / AI playbook"
+  ],
+  "annotations": [
+    {
+      "target": "Webinars / AI playbook",
+      "text": "1,950 leads from six AI playbook sessions; paid social brought 1,670 all year",
+      "dy": 40,
+      "width": 230
+    }
+  ]
 }

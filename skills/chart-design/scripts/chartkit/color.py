@@ -1,6 +1,8 @@
 """Color math: parsing, compositing, WCAG contrast, ramp interpolation."""
 from __future__ import annotations
 
+import math
+
 import re
 
 _RGBA_RE = re.compile(r"rgba?\(\s*([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)\s*(?:,\s*([\d.]+)\s*)?\)")
@@ -79,3 +81,26 @@ def interpolate(stops: list[str], t: float) -> str:
     f = pos - i
     a, b = parse(stops[i]), parse(stops[i + 1])
     return to_hex(tuple(a[k] + (b[k] - a[k]) * f for k in range(3)))
+
+
+def lch(color: str) -> tuple[float, float, float]:
+    """CIE LCh (D65): lightness, chroma, hue in degrees."""
+    r, g, b, _ = parse(color)
+    R, G, B = (_lin(v) for v in (r, g, b))
+    x = (0.4124 * R + 0.3576 * G + 0.1805 * B) / 0.95047
+    y = 0.2126 * R + 0.7152 * G + 0.0722 * B
+    z = (0.0193 * R + 0.1192 * G + 0.9505 * B) / 1.08883
+    f = lambda t: t ** (1 / 3) if t > 0.008856 else 7.787 * t + 16 / 116  # noqa: E731
+    fx, fy, fz = f(x), f(y), f(z)
+    L, a, bb = 116 * fy - 16, 500 * (fx - fy), 200 * (fy - fz)
+    return L, math.hypot(a, bb), math.degrees(math.atan2(bb, a)) % 360
+
+
+def same_hue(c1: str, c2: str, within: float = 18.0) -> bool:
+    """True when two chromatic colors sit within `within` degrees of hue (greys never match)."""
+    _, ch1, h1 = lch(c1)
+    _, ch2, h2 = lch(c2)
+    if ch1 < 12 or ch2 < 12:
+        return False
+    d = abs(h1 - h2) % 360
+    return min(d, 360 - d) < within

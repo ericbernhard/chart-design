@@ -11,12 +11,12 @@
 ```json
 {
   "type": "connected-scatter",
-  "title": "Conversion stayed flat while ad spend doubled, then climbed once onboarding changed",
+  "title": "Tickets per agent fell by a third after the help center launched, with no new hires",
   "source": "Illustrative data",
-  "data": [{"quarter": "2023 Q1", "spend": 58, "conversion": 0.092}, {"quarter": "2023 Q2", "spend": 66, "conversion": 0.095}],
-  "encoding": {"x": "spend", "y": "conversion", "order": "quarter"},
-  "focus": ["2024 Q4"],
-  "options": {"label_every": 2, "x_format": {"prefix": "$", "suffix": "k"}, "y_format": "pct"}
+  "data": [{"quarter": "2026 Q3", "agents": 18, "tickets_per_agent": 280}, {"quarter": "2024 Q1", "agents": 10, "tickets_per_agent": 410}],
+  "encoding": {"x": "agents", "y": "tickets_per_agent", "order": "quarter"},
+  "focus": ["2026 Q3"],
+  "options": {"x_title": "Support agents", "y_title": "Tickets per agent per month", "x_format": "int", "y_format": "int", "label_every": 0, "x_zero": true, "y_zero": true}
 }
 ```
 
@@ -29,6 +29,7 @@
 | Option | Default | Effect |
 |---|---|---|
 | `label_every` | `0` (start, end and focus only) | Also label every nth period, where it fits without collision |
+| `x_zero` / `y_zero` | `false` | Force that axis to start at zero: use it for any rate, money or retention axis |
 | `x_title` / `y_title`, `x_format` / `y_format` | — | As in [scatter](type-scatter.md) |
 
 **Anchors:** each `order` value, and any `"x,y"` pair in data units.

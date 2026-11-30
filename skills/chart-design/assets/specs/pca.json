@@ -1,516 +1,97 @@
 {
- "type": "pca",
- "title": "Engagement explains most of how clinics differ, and Lakeside is the outlier",
- "subtitle": "48 clinics placed by their first two principal components across six standardized compliance measures.",
- "source": "Illustrative data",
- "note": "n = 48 \u00b7 variables standardized",
- "data": [
-  {
-   "clinic": "Redwood",
-   "type": "Hospital outpatient",
-   "Staff": 127,
-   "Training completion": 62.9,
-   "Policy sign-off": 68.5,
-   "Logins per user": 1.9,
-   "Overdue certifications": 9.9,
-   "Incidents per 100 staff": 8.0
+  "type": "pca",
+  "title": "Usage separates the three segments, and one SMB account already works like Enterprise",
+  "subtitle": "60 customer accounts placed by the first two principal components of six standardized usage measures, October 2026.",
+  "source": "Illustrative data",
+  "period": "October 2026",
+  "note": "n = 60 · variables standardized",
+  "encoding": {
+    "label": "account",
+    "group": "segment",
+    "columns": [
+      "Seats",
+      "Integrations",
+      "API calls (k/day)",
+      "Features used",
+      "Logins per user",
+      "Tickets per 10 seats"
+    ]
   },
-  {
-   "clinic": "Parkside",
-   "type": "Hospital outpatient",
-   "Staff": 73,
-   "Training completion": 70.0,
-   "Policy sign-off": 72.5,
-   "Logins per user": 2.4,
-   "Overdue certifications": 6.0,
-   "Incidents per 100 staff": 6.0
+  "focus": [
+    "Acct 2078"
+  ],
+  "options": {
+    "pc_format": "fixed1"
   },
-  {
-   "clinic": "Mesa",
-   "type": "Hospital outpatient",
-   "Staff": 103,
-   "Training completion": 78.6,
-   "Policy sign-off": 82.2,
-   "Logins per user": 6.4,
-   "Overdue certifications": 6.2,
-   "Incidents per 100 staff": 5.4
-  },
-  {
-   "clinic": "Pine Valley",
-   "type": "Hospital outpatient",
-   "Staff": 157,
-   "Training completion": 74.7,
-   "Policy sign-off": 76.2,
-   "Logins per user": 4.8,
-   "Overdue certifications": 7.3,
-   "Incidents per 100 staff": 6.5
-  },
-  {
-   "clinic": "Silver Lake",
-   "type": "Hospital outpatient",
-   "Staff": 109,
-   "Training completion": 65.7,
-   "Policy sign-off": 81.2,
-   "Logins per user": 1.9,
-   "Overdue certifications": 9.1,
-   "Incidents per 100 staff": 7.1
-  },
-  {
-   "clinic": "Highland",
-   "type": "Hospital outpatient",
-   "Staff": 83,
-   "Training completion": 62.1,
-   "Policy sign-off": 63.4,
-   "Logins per user": 3.5,
-   "Overdue certifications": 8.4,
-   "Incidents per 100 staff": 6.7
-  },
-  {
-   "clinic": "Clearwater",
-   "type": "Hospital outpatient",
-   "Staff": 80,
-   "Training completion": 70.1,
-   "Policy sign-off": 73.3,
-   "Logins per user": 5.3,
-   "Overdue certifications": 4.9,
-   "Incidents per 100 staff": 5.9
-  },
-  {
-   "clinic": "Rockport",
-   "type": "Hospital outpatient",
-   "Staff": 66,
-   "Training completion": 80.7,
-   "Policy sign-off": 85.6,
-   "Logins per user": 5.6,
-   "Overdue certifications": 7.8,
-   "Incidents per 100 staff": 4.1
-  },
-  {
-   "clinic": "Crestwood",
-   "type": "Hospital outpatient",
-   "Staff": 80,
-   "Training completion": 91.4,
-   "Policy sign-off": 90.5,
-   "Logins per user": 7.2,
-   "Overdue certifications": 0.7,
-   "Incidents per 100 staff": 4.3
-  },
-  {
-   "clinic": "Bayview",
-   "type": "Hospital outpatient",
-   "Staff": 161,
-   "Training completion": 69.0,
-   "Policy sign-off": 73.4,
-   "Logins per user": 4.8,
-   "Overdue certifications": 11.7,
-   "Incidents per 100 staff": 8.2
-  },
-  {
-   "clinic": "Juniper",
-   "type": "Hospital outpatient",
-   "Staff": 66,
-   "Training completion": 76.6,
-   "Policy sign-off": 72.0,
-   "Logins per user": 4.7,
-   "Overdue certifications": 8.3,
-   "Incidents per 100 staff": 5.6
-  },
-  {
-   "clinic": "Laurel",
-   "type": "Hospital outpatient",
-   "Staff": 91,
-   "Training completion": 74.4,
-   "Policy sign-off": 82.5,
-   "Logins per user": 6.0,
-   "Overdue certifications": 6.1,
-   "Incidents per 100 staff": 5.3
-  },
-  {
-   "clinic": "Oak Hollow",
-   "type": "Hospital outpatient",
-   "Staff": 64,
-   "Training completion": 63.9,
-   "Policy sign-off": 70.5,
-   "Logins per user": 2.6,
-   "Overdue certifications": 9.1,
-   "Incidents per 100 staff": 6.9
-  },
-  {
-   "clinic": "Southpoint",
-   "type": "Hospital outpatient",
-   "Staff": 165,
-   "Training completion": 67.7,
-   "Policy sign-off": 68.4,
-   "Logins per user": 2.0,
-   "Overdue certifications": 11.0,
-   "Incidents per 100 staff": 5.9
-  },
-  {
-   "clinic": "Maple Grove",
-   "type": "Hospital outpatient",
-   "Staff": 85,
-   "Training completion": 75.8,
-   "Policy sign-off": 82.8,
-   "Logins per user": 6.4,
-   "Overdue certifications": 8.1,
-   "Incidents per 100 staff": 6.0
-  },
-  {
-   "clinic": "Lakeside",
-   "type": "Urgent care",
-   "Staff": 44,
-   "Training completion": 49.5,
-   "Policy sign-off": 58.0,
-   "Logins per user": 1.6,
-   "Overdue certifications": 12.4,
-   "Incidents per 100 staff": 7.9
-  },
-  {
-   "clinic": "Granite Falls",
-   "type": "Urgent care",
-   "Staff": 41,
-   "Training completion": 73.2,
-   "Policy sign-off": 79.3,
-   "Logins per user": 4.7,
-   "Overdue certifications": 4.4,
-   "Incidents per 100 staff": 3.9
-  },
-  {
-   "clinic": "Elm Ridge",
-   "type": "Urgent care",
-   "Staff": 28,
-   "Training completion": 79.1,
-   "Policy sign-off": 80.9,
-   "Logins per user": 6.7,
-   "Overdue certifications": 4.4,
-   "Incidents per 100 staff": 3.0
-  },
-  {
-   "clinic": "Harbor",
-   "type": "Urgent care",
-   "Staff": 15,
-   "Training completion": 68.5,
-   "Policy sign-off": 74.6,
-   "Logins per user": 4.6,
-   "Overdue certifications": 7.0,
-   "Incidents per 100 staff": 3.6
-  },
-  {
-   "clinic": "Canyon",
-   "type": "Urgent care",
-   "Staff": 14,
-   "Training completion": 67.4,
-   "Policy sign-off": 77.6,
-   "Logins per user": 5.1,
-   "Overdue certifications": 5.3,
-   "Incidents per 100 staff": 4.3
-  },
-  {
-   "clinic": "Glenwood",
-   "type": "Urgent care",
-   "Staff": 31,
-   "Training completion": 75.7,
-   "Policy sign-off": 76.5,
-   "Logins per user": 5.6,
-   "Overdue certifications": 6.3,
-   "Incidents per 100 staff": 3.3
-  },
-  {
-   "clinic": "Greenfield",
-   "type": "Urgent care",
-   "Staff": 25,
-   "Training completion": 72.6,
-   "Policy sign-off": 78.8,
-   "Logins per user": 3.3,
-   "Overdue certifications": 6.8,
-   "Incidents per 100 staff": 2.4
-  },
-  {
-   "clinic": "Northgate",
-   "type": "Urgent care",
-   "Staff": 47,
-   "Training completion": 87.2,
-   "Policy sign-off": 85.5,
-   "Logins per user": 9.4,
-   "Overdue certifications": 3.2,
-   "Incidents per 100 staff": 1.6
-  },
-  {
-   "clinic": "Sunnyvale",
-   "type": "Urgent care",
-   "Staff": 55,
-   "Training completion": 72.9,
-   "Policy sign-off": 69.7,
-   "Logins per user": 3.5,
-   "Overdue certifications": 9.2,
-   "Incidents per 100 staff": 6.1
-  },
-  {
-   "clinic": "Fox Run",
-   "type": "Urgent care",
-   "Staff": 25,
-   "Training completion": 70.3,
-   "Policy sign-off": 72.2,
-   "Logins per user": 4.6,
-   "Overdue certifications": 7.6,
-   "Incidents per 100 staff": 4.6
-  },
-  {
-   "clinic": "Summit",
-   "type": "Urgent care",
-   "Staff": 40,
-   "Training completion": 64.2,
-   "Policy sign-off": 74.1,
-   "Logins per user": 3.5,
-   "Overdue certifications": 6.4,
-   "Incidents per 100 staff": 4.3
-  },
-  {
-   "clinic": "Westbrook",
-   "type": "Urgent care",
-   "Staff": 32,
-   "Training completion": 89.0,
-   "Policy sign-off": 87.5,
-   "Logins per user": 7.9,
-   "Overdue certifications": 0.7,
-   "Incidents per 100 staff": 3.6
-  },
-  {
-   "clinic": "Fairview",
-   "type": "Urgent care",
-   "Staff": 42,
-   "Training completion": 63.0,
-   "Policy sign-off": 71.1,
-   "Logins per user": 2.6,
-   "Overdue certifications": 8.2,
-   "Incidents per 100 staff": 4.6
-  },
-  {
-   "clinic": "Cedar Park",
-   "type": "Urgent care",
-   "Staff": 51,
-   "Training completion": 63.4,
-   "Policy sign-off": 70.2,
-   "Logins per user": 2.8,
-   "Overdue certifications": 8.9,
-   "Incidents per 100 staff": 5.0
-  },
-  {
-   "clinic": "Briar Hill",
-   "type": "Urgent care",
-   "Staff": 54,
-   "Training completion": 78.8,
-   "Policy sign-off": 79.5,
-   "Logins per user": 4.8,
-   "Overdue certifications": 3.6,
-   "Incidents per 100 staff": 2.1
-  },
-  {
-   "clinic": "Meadowbrook",
-   "type": "Urgent care",
-   "Staff": 17,
-   "Training completion": 87.9,
-   "Policy sign-off": 84.8,
-   "Logins per user": 7.1,
-   "Overdue certifications": 2.2,
-   "Incidents per 100 staff": 1.5
-  },
-  {
-   "clinic": "Ashford",
-   "type": "Urgent care",
-   "Staff": 79,
-   "Training completion": 71.4,
-   "Policy sign-off": 69.0,
-   "Logins per user": 5.1,
-   "Overdue certifications": 7.6,
-   "Incidents per 100 staff": 5.8
-  },
-  {
-   "clinic": "Kingsley",
-   "type": "Dental group",
-   "Staff": 11,
-   "Training completion": 78.4,
-   "Policy sign-off": 80.5,
-   "Logins per user": 5.6,
-   "Overdue certifications": 2.2,
-   "Incidents per 100 staff": 2.7
-  },
-  {
-   "clinic": "Seaside",
-   "type": "Dental group",
-   "Staff": 14,
-   "Training completion": 76.8,
-   "Policy sign-off": 79.3,
-   "Logins per user": 6.4,
-   "Overdue certifications": 2.6,
-   "Incidents per 100 staff": 2.5
-  },
-  {
-   "clinic": "Springfield",
-   "type": "Dental group",
-   "Staff": 18,
-   "Training completion": 80.1,
-   "Policy sign-off": 86.8,
-   "Logins per user": 7.1,
-   "Overdue certifications": 1.9,
-   "Incidents per 100 staff": 2.3
-  },
-  {
-   "clinic": "Woodland",
-   "type": "Dental group",
-   "Staff": 19,
-   "Training completion": 81.3,
-   "Policy sign-off": 79.8,
-   "Logins per user": 8.3,
-   "Overdue certifications": 1.4,
-   "Incidents per 100 staff": 1.6
-  },
-  {
-   "clinic": "Valley View",
-   "type": "Dental group",
-   "Staff": 12,
-   "Training completion": 75.2,
-   "Policy sign-off": 79.2,
-   "Logins per user": 6.6,
-   "Overdue certifications": 3.1,
-   "Incidents per 100 staff": 1.0
-  },
-  {
-   "clinic": "Riverside",
-   "type": "Dental group",
-   "Staff": 18,
-   "Training completion": 78.4,
-   "Policy sign-off": 87.9,
-   "Logins per user": 5.9,
-   "Overdue certifications": 5.0,
-   "Incidents per 100 staff": 0.8
-  },
-  {
-   "clinic": "Thornton",
-   "type": "Dental group",
-   "Staff": 31,
-   "Training completion": 74.2,
-   "Policy sign-off": 80.0,
-   "Logins per user": 6.8,
-   "Overdue certifications": 4.2,
-   "Incidents per 100 staff": 3.5
-  },
-  {
-   "clinic": "Willow Creek",
-   "type": "Dental group",
-   "Staff": 10,
-   "Training completion": 87.6,
-   "Policy sign-off": 91.1,
-   "Logins per user": 7.2,
-   "Overdue certifications": 1.0,
-   "Incidents per 100 staff": 1.7
-  },
-  {
-   "clinic": "Westfield",
-   "type": "Dental group",
-   "Staff": 31,
-   "Training completion": 92.0,
-   "Policy sign-off": 97.1,
-   "Logins per user": 8.3,
-   "Overdue certifications": 0.9,
-   "Incidents per 100 staff": 0.3
-  },
-  {
-   "clinic": "Hillcrest",
-   "type": "Dental group",
-   "Staff": 21,
-   "Training completion": 82.0,
-   "Policy sign-off": 85.0,
-   "Logins per user": 4.2,
-   "Overdue certifications": 3.4,
-   "Incidents per 100 staff": 2.2
-  },
-  {
-   "clinic": "Dunmore",
-   "type": "Dental group",
-   "Staff": 15,
-   "Training completion": 67.5,
-   "Policy sign-off": 68.4,
-   "Logins per user": 5.8,
-   "Overdue certifications": 3.9,
-   "Incidents per 100 staff": 3.4
-  },
-  {
-   "clinic": "Brookfield",
-   "type": "Dental group",
-   "Staff": 25,
-   "Training completion": 90.9,
-   "Policy sign-off": 87.6,
-   "Logins per user": 8.6,
-   "Overdue certifications": 3.1,
-   "Incidents per 100 staff": 1.9
-  },
-  {
-   "clinic": "Ironwood",
-   "type": "Dental group",
-   "Staff": 16,
-   "Training completion": 79.6,
-   "Policy sign-off": 72.4,
-   "Logins per user": 7.0,
-   "Overdue certifications": 5.0,
-   "Incidents per 100 staff": 3.9
-  },
-  {
-   "clinic": "Stonebridge",
-   "type": "Dental group",
-   "Staff": 22,
-   "Training completion": 81.1,
-   "Policy sign-off": 86.6,
-   "Logins per user": 4.9,
-   "Overdue certifications": 7.8,
-   "Incidents per 100 staff": 2.5
-  },
-  {
-   "clinic": "Millbrook",
-   "type": "Dental group",
-   "Staff": 21,
-   "Training completion": 92.4,
-   "Policy sign-off": 93.9,
-   "Logins per user": 9.6,
-   "Overdue certifications": 0.2,
-   "Incidents per 100 staff": 1.4
-  },
-  {
-   "clinic": "Eastgate",
-   "type": "Dental group",
-   "Staff": 14,
-   "Training completion": 82.0,
-   "Policy sign-off": 83.0,
-   "Logins per user": 6.7,
-   "Overdue certifications": 2.6,
-   "Incidents per 100 staff": 1.9
-  }
- ],
- "encoding": {
-  "label": "clinic",
-  "group": "type",
-  "columns": [
-   "Staff",
-   "Training completion",
-   "Policy sign-off",
-   "Logins per user",
-   "Overdue certifications",
-   "Incidents per 100 staff"
+  "annotations": [
+    {
+      "target": "Acct 2078",
+      "text": "22 seats, but 5 integrations and enterprise-level API use: flagged to its AE for expansion",
+      "dx": 30,
+      "dy": 36,
+      "width": 230
+    }
+  ],
+  "data": [
+    {"account": "Acct 2013", "segment": "SMB", "Seats": 13, "Integrations": 1, "API calls (k/day)": 0.2, "Features used": 6, "Logins per user": 3.7, "Tickets per 10 seats": 1.9},
+    {"account": "Acct 2026", "segment": "SMB", "Seats": 11, "Integrations": 0, "API calls (k/day)": 0.2, "Features used": 12, "Logins per user": 3.5, "Tickets per 10 seats": 1.4},
+    {"account": "Acct 2039", "segment": "SMB", "Seats": 15, "Integrations": 1, "API calls (k/day)": 0.2, "Features used": 8, "Logins per user": 4.2, "Tickets per 10 seats": 1.2},
+    {"account": "Acct 2052", "segment": "SMB", "Seats": 7, "Integrations": 1, "API calls (k/day)": 0.1, "Features used": 9, "Logins per user": 3.1, "Tickets per 10 seats": 1.9},
+    {"account": "Acct 2065", "segment": "SMB", "Seats": 12, "Integrations": 1, "API calls (k/day)": 0.2, "Features used": 5, "Logins per user": 3.3, "Tickets per 10 seats": 1.9},
+    {"account": "Acct 2078", "segment": "SMB", "Seats": 22, "Integrations": 5, "API calls (k/day)": 21.0, "Features used": 15, "Logins per user": 3.1, "Tickets per 10 seats": 0.9},
+    {"account": "Acct 2091", "segment": "SMB", "Seats": 8, "Integrations": 0, "API calls (k/day)": 0.2, "Features used": 8, "Logins per user": 4.8, "Tickets per 10 seats": 1.4},
+    {"account": "Acct 2104", "segment": "SMB", "Seats": 5, "Integrations": 0, "API calls (k/day)": 0.3, "Features used": 3, "Logins per user": 4.4, "Tickets per 10 seats": 1.6},
+    {"account": "Acct 2117", "segment": "SMB", "Seats": 21, "Integrations": 1, "API calls (k/day)": 0.2, "Features used": 7, "Logins per user": 5.1, "Tickets per 10 seats": 1.1},
+    {"account": "Acct 2130", "segment": "SMB", "Seats": 12, "Integrations": 1, "API calls (k/day)": 0.2, "Features used": 9, "Logins per user": 4.4, "Tickets per 10 seats": 1.6},
+    {"account": "Acct 2143", "segment": "SMB", "Seats": 12, "Integrations": 1, "API calls (k/day)": 0.1, "Features used": 8, "Logins per user": 4.3, "Tickets per 10 seats": 1.0},
+    {"account": "Acct 2156", "segment": "SMB", "Seats": 7, "Integrations": 1, "API calls (k/day)": 0.2, "Features used": 6, "Logins per user": 4.7, "Tickets per 10 seats": 1.3},
+    {"account": "Acct 2169", "segment": "SMB", "Seats": 17, "Integrations": 0, "API calls (k/day)": 0.3, "Features used": 6, "Logins per user": 4.0, "Tickets per 10 seats": 1.5},
+    {"account": "Acct 2182", "segment": "SMB", "Seats": 10, "Integrations": 2, "API calls (k/day)": 0.2, "Features used": 6, "Logins per user": 3.5, "Tickets per 10 seats": 1.7},
+    {"account": "Acct 2195", "segment": "SMB", "Seats": 12, "Integrations": 1, "API calls (k/day)": 0.1, "Features used": 6, "Logins per user": 3.6, "Tickets per 10 seats": 1.9},
+    {"account": "Acct 2208", "segment": "SMB", "Seats": 19, "Integrations": 1, "API calls (k/day)": 0.3, "Features used": 8, "Logins per user": 4.4, "Tickets per 10 seats": 2.0},
+    {"account": "Acct 2221", "segment": "SMB", "Seats": 13, "Integrations": 2, "API calls (k/day)": 0.1, "Features used": 7, "Logins per user": 2.5, "Tickets per 10 seats": 1.4},
+    {"account": "Acct 2234", "segment": "SMB", "Seats": 12, "Integrations": 2, "API calls (k/day)": 0.2, "Features used": 8, "Logins per user": 4.7, "Tickets per 10 seats": 1.9},
+    {"account": "Acct 2247", "segment": "SMB", "Seats": 15, "Integrations": 2, "API calls (k/day)": 0.3, "Features used": 8, "Logins per user": 4.6, "Tickets per 10 seats": 1.6},
+    {"account": "Acct 2260", "segment": "SMB", "Seats": 15, "Integrations": 1, "API calls (k/day)": 0.2, "Features used": 9, "Logins per user": 3.7, "Tickets per 10 seats": 1.9},
+    {"account": "Acct 2273", "segment": "SMB", "Seats": 8, "Integrations": 1, "API calls (k/day)": 0.3, "Features used": 4, "Logins per user": 4.4, "Tickets per 10 seats": 1.7},
+    {"account": "Acct 2286", "segment": "SMB", "Seats": 15, "Integrations": 1, "API calls (k/day)": 0.3, "Features used": 8, "Logins per user": 4.0, "Tickets per 10 seats": 1.3},
+    {"account": "Acct 2299", "segment": "SMB", "Seats": 17, "Integrations": 1, "API calls (k/day)": 0.3, "Features used": 8, "Logins per user": 3.7, "Tickets per 10 seats": 1.1},
+    {"account": "Acct 2312", "segment": "SMB", "Seats": 15, "Integrations": 1, "API calls (k/day)": 0.3, "Features used": 6, "Logins per user": 4.7, "Tickets per 10 seats": 1.9},
+    {"account": "Acct 2325", "segment": "Mid-Market", "Seats": 22, "Integrations": 3, "API calls (k/day)": 2.1, "Features used": 10, "Logins per user": 3.6, "Tickets per 10 seats": 1.9},
+    {"account": "Acct 2338", "segment": "Mid-Market", "Seats": 104, "Integrations": 3, "API calls (k/day)": 4.0, "Features used": 12, "Logins per user": 2.6, "Tickets per 10 seats": 1.0},
+    {"account": "Acct 2351", "segment": "Mid-Market", "Seats": 35, "Integrations": 3, "API calls (k/day)": 5.8, "Features used": 12, "Logins per user": 3.5, "Tickets per 10 seats": 1.4},
+    {"account": "Acct 2364", "segment": "Mid-Market", "Seats": 71, "Integrations": 2, "API calls (k/day)": 3.3, "Features used": 10, "Logins per user": 3.5, "Tickets per 10 seats": 0.7},
+    {"account": "Acct 2377", "segment": "Mid-Market", "Seats": 90, "Integrations": 3, "API calls (k/day)": 5.3, "Features used": 12, "Logins per user": 3.1, "Tickets per 10 seats": 0.7},
+    {"account": "Acct 2390", "segment": "Mid-Market", "Seats": 52, "Integrations": 3, "API calls (k/day)": 5.5, "Features used": 11, "Logins per user": 4.0, "Tickets per 10 seats": 1.4},
+    {"account": "Acct 2403", "segment": "Mid-Market", "Seats": 52, "Integrations": 3, "API calls (k/day)": 3.4, "Features used": 8, "Logins per user": 3.8, "Tickets per 10 seats": 1.4},
+    {"account": "Acct 2416", "segment": "Mid-Market", "Seats": 34, "Integrations": 3, "API calls (k/day)": 6.4, "Features used": 11, "Logins per user": 3.0, "Tickets per 10 seats": 0.7},
+    {"account": "Acct 2429", "segment": "Mid-Market", "Seats": 128, "Integrations": 2, "API calls (k/day)": 3.4, "Features used": 10, "Logins per user": 4.2, "Tickets per 10 seats": 1.4},
+    {"account": "Acct 2442", "segment": "Mid-Market", "Seats": 103, "Integrations": 3, "API calls (k/day)": 4.8, "Features used": 10, "Logins per user": 4.4, "Tickets per 10 seats": 1.4},
+    {"account": "Acct 2455", "segment": "Mid-Market", "Seats": 70, "Integrations": 3, "API calls (k/day)": 5.2, "Features used": 10, "Logins per user": 3.5, "Tickets per 10 seats": 1.4},
+    {"account": "Acct 2468", "segment": "Mid-Market", "Seats": 40, "Integrations": 3, "API calls (k/day)": 3.2, "Features used": 12, "Logins per user": 3.4, "Tickets per 10 seats": 1.3},
+    {"account": "Acct 2481", "segment": "Mid-Market", "Seats": 55, "Integrations": 3, "API calls (k/day)": 4.6, "Features used": 12, "Logins per user": 3.3, "Tickets per 10 seats": 0.9},
+    {"account": "Acct 2494", "segment": "Mid-Market", "Seats": 55, "Integrations": 5, "API calls (k/day)": 2.5, "Features used": 10, "Logins per user": 4.4, "Tickets per 10 seats": 0.9},
+    {"account": "Acct 2507", "segment": "Mid-Market", "Seats": 49, "Integrations": 2, "API calls (k/day)": 3.4, "Features used": 11, "Logins per user": 2.8, "Tickets per 10 seats": 1.3},
+    {"account": "Acct 2520", "segment": "Mid-Market", "Seats": 62, "Integrations": 2, "API calls (k/day)": 6.0, "Features used": 12, "Logins per user": 3.6, "Tickets per 10 seats": 1.2},
+    {"account": "Acct 2533", "segment": "Mid-Market", "Seats": 53, "Integrations": 3, "API calls (k/day)": 6.1, "Features used": 11, "Logins per user": 2.6, "Tickets per 10 seats": 0.8},
+    {"account": "Acct 2546", "segment": "Mid-Market", "Seats": 44, "Integrations": 3, "API calls (k/day)": 4.4, "Features used": 14, "Logins per user": 3.4, "Tickets per 10 seats": 1.4},
+    {"account": "Acct 2559", "segment": "Mid-Market", "Seats": 86, "Integrations": 2, "API calls (k/day)": 4.1, "Features used": 13, "Logins per user": 3.5, "Tickets per 10 seats": 0.9},
+    {"account": "Acct 2572", "segment": "Mid-Market", "Seats": 40, "Integrations": 2, "API calls (k/day)": 5.7, "Features used": 12, "Logins per user": 4.2, "Tickets per 10 seats": 1.0},
+    {"account": "Acct 2585", "segment": "Mid-Market", "Seats": 51, "Integrations": 2, "API calls (k/day)": 2.7, "Features used": 15, "Logins per user": 4.0, "Tickets per 10 seats": 0.7},
+    {"account": "Acct 2598", "segment": "Mid-Market", "Seats": 68, "Integrations": 3, "API calls (k/day)": 6.1, "Features used": 11, "Logins per user": 3.1, "Tickets per 10 seats": 1.3},
+    {"account": "Acct 2611", "segment": "Enterprise", "Seats": 172, "Integrations": 6, "API calls (k/day)": 25.0, "Features used": 15, "Logins per user": 2.5, "Tickets per 10 seats": 1.1},
+    {"account": "Acct 2624", "segment": "Enterprise", "Seats": 309, "Integrations": 5, "API calls (k/day)": 27.4, "Features used": 16, "Logins per user": 2.4, "Tickets per 10 seats": 0.2},
+    {"account": "Acct 2637", "segment": "Enterprise", "Seats": 271, "Integrations": 7, "API calls (k/day)": 38.0, "Features used": 15, "Logins per user": 2.9, "Tickets per 10 seats": 0.4},
+    {"account": "Acct 2650", "segment": "Enterprise", "Seats": 212, "Integrations": 6, "API calls (k/day)": 45.4, "Features used": 11, "Logins per user": 2.1, "Tickets per 10 seats": 0.9},
+    {"account": "Acct 2663", "segment": "Enterprise", "Seats": 252, "Integrations": 7, "API calls (k/day)": 25.9, "Features used": 13, "Logins per user": 3.5, "Tickets per 10 seats": 1.2},
+    {"account": "Acct 2676", "segment": "Enterprise", "Seats": 533, "Integrations": 5, "API calls (k/day)": 38.9, "Features used": 15, "Logins per user": 3.7, "Tickets per 10 seats": 1.4},
+    {"account": "Acct 2689", "segment": "Enterprise", "Seats": 533, "Integrations": 8, "API calls (k/day)": 44.3, "Features used": 15, "Logins per user": 3.5, "Tickets per 10 seats": 0.8},
+    {"account": "Acct 2702", "segment": "Enterprise", "Seats": 176, "Integrations": 7, "API calls (k/day)": 33.7, "Features used": 13, "Logins per user": 2.8, "Tickets per 10 seats": 0.9},
+    {"account": "Acct 2715", "segment": "Enterprise", "Seats": 300, "Integrations": 6, "API calls (k/day)": 42.3, "Features used": 15, "Logins per user": 3.1, "Tickets per 10 seats": 1.0},
+    {"account": "Acct 2728", "segment": "Enterprise", "Seats": 252, "Integrations": 5, "API calls (k/day)": 32.0, "Features used": 17, "Logins per user": 3.6, "Tickets per 10 seats": 0.8},
+    {"account": "Acct 2741", "segment": "Enterprise", "Seats": 367, "Integrations": 6, "API calls (k/day)": 44.6, "Features used": 11, "Logins per user": 3.4, "Tickets per 10 seats": 1.4},
+    {"account": "Acct 2754", "segment": "Enterprise", "Seats": 286, "Integrations": 6, "API calls (k/day)": 32.7, "Features used": 14, "Logins per user": 3.6, "Tickets per 10 seats": 0.9},
+    {"account": "Acct 2767", "segment": "Enterprise", "Seats": 274, "Integrations": 7, "API calls (k/day)": 46.5, "Features used": 16, "Logins per user": 2.4, "Tickets per 10 seats": 0.7},
+    {"account": "Acct 2780", "segment": "Enterprise", "Seats": 257, "Integrations": 5, "API calls (k/day)": 39.8, "Features used": 14, "Logins per user": 2.9, "Tickets per 10 seats": 1.6}
   ]
- },
- "focus": [
-  "Lakeside"
- ],
- "options": {
-  "pc_format": "fixed1"
- },
- "annotations": [
-  {
-   "target": "Lakeside",
-   "text": "Lost its compliance lead in January; training stalled after",
-   "dx": 30,
-   "dy": 36,
-   "width": 230
-  }
- ]
 }

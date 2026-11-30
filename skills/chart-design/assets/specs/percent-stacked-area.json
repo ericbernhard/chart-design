@@ -1,82 +1,274 @@
 {
   "type": "percent-stacked-area",
-  "title": "Digital wallets more than tripled their share of checkout since 2023",
-  "subtitle": "Share of completed orders by payment method, quarterly, Q1 2023 to Q2 2026. Total orders grew 40% over the period.",
+  "title": "Negotiation-stage deals doubled their share of open pipeline to 21%",
+  "subtitle": "Share of open pipeline ARR by opportunity stage at month end, November 2025 to October 2026.",
   "source": "Illustrative data",
-  "units": "% of orders in the quarter",
+  "units": "% of open pipeline ARR",
   "data": [
-    {"quarter": "2023-01", "method": "Card", "share_of_orders": 64},
-    {"quarter": "2023-04", "method": "Card", "share_of_orders": 63},
-    {"quarter": "2023-07", "method": "Card", "share_of_orders": 62},
-    {"quarter": "2023-10", "method": "Card", "share_of_orders": 61},
-    {"quarter": "2024-01", "method": "Card", "share_of_orders": 59},
-    {"quarter": "2024-04", "method": "Card", "share_of_orders": 57},
-    {"quarter": "2024-07", "method": "Card", "share_of_orders": 55},
-    {"quarter": "2024-10", "method": "Card", "share_of_orders": 52},
-    {"quarter": "2025-01", "method": "Card", "share_of_orders": 47},
-    {"quarter": "2025-04", "method": "Card", "share_of_orders": 45},
-    {"quarter": "2025-07", "method": "Card", "share_of_orders": 43},
-    {"quarter": "2025-10", "method": "Card", "share_of_orders": 42},
-    {"quarter": "2026-01", "method": "Card", "share_of_orders": 41},
-    {"quarter": "2026-04", "method": "Card", "share_of_orders": 40},
-    {"quarter": "2023-01", "method": "Digital wallet", "share_of_orders": 12},
-    {"quarter": "2023-04", "method": "Digital wallet", "share_of_orders": 13},
-    {"quarter": "2023-07", "method": "Digital wallet", "share_of_orders": 14},
-    {"quarter": "2023-10", "method": "Digital wallet", "share_of_orders": 15},
-    {"quarter": "2024-01", "method": "Digital wallet", "share_of_orders": 17},
-    {"quarter": "2024-04", "method": "Digital wallet", "share_of_orders": 19},
-    {"quarter": "2024-07", "method": "Digital wallet", "share_of_orders": 21},
-    {"quarter": "2024-10", "method": "Digital wallet", "share_of_orders": 24},
-    {"quarter": "2025-01", "method": "Digital wallet", "share_of_orders": 30},
-    {"quarter": "2025-04", "method": "Digital wallet", "share_of_orders": 33},
-    {"quarter": "2025-07", "method": "Digital wallet", "share_of_orders": 35},
-    {"quarter": "2025-10", "method": "Digital wallet", "share_of_orders": 36},
-    {"quarter": "2026-01", "method": "Digital wallet", "share_of_orders": 37},
-    {"quarter": "2026-04", "method": "Digital wallet", "share_of_orders": 38},
-    {"quarter": "2023-01", "method": "Bank transfer", "share_of_orders": 16},
-    {"quarter": "2023-04", "method": "Bank transfer", "share_of_orders": 16},
-    {"quarter": "2023-07", "method": "Bank transfer", "share_of_orders": 15},
-    {"quarter": "2023-10", "method": "Bank transfer", "share_of_orders": 15},
-    {"quarter": "2024-01", "method": "Bank transfer", "share_of_orders": 15},
-    {"quarter": "2024-04", "method": "Bank transfer", "share_of_orders": 14},
-    {"quarter": "2024-07", "method": "Bank transfer", "share_of_orders": 14},
-    {"quarter": "2024-10", "method": "Bank transfer", "share_of_orders": 14},
-    {"quarter": "2025-01", "method": "Bank transfer", "share_of_orders": 13},
-    {"quarter": "2025-04", "method": "Bank transfer", "share_of_orders": 13},
-    {"quarter": "2025-07", "method": "Bank transfer", "share_of_orders": 13},
-    {"quarter": "2025-10", "method": "Bank transfer", "share_of_orders": 13},
-    {"quarter": "2026-01", "method": "Bank transfer", "share_of_orders": 13},
-    {"quarter": "2026-04", "method": "Bank transfer", "share_of_orders": 13},
-    {"quarter": "2023-01", "method": "Pay later", "share_of_orders": 8},
-    {"quarter": "2023-04", "method": "Pay later", "share_of_orders": 8},
-    {"quarter": "2023-07", "method": "Pay later", "share_of_orders": 9},
-    {"quarter": "2023-10", "method": "Pay later", "share_of_orders": 9},
-    {"quarter": "2024-01", "method": "Pay later", "share_of_orders": 9},
-    {"quarter": "2024-04", "method": "Pay later", "share_of_orders": 10},
-    {"quarter": "2024-07", "method": "Pay later", "share_of_orders": 10},
-    {"quarter": "2024-10", "method": "Pay later", "share_of_orders": 10},
-    {"quarter": "2025-01", "method": "Pay later", "share_of_orders": 10},
-    {"quarter": "2025-04", "method": "Pay later", "share_of_orders": 9},
-    {"quarter": "2025-07", "method": "Pay later", "share_of_orders": 9},
-    {"quarter": "2025-10", "method": "Pay later", "share_of_orders": 9},
-    {"quarter": "2026-01", "method": "Pay later", "share_of_orders": 9},
-    {"quarter": "2026-04", "method": "Pay later", "share_of_orders": 9}
+    {
+      "month": "2025-11",
+      "stage": "Negotiation",
+      "pipeline_k": 1500
+    },
+    {
+      "month": "2025-12",
+      "stage": "Negotiation",
+      "pipeline_k": 1550
+    },
+    {
+      "month": "2026-01",
+      "stage": "Negotiation",
+      "pipeline_k": 1600
+    },
+    {
+      "month": "2026-02",
+      "stage": "Negotiation",
+      "pipeline_k": 1750
+    },
+    {
+      "month": "2026-03",
+      "stage": "Negotiation",
+      "pipeline_k": 1900
+    },
+    {
+      "month": "2026-04",
+      "stage": "Negotiation",
+      "pipeline_k": 2050
+    },
+    {
+      "month": "2026-05",
+      "stage": "Negotiation",
+      "pipeline_k": 2250
+    },
+    {
+      "month": "2026-06",
+      "stage": "Negotiation",
+      "pipeline_k": 2450
+    },
+    {
+      "month": "2026-07",
+      "stage": "Negotiation",
+      "pipeline_k": 2650
+    },
+    {
+      "month": "2026-08",
+      "stage": "Negotiation",
+      "pipeline_k": 2850
+    },
+    {
+      "month": "2026-09",
+      "stage": "Negotiation",
+      "pipeline_k": 3050
+    },
+    {
+      "month": "2026-10",
+      "stage": "Negotiation",
+      "pipeline_k": 3250
+    },
+    {
+      "month": "2025-11",
+      "stage": "Proposal",
+      "pipeline_k": 2900
+    },
+    {
+      "month": "2025-12",
+      "stage": "Proposal",
+      "pipeline_k": 2950
+    },
+    {
+      "month": "2026-01",
+      "stage": "Proposal",
+      "pipeline_k": 2900
+    },
+    {
+      "month": "2026-02",
+      "stage": "Proposal",
+      "pipeline_k": 3000
+    },
+    {
+      "month": "2026-03",
+      "stage": "Proposal",
+      "pipeline_k": 3100
+    },
+    {
+      "month": "2026-04",
+      "stage": "Proposal",
+      "pipeline_k": 3150
+    },
+    {
+      "month": "2026-05",
+      "stage": "Proposal",
+      "pipeline_k": 3200
+    },
+    {
+      "month": "2026-06",
+      "stage": "Proposal",
+      "pipeline_k": 3300
+    },
+    {
+      "month": "2026-07",
+      "stage": "Proposal",
+      "pipeline_k": 3350
+    },
+    {
+      "month": "2026-08",
+      "stage": "Proposal",
+      "pipeline_k": 3400
+    },
+    {
+      "month": "2026-09",
+      "stage": "Proposal",
+      "pipeline_k": 3450
+    },
+    {
+      "month": "2026-10",
+      "stage": "Proposal",
+      "pipeline_k": 3500
+    },
+    {
+      "month": "2025-11",
+      "stage": "Demo",
+      "pipeline_k": 4600
+    },
+    {
+      "month": "2025-12",
+      "stage": "Demo",
+      "pipeline_k": 4500
+    },
+    {
+      "month": "2026-01",
+      "stage": "Demo",
+      "pipeline_k": 4550
+    },
+    {
+      "month": "2026-02",
+      "stage": "Demo",
+      "pipeline_k": 4500
+    },
+    {
+      "month": "2026-03",
+      "stage": "Demo",
+      "pipeline_k": 4450
+    },
+    {
+      "month": "2026-04",
+      "stage": "Demo",
+      "pipeline_k": 4400
+    },
+    {
+      "month": "2026-05",
+      "stage": "Demo",
+      "pipeline_k": 4350
+    },
+    {
+      "month": "2026-06",
+      "stage": "Demo",
+      "pipeline_k": 4300
+    },
+    {
+      "month": "2026-07",
+      "stage": "Demo",
+      "pipeline_k": 4250
+    },
+    {
+      "month": "2026-08",
+      "stage": "Demo",
+      "pipeline_k": 4200
+    },
+    {
+      "month": "2026-09",
+      "stage": "Demo",
+      "pipeline_k": 4100
+    },
+    {
+      "month": "2026-10",
+      "stage": "Demo",
+      "pipeline_k": 4000
+    },
+    {
+      "month": "2025-11",
+      "stage": "Discovery",
+      "pipeline_k": 5800
+    },
+    {
+      "month": "2025-12",
+      "stage": "Discovery",
+      "pipeline_k": 5900
+    },
+    {
+      "month": "2026-01",
+      "stage": "Discovery",
+      "pipeline_k": 5700
+    },
+    {
+      "month": "2026-02",
+      "stage": "Discovery",
+      "pipeline_k": 5600
+    },
+    {
+      "month": "2026-03",
+      "stage": "Discovery",
+      "pipeline_k": 5500
+    },
+    {
+      "month": "2026-04",
+      "stage": "Discovery",
+      "pipeline_k": 5450
+    },
+    {
+      "month": "2026-05",
+      "stage": "Discovery",
+      "pipeline_k": 5300
+    },
+    {
+      "month": "2026-06",
+      "stage": "Discovery",
+      "pipeline_k": 5200
+    },
+    {
+      "month": "2026-07",
+      "stage": "Discovery",
+      "pipeline_k": 5100
+    },
+    {
+      "month": "2026-08",
+      "stage": "Discovery",
+      "pipeline_k": 5000
+    },
+    {
+      "month": "2026-09",
+      "stage": "Discovery",
+      "pipeline_k": 4900
+    },
+    {
+      "month": "2026-10",
+      "stage": "Discovery",
+      "pipeline_k": 4800
+    }
   ],
   "encoding": {
-    "x": "quarter",
-    "y": "share_of_orders",
-    "series": "method"
+    "x": "month",
+    "y": "pipeline_k",
+    "series": "stage"
   },
   "focus": [
-    "Digital wallet"
+    "Negotiation"
   ],
+  "options": {
+    "order": [
+      "Negotiation",
+      "Proposal",
+      "Demo",
+      "Discovery"
+    ]
+  },
   "annotations": [
     {
-      "target": "Digital wallet:2025-01",
-      "text": "Wallets became the default on mobile checkout in Q1 2025",
-      "dx": -30,
-      "dy": -150,
-      "width": 190
+      "target": "Negotiation:2026-02",
+      "text": "Mutual close plans required on every deal over $50k from February",
+      "dx": 40,
+      "dy": -55,
+      "width": 320
     }
   ]
 }

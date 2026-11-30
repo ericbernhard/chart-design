@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from chartkit import text as textlib  # noqa: E402
+from chartkit.theme import font_kind  # noqa: E402
 
 BANNED = [
     (r"<script\b", "inline or external <script> (charts are static)"),
@@ -48,12 +49,39 @@ def check(path: Path, offline: bool = False) -> list[str]:
             errs.append("--offline: Google Fonts link present (render with --system-fonts)")
     svgs = re.findall(r"<svg\b.*?</svg>", html, re.S)
     charts = [s for s in svgs if "data-chart-type" in s]
+    if "data-dashboard=" in html:
+        return errs + _check_dashboard(html, charts)
     if len(charts) != 1:
         return errs + [f"expected exactly one chart <svg data-chart-type>, found {len(charts)}"]
+    return errs + check_svg(charts[0])
+
+
+def _check_dashboard(html: str, charts: list[str]) -> list[str]:
+    """A dashboard: every panel chart meets the single-chart contract, ids stay unique,
+    the page names its source, at most one headline tile, every change carries a sign."""
+    errs = []
+    if not re.search(r'<footer class="source">\s*Source: \S', html):
+        errs.append("dashboard: no page-level source line (rule 20)")
+    if len(re.findall(r'class="kpi headline"', html)) > 1:
+        errs.append("dashboard: more than one headline KPI tile")
+    for m in re.finditer(r'<p class="kpi-change (positive|negative)">([^<]*)</p>', html):
+        if not re.match(r"(▲ \+|▼ −|\d+% )", m.group(2)):
+            errs.append(f"dashboard: change {m.group(2)!r} is colored but has no arrow and sign (color alone)")
+    ids = re.findall(r'\sid="([^"]+)"', html)
+    dupes = sorted({i for i in ids if ids.count(i) > 1})
+    if dupes:
+        errs.append(f"dashboard: duplicate element ids {dupes[:4]}")
+    for k, svg in enumerate(charts, 1):
+        errs += [f"panel {k}: {e}" for e in check_svg(svg)]
+    return errs
+
+
+def check_svg(svg: str) -> list[str]:
+    errs = []
     try:
-        root = ET.fromstring(charts[0])
+        root = ET.fromstring(svg)
     except ET.ParseError as exc:
-        return errs + [f"chart SVG is not well-formed XML: {exc}"]
+        return [f"chart SVG is not well-formed XML: {exc}"]
     if root.get("role") != "img":
         errs.append('<svg> needs role="img"')
     ids = (root.get("aria-labelledby") or "").split()
@@ -97,7 +125,7 @@ def check(path: Path, offline: bool = False) -> list[str]:
         except ValueError:
             continue
         ff = el.get("font-family") or ""
-        fam = "mono" if "Mono" in ff else "serif" if ("Newsreader" in ff or ff.endswith("serif") and "sans" not in ff) else "sans"
+        fam = font_kind(ff) if ff else "sans"
         w = textlib.width(s if not list(el) else max(("".join(t.itertext()) for t in el), key=len), size, fam)
         anchor = el.get("text-anchor", "start")
         x0 = x - (w if anchor == "end" else w / 2 if anchor == "middle" else 0)

@@ -1,32 +1,51 @@
 {
   "type": "funnel",
-  "title": "Most trials stall at connecting data: only 36% get past it",
-  "subtitle": "Trial accounts reaching each onboarding step within 30 days, March 2026 trial cohort.",
+  "title": "Fewer than half of demos turn into a proposal",
+  "subtitle": "Opportunities created in H1 2026 by the furthest stage reached, as of October 31, 2026.",
   "source": "Illustrative data",
-  "units": "trial accounts",
-  "period": "March 2026 cohort",
+  "units": "opportunities",
+  "period": "H1 2026 cohort",
   "data": [
-    {"stage": "Started trial", "accounts": 9640},
-    {"stage": "Created a project", "accounts": 7810},
-    {"stage": "Connected data", "accounts": 2810},
-    {"stage": "Invited a teammate", "accounts": 2190},
-    {"stage": "Became a paid account", "accounts": 1240}
+    {
+      "stage": "Prospect",
+      "opportunities": 5200
+    },
+    {
+      "stage": "Qualified",
+      "opportunities": 2080
+    },
+    {
+      "stage": "Demo",
+      "opportunities": 1250
+    },
+    {
+      "stage": "Proposal",
+      "opportunities": 590
+    },
+    {
+      "stage": "Negotiation",
+      "opportunities": 380
+    },
+    {
+      "stage": "Closed won",
+      "opportunities": 262
+    }
   ],
   "encoding": {
     "x": "stage",
-    "y": "accounts"
+    "y": "opportunities"
   },
   "focus": [
-    "Connected data"
+    "Proposal"
   ],
   "format": "int",
   "annotations": [
     {
-      "target": "Connected data:left",
-      "text": "Needs an admin's OAuth approval, and most trialists aren't admins",
-      "dx": -30,
-      "dy": 126,
-      "width": 200
+      "target": "Proposal",
+      "text": "Demos with an economic buyer present reach proposal 72% of the time; without one, 31%",
+      "dx": 50,
+      "dy": 100,
+      "width": 250
     }
   ]
 }

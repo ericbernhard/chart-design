@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Render every spec in skills/chart-design/assets/specs/ to its three example files.
+"""Render every committed spec to its example files.
 
-  python3 scripts/build-examples.py           # write assets/example-<slug>{,-dark,-full}.html
-  python3 scripts/build-examples.py --check   # CI: fail if any committed example is stale
+  python3 scripts/build-examples.py           # write them
+  python3 scripts/build-examples.py --check   # CI: fail if any committed render is stale
+
+  assets/specs/<slug>.json       -> assets/example-<slug>{,-dark,-full}.html  (the 52 chart types)
+  assets/dashboards/<slug>.json  -> assets/dashboard-<slug>{,-dark}.html      (KPI tiles + panels)
+  assets/metrics/<slug>.json     -> assets/metrics/<slug>.html                (metric playbook, light)
 """
 from __future__ import annotations
 
@@ -15,33 +19,47 @@ SKILL = ROOT / "skills" / "chart-design"
 sys.path.insert(0, str(SKILL / "scripts"))
 
 import render  # noqa: E402
+import render_dashboard  # noqa: E402
+
+
+def _jobs():
+    """(name, render-fn(out_path) -> rc, [(rendered file name relative to assets/)])"""
+    assets = SKILL / "assets"
+    for spec in sorted((assets / "specs").glob("*.json")):
+        files = [f"example-{spec.stem}{x}.html" for x in ("", "-dark", "-full")]
+        yield spec.stem, lambda out, s=spec: render.main([str(s), "-o", str(out / f"example-{s.stem}.html"), "--variant", "all"]), files
+    for spec in sorted((assets / "dashboards").glob("*.json")):
+        files = [f"dashboard-{spec.stem}{x}.html" for x in ("", "-dark")]
+        yield (f"dashboard {spec.stem}",
+               lambda out, s=spec: render_dashboard.main([str(s), "-o", str(out / f"dashboard-{s.stem}.html"), "--variant", "all"]),
+               files)
+    for spec in sorted((assets / "metrics").glob("*.json")):
+        files = [f"metrics/{spec.stem}.html"]
+        yield f"metric {spec.stem}", lambda out, s=spec: render.main([str(s), "-o", str(out / "metrics" / f"{s.stem}.html")]), files
 
 
 def main(argv=None) -> int:
     args = sys.argv[1:] if argv is None else argv
     check = "--check" in args
-    specs = sorted((SKILL / "assets" / "specs").glob("*.json"))
-    stale, failed = [], []
+    stale, failed, n = [], [], 0
     with tempfile.TemporaryDirectory() as tmp:
-        for spec in specs:
-            slug = spec.stem
-            out_dir = Path(tmp) if check else SKILL / "assets"
-            out = out_dir / f"example-{slug}.html"
-            rc = render.main([str(spec), "-o", str(out), "--variant", "all"])
-            if rc:
-                failed.append(slug)
+        out_dir = Path(tmp) if check else SKILL / "assets"
+        (out_dir / "metrics").mkdir(exist_ok=True)
+        for name, run, files in _jobs():
+            n += 1
+            if run(out_dir):
+                failed.append(name)
                 continue
             if check:
-                for suffix in ("", "-dark", "-full"):
-                    new = out_dir / f"example-{slug}{suffix}.html"
-                    old = SKILL / "assets" / new.name
+                for f in files:
+                    new, old = out_dir / f, SKILL / "assets" / f
                     if not old.exists() or old.read_text(encoding="utf-8") != new.read_text(encoding="utf-8"):
-                        stale.append(new.name)
+                        stale.append(f)
     for s in failed:
         print(f"FAIL render {s}")
     for s in stale:
         print(f"STALE {s}: run python3 scripts/build-examples.py and commit")
-    print(f"{len(specs)} specs, {len(failed)} failed, {len(stale)} stale")
+    print(f"{n} specs, {len(failed)} failed, {len(stale)} stale")
     return 1 if (failed or stale) else 0
 
 

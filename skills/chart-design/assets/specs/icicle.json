@@ -1,34 +1,127 @@
 {
   "type": "icicle",
-  "title": "Seven in ten support dollars pay for people, most of them tier 1 agents",
-  "subtitle": "Annual customer-support budget by category, line item and detail. Bar height is spend.",
+  "title": "Sales and marketing are 44% of operating cost; account executives alone are 17%",
+  "subtitle": "Annual operating cost by department and team, FY2026 budget, fully loaded.",
   "source": "Illustrative data",
-  "units": "USD per year",
-  "period": "FY2027 plan",
+  "units": "US dollars",
+  "period": "FY2026 budget",
+  "size": "doc-tall",
   "data": {
-    "name": "Support budget",
+    "name": "Operating cost",
     "children": [
-      {"name": "People", "children": [
-        {"name": "Tier 1 agents", "children": [
-          {"name": "Salaries", "value": 1420000}, {"name": "Overtime", "value": 160000}, {"name": "Contractors", "value": 290000}]},
-        {"name": "Tier 2 specialists", "children": [
-          {"name": "Salaries", "value": 760000}, {"name": "On-call pay", "value": 70000}]},
-        {"name": "Management", "value": 410000},
-        {"name": "Training", "value": 120000}]},
-      {"name": "Tools", "children": [
-        {"name": "Helpdesk licenses", "value": 310000},
-        {"name": "Telephony", "value": 180000},
-        {"name": "Knowledge base", "value": 90000},
-        {"name": "QA and analytics", "value": 70000}]},
-      {"name": "Outsourcing", "children": [
-        {"name": "After-hours vendor", "value": 380000},
-        {"name": "Language line", "value": 110000}]},
-      {"name": "Facilities", "children": [
-        {"name": "Office space", "value": 140000},
-        {"name": "Equipment", "value": 60000}]}
+      {
+        "name": "Research and development",
+        "children": [
+          {
+            "name": "Engineering",
+            "value": 9600000
+          },
+          {
+            "name": "Hosting and infrastructure",
+            "value": 2400000
+          },
+          {
+            "name": "Product management",
+            "value": 1800000
+          },
+          {
+            "name": "Design",
+            "value": 900000
+          }
+        ]
+      },
+      {
+        "name": "Sales",
+        "children": [
+          {
+            "name": "Account executives",
+            "value": 7900000
+          },
+          {
+            "name": "Sales development",
+            "value": 2600000
+          },
+          {
+            "name": "Sales engineering",
+            "value": 1700000
+          },
+          {
+            "name": "Sales operations",
+            "value": 900000
+          }
+        ]
+      },
+      {
+        "name": "Marketing",
+        "children": [
+          {
+            "name": "Demand programs",
+            "value": 3400000
+          },
+          {
+            "name": "Marketing team",
+            "value": 2400000
+          },
+          {
+            "name": "Events",
+            "value": 1200000
+          }
+        ]
+      },
+      {
+        "name": "Customer success",
+        "children": [
+          {
+            "name": "Customer success managers",
+            "value": 2600000
+          },
+          {
+            "name": "Support",
+            "value": 2100000
+          },
+          {
+            "name": "Onboarding",
+            "value": 1400000
+          }
+        ]
+      },
+      {
+        "name": "General and administrative",
+        "children": [
+          {
+            "name": "Finance",
+            "value": 1500000
+          },
+          {
+            "name": "IT and facilities",
+            "value": 1200000
+          },
+          {
+            "name": "People",
+            "value": 1100000
+          },
+          {
+            "name": "Legal",
+            "value": 800000
+          }
+        ]
+      }
     ]
   },
-  "format": {"kind": "si", "prefix": "$", "precision": 1},
-  "focus": ["People / Tier 1 agents"],
-  "annotations": [{"target": "People / Tier 1 agents", "text": "Contractors cover the Monday peak; a callback queue could retire most of them", "dy": 20, "width": 200}]
+  "format": {
+    "kind": "si",
+    "prefix": "$",
+    "precision": 1
+  },
+  "focus": [
+    "Sales / Account executives"
+  ],
+  "annotations": [
+    {
+      "target": "Sales / Account executives",
+      "text": "38 AEs carry quota, at about $208k each fully loaded",
+      "dy": 20,
+      "width": 200
+    }
+  ]
 }

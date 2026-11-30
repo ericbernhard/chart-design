@@ -1,34 +1,114 @@
 {
   "type": "sankey",
-  "title": "Most trials that churn never invited a teammate",
-  "subtitle": "900 free trials started in Q3, by acquisition channel, first-week behavior and outcome.",
+  "title": "Six in ten MQLs are turned away by sales, the biggest leak before a deal",
+  "subtitle": "Marketing-qualified leads created in FY2025, from source channel to how far each got.",
   "source": "Illustrative data",
-  "units": "trials",
-  "period": "Q3 2026",
+  "units": "leads",
+  "period": "FY2025 MQL cohort",
   "data": {
     "nodes": [
-      {"id": "organic", "label": "Organic search"},
-      {"id": "paid", "label": "Paid ads"},
-      {"id": "referral", "label": "Referral"},
-      {"id": "invited", "label": "Invited a teammate"},
-      {"id": "solo", "label": "Stayed solo"},
-      {"id": "converted", "label": "Converted to paid"},
-      {"id": "churned", "label": "Churned"}
+      {
+        "id": "paid",
+        "label": "Paid search"
+      },
+      {
+        "id": "organic",
+        "label": "Organic"
+      },
+      {
+        "id": "webinars",
+        "label": "Webinars"
+      },
+      {
+        "id": "events",
+        "label": "Events"
+      },
+      {
+        "id": "partners",
+        "label": "Partners"
+      },
+      {
+        "id": "mql",
+        "label": "MQL"
+      },
+      {
+        "id": "won",
+        "label": "Won"
+      },
+      {
+        "id": "lost",
+        "label": "Opportunity lost"
+      },
+      {
+        "id": "noopp",
+        "label": "Accepted, no opportunity"
+      },
+      {
+        "id": "rejected",
+        "label": "Not accepted by sales"
+      }
     ],
     "links": [
-      {"source": "organic", "target": "invited", "value": 180},
-      {"source": "organic", "target": "solo", "value": 240},
-      {"source": "paid", "target": "invited", "value": 90},
-      {"source": "paid", "target": "solo", "value": 220},
-      {"source": "referral", "target": "invited", "value": 110},
-      {"source": "referral", "target": "solo", "value": 60},
-      {"source": "invited", "target": "converted", "value": 250},
-      {"source": "invited", "target": "churned", "value": 130},
-      {"source": "solo", "target": "converted", "value": 90},
-      {"source": "solo", "target": "churned", "value": 430}
+      {
+        "source": "paid",
+        "target": "mql",
+        "value": 4751
+      },
+      {
+        "source": "organic",
+        "target": "mql",
+        "value": 3251
+      },
+      {
+        "source": "webinars",
+        "target": "mql",
+        "value": 1669
+      },
+      {
+        "source": "events",
+        "target": "mql",
+        "value": 1380
+      },
+      {
+        "source": "partners",
+        "target": "mql",
+        "value": 1193
+      },
+      {
+        "source": "mql",
+        "target": "won",
+        "value": 718
+      },
+      {
+        "source": "mql",
+        "target": "lost",
+        "value": 2043
+      },
+      {
+        "source": "mql",
+        "target": "noopp",
+        "value": 2259
+      },
+      {
+        "source": "mql",
+        "target": "rejected",
+        "value": 7224
+      }
     ]
   },
   "format": "int",
-  "focus": ["solo → churned"],
-  "annotations": [{"target": "solo → churned", "text": "Solo trials never see shared dashboards, the feature paying teams use most", "dy": -30, "width": 190}]
+  "options": {
+    "order": "data"
+  },
+  "focus": [
+    "mql → rejected"
+  ],
+  "annotations": [
+    {
+      "target": "mql → rejected",
+      "text": "Two thirds of rejected MQLs had no buying role: students, consultants, vendors",
+      "dy": 110,
+      "width": 230
+    }
+  ]
 }

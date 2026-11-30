@@ -11,13 +11,13 @@
 ```json
 {
   "type": "sparkline",
-  "title": "Logo churn is the one KPI that got worse all year",
+  "title": "Days sales outstanding is the one KPI that got worse, up 9 days to 52",
   "source": "Illustrative data",
-  "data": [{"month": "2025-07", "metric": "Logo churn", "value": 0.011},
-           {"month": "2025-08", "metric": "Logo churn", "value": 0.012}],
+  "data": [{"month": "2025-11", "metric": "Days sales outstanding", "value": 43},
+           {"month": "2025-11", "metric": "ARR", "value": 36100000}],
   "encoding": {"x": "month", "y": "value", "series": "metric"},
-  "focus": ["Logo churn"],
-  "options": {"formats": {"Logo churn": {"kind": "pct", "precision": 1}}}
+  "focus": ["Days sales outstanding"],
+  "options": {"change": "abs", "formats": {"Days sales outstanding": {"kind": "int", "suffix": " days"}}}
 }
 ```
 
@@ -31,6 +31,7 @@
 |---|---|---|
 | `formats` | spec `format` | Map of metric → number format for its latest value, change and tooltips |
 | `change` | `"auto"` | `auto`: percentage-point change for `pct` metrics, relative % change otherwise; `pct` forces relative %; `abs` prints the absolute difference |
+| `good` | `{}` | Map of metric → `"up"`, `"down"` or `"neutral"`. Named metrics show their change with ▲/▼ in `positive` (green) when it moves the good way and `negative` (red) when it doesn't. Set it for every metric whose direction has a meaning: churn, DSO, cost and response time are `"down"` |
 | `period_label` | first → last date | Header over the sparkline column (e.g. "Last 12 months") |
 | `spark_width` | `480` | Maximum sparkline width in px (shrinks to fit) |
 

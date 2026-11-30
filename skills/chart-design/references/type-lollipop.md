@@ -1,6 +1,6 @@
 # Lollipop chart
 
-**Best for:** ranking 10–25 categories by one value where bars would be a wall of ink: hours to first reply by queue, completions by course, tickets by product area.
+**Best for:** ranking 10–25 categories by one value where bars would be a wall of ink: quota attainment by rep, completions by course, tickets by product area.
 
 **Decision-tree route:** CATEGORIC → one categoric variable → *Lollipop*; CATEGORIC AND NUMERIC → one numeric + one categoric → *Lollipop*.
 **Encoding:** length of the stem from a common zero baseline (Cleveland rank 3), with the dot marking the value's position.
@@ -11,11 +11,12 @@
 ```json
 {
   "type": "lollipop",
-  "title": "Billing disputes wait three times longer than the typical queue",
+  "title": "Seven of 12 account executives hit quota; the top rep closed 142%",
   "source": "Illustrative data",
-  "data": [{"queue": "Billing disputes", "hours": 14.2}, {"queue": "Data exports", "hours": 7.9}],
-  "encoding": {"x": "queue", "y": "hours"},
-  "focus": ["Billing disputes"]
+  "data": [{"rep": "Dana R.", "attainment": 1.42}, {"rep": "Luis M.", "attainment": 1.27}],
+  "encoding": {"x": "rep", "y": "attainment"},
+  "focus": ["Dana R."],
+  "format": "pct"
 }
 ```
 

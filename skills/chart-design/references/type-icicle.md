@@ -11,12 +11,13 @@
 ```json
 {
   "type": "icicle",
-  "title": "Seven in ten support dollars pay for people, most of them tier 1 agents",
+  "title": "Sales and marketing are 44% of operating cost; account executives alone are 17%",
   "source": "Illustrative data",
-  "data": {"name": "Support budget", "children": [
-    {"name": "People", "children": [{"name": "Tier 1 agents", "value": 1870000}]},
-    {"name": "Tools", "value": 650000}]},
-  "focus": ["People / Tier 1 agents"]
+  "data": {"name": "Operating cost", "children": [
+    {"name": "Sales", "children": [{"name": "Account executives", "value": 7900000}]},
+    {"name": "Research and development", "children": [{"name": "Engineering", "value": 9600000}]}]},
+  "focus": ["Sales / Account executives"],
+  "format": {"kind": "si", "prefix": "$", "precision": 1}
 }
 ```
 

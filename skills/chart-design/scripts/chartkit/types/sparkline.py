@@ -65,6 +65,20 @@ def render(ctx) -> None:
 
     vtxt = {k: fmtlib.format_number(last_val[k], _row_format(ctx, k)) for k in keys}
     ctxt = {k: _change_text(ctx, k, first_val[k], last_val[k]) for k in keys}
+    # options.good: metric -> "up" | "down" | "neutral". Named metrics color their change green when it
+    # moves the good way and red when it doesn't, with an arrow so color is never the only signal.
+    good = ctx.opt.get("good", {})
+    if not isinstance(good, dict) or any(g not in ("up", "down", "neutral") for g in good.values()):
+        raise SpecError('sparkline: options.good maps metric names to "up", "down" or "neutral"')
+    unknown = [m for m in good if m not in keys]
+    if unknown:
+        raise SpecError(f"sparkline: options.good names {unknown[0]!r}, which is not a metric (have: {', '.join(keys)})")
+    crole = {}
+    for k in keys:
+        d, g = last_val[k] - first_val[k], good.get(k)
+        if g in ("up", "down") and d != 0:
+            ctxt[k] = ("▲ " if d > 0 else "▼ ") + ctxt[k]
+            crole[k] = "positive" if (d > 0) == (g == "up") else "negative"
     head_y = 34
     top = head_y + 14
     bottom = ctx.H - ctx.bottom_reserved() - 8
@@ -125,5 +139,6 @@ def render(ctx) -> None:
         ctx.add(svg.el("circle", cx=float(lx), cy=float(ly), r=3, fill=ctx.c("accent") if focal else ctx.c("ink")))
         ctx.anchor(k, lx, ly)
         ctx.add(ctx.mono(x_val_r, cy + 4.5, vtxt[k], size=FONT_LABEL + 1, role=role, anchor="end", weight=500))
-        ctx.add(ctx.mono(x_chg_r, cy + 4.5, ctxt[k], size=FONT_VALUE, role="accent" if focal else "muted",
-                         anchor="end", weight=500))
+        ctx.add(ctx.mono(x_chg_r, cy + 4.5, ctxt[k], size=FONT_VALUE,
+                         role=crole.get(k) or ("accent" if focal else "muted"), anchor="end",
+                         weight=700 if k in crole else 500))

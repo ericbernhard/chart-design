@@ -2,7 +2,7 @@
 
 **The single source of truth for colors, typography, and tokens.** Every chart draws from this file. `scripts/render.py` parses the token tables below at render time, so editing a value here (or running [`onboarding.md`](onboarding.md)) re-skins every chart rendered afterwards without touching any type logic.
 
-The shipped skin is a neutral editorial palette: warm off-white paper, near-black ink, slate muted, one burnt-orange accent, and a color-blind-safe series palette derived from Okabe-Ito.
+The shipped skin is a clean business palette for Sales, Marketing and Operations metrics: white paper with `#f8fafc` panels, `#1f2937` ink, slate for everything that isn't the point, one navy accent (`#1b1464`) for the mark that is, green and red only for good and bad change, and a color-blind-safe series palette. Light is the default; the dark skin exists for slides and embeds that need it. One family (Inter) sets everything, with tabular figures for numbers. Flat marks: no gradients, glows or shadows.
 
 ---
 
@@ -10,21 +10,23 @@ The shipped skin is a neutral editorial palette: warm off-white paper, near-blac
 
 ### Semantic roles
 
-Type references and `SKILL.md` name roles (`accent`), never hex values (`#c2410c`). The parser reads every row whose first cell is a backticked role and whose last two cells are backticked values.
+Type references and `SKILL.md` name roles (`accent`), never hex values (`#1b1464`). The parser reads every row whose first cell is a backticked role and whose last two cells are backticked values.
 
 | Role | Purpose | Light | Dark |
 |---|---|---|---|
-| `paper` | Page and plot background | `#fcfcfb` | `#16181b` |
-| `paper-2` | Card and panel background | `#f3f3f1` | `#202329` |
-| `ink` | Titles, category labels, primary marks | `#1f2328` | `#eceef0` |
-| `ink-strong` | Text on accent fills | `#111111` | `#111111` |
-| `muted` | Default (non-focal) marks, tick labels | `#4a5260` | `#b4bac3` |
-| `soft` | Source line, axis titles, secondary text | `#5b6370` | `#9aa1ab` |
-| `rule` | Gridlines | `rgba(31,35,40,0.10)` | `rgba(236,238,240,0.12)` |
-| `rule-solid` | Axis baselines, panel borders | `#9aa0a8` | `#5c636d` |
-| `accent` | The focal mark: 1–2 per chart | `#c2410c` | `#fb8c52` |
-| `accent-tint` | Fill behind an accent-bordered region | `rgba(194,65,12,0.10)` | `rgba(251,140,82,0.14)` |
-| `link` | Reference lines, targets, external values | `#1d4ed8` | `#86a8f5` |
+| `paper` | Page and plot background | `#ffffff` | `#0f172a` |
+| `paper-2` | Card and panel background | `#f8fafc` | `#1e293b` |
+| `ink` | Titles, category labels, primary marks | `#1f2937` | `#f1f5f9` |
+| `ink-strong` | Text on accent fills | `#ffffff` | `#0f172a` |
+| `muted` | Default (non-focal) marks, tick labels | `#64748b` | `#94a3b8` |
+| `soft` | Source line, axis titles, secondary text | `#5b6474` | `#9aa5b8` |
+| `rule` | Gridlines | `rgba(31,41,55,0.10)` | `rgba(241,245,249,0.12)` |
+| `rule-solid` | Axis baselines, panel borders | `#94a3b8` | `#64748b` |
+| `accent` | The focal mark: 1–2 per chart (navy) | `#1b1464` | `#a5b4fc` |
+| `accent-tint` | Fill behind an accent-bordered region | `rgba(27,20,100,0.08)` | `rgba(165,180,252,0.14)` |
+| `link` | Reference lines, targets, external values | `#b45309` | `#fbbf24` |
+| `positive` | Good change: KPI deltas, YoY callouts (green) | `#15803d` | `#4ade80` |
+| `negative` | Bad change: KPI deltas, YoY callouts (red) | `#b91c1c` | `#f87171` |
 
 ### Contrast contract
 
@@ -41,16 +43,16 @@ Text placed inside a filled cell (heatmap, treemap, mosaic) picks `ink` or `pape
 
 ### Series palette (categorical)
 
-Derived from Okabe-Ito, darkened (light skin) or lightened (dark skin) until each clears 3:1 as a mark against `paper`, then tuned with `scripts/verify_palette.py` so every pair (and each against `accent`) stays apart under deuteranopia, protanopia and tritanopia. The orange/vermillion family is left out on purpose: that hue belongs to `accent`, which marks the focal series. Order matters; series take colors in this order. After changing any value here, run `verify_palette.py`.
+Picked by search over Tailwind 600/700 (light) and 300/400 (dark) hues: each clears 3:1 as a mark against `paper`, and `scripts/verify_palette.py` confirms every pair (and each against the navy `accent`) stays apart under deuteranopia, protanopia and tritanopia. Navy and indigo are left out on purpose: that hue belongs to `accent`, which marks the focal series. Order matters; series take colors in this order. After changing any value here, run `verify_palette.py`.
 
 | Role | Purpose | Light | Dark |
 |---|---|---|---|
-| `series-1` | Blue | `#0b6fa4` | `#5fb3e6` |
-| `series-2` | Bluish green | `#1f7f63` | `#4cc59f` |
-| `series-3` | Reddish purple | `#a3507f` | `#dc8fbd` |
-| `series-4` | Ochre | `#8c6d12` | `#e2c45e` |
-| `series-5` | Indigo | `#35358d` | `#8b80e0` |
-| `series-6` | Graphite (light) / taupe (dark) | `#5a6270` | `#8c8270` |
+| `series-1` | Blue | `#2563eb` | `#60a5fa` |
+| `series-2` | Teal | `#0d9488` | `#22d3ee` |
+| `series-3` | Orange | `#c2410c` | `#fb923c` |
+| `series-4` | Magenta | `#a21caf` | `#f472b6` |
+| `series-5` | Olive | `#4d7c0f` | `#a3e635` |
+| `series-6` | Stone | `#57534e` | `#a8a29e` |
 
 More than six categories is a design problem, not a palette problem: highlight one or two and grey the rest (`muted`), or split into small multiples.
 
@@ -60,9 +62,9 @@ Comma-separated stops, low → high. Sequential ramps run from near-`paper` to s
 
 | Role | Purpose | Light | Dark |
 |---|---|---|---|
-| `seq` | Single-hue sequential (ColorBrewer Blues) | `#f2f7fb,#d6e6f3,#b3d1ea,#86b6dd,#5797cb,#2f78b5,#155a96,#0b3f6e` | `#1c2733,#1f3a55,#215276,#2a6a98,#3f86b8,#64a4d2,#93c3e6,#c9e1f4` |
+| `seq` | Single-hue sequential (navy) | `#f4f5fb,#dcdff0,#bcc0e1,#9599cc,#6e70b4,#4a4a9a,#2f2a7e,#1b1464` | `#172033,#1f2b4d,#2b3a6b,#3d4f8c,#5869ad,#7c8bcb,#a5b1e4,#d3d9f6` |
 | `seq-alt` | Perceptual multi-hue sequential (viridis) | `#fde725,#a0da39,#4ac16d,#1fa187,#277f8e,#365c8d,#46327e,#440154` | `#440154,#46327e,#365c8d,#277f8e,#1fa187,#4ac16d,#a0da39,#fde725` |
-| `div` | Diverging, true midpoint only (RdBu) | `#b2182b,#d6604d,#f4a582,#fbe3d6,#f3f3f1,#d8e8f2,#92c5de,#4393c3,#2166ac` | `#e0656f,#c25a5a,#8f4a48,#4a3434,#2a2d33,#2f4256,#3f6f96,#6aa3d0,#9fcbee` |
+| `div` | Diverging, true midpoint only (red ↔ navy) | `#b91c1c,#d65a4f,#ec9a8e,#f8d3cd,#f1f5f9,#ccd2ec,#9aa3d6,#5d63ad,#1b1464` | `#f87171,#c25a5a,#8f4a48,#4a3434,#1e293b,#2f3a63,#4c5a9a,#7a88cf,#b4c0f7` |
 
 `seq-alt` (viridis) runs light → dark on the light skin and dark → light on the dark skin, so "more" is always the stronger contrast against paper.
 
@@ -72,23 +74,25 @@ Comma-separated stops, low → high. Sequential ramps run from near-`paper` to s
 
 | Role | Purpose | Light | Dark |
 |---|---|---|---|
-| `font-title` | Page H1 and annotation callouts (italic) | `'Newsreader', 'Iowan Old Style', Georgia, serif` | `'Newsreader', 'Iowan Old Style', Georgia, serif` |
+| `font-title` | Page H1, KPI values and annotation callouts | `'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif` | `'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif` |
 | `font-sans` | Category labels, legend, series labels | `'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif` | `'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif` |
-| `font-mono` | Ticks, values, eyebrow, source line | `'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace` | `'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace` |
+| `font-mono` | Ticks, values, eyebrow, source line (numbers role) | `'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif` | `'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif` |
 
 | Slot | Family | Size | Weight | Notes |
 |---|---|---|---|---|
-| Page title (H1) | `font-title` | clamp(1.5rem → 2.1rem) | 400 | The takeaway, never the topic |
+| Page title (H1) | `font-title` | clamp(1.5rem → 2.1rem) | 600 (400 if the title font is a serif) | The takeaway, never the topic |
 | Dek (subtitle) | `font-sans` | 1rem | 400 | One sentence of context |
 | Eyebrow | `font-mono` | 10px | 500, tracked 0.16em, uppercase | `<Chart type> · <period>` |
 | Category / series label | `font-sans` | 12px | 600 | Direct labels in place of legends |
 | Tick label | `font-mono` | 11px | 400 | `muted`, tabular figures |
 | Value label | `font-mono` | 11px | 500 | Focal value in `accent` |
 | Axis title | `font-mono` | 10px | 500, tracked 0.12em, uppercase | `soft` |
-| Callout | `font-title` *italic* | 15px | 400 | Annotations only (rule 14) |
+| Callout | `font-title` (italic only if it is a serif) | 15px | 500 | Annotations only (rule 14) |
+| KPI value | `font-title` | 2.25rem (the headline tile 3rem) | 700 | The most important number is the biggest thing on the page |
+| KPI change | `font-mono` | 14px | 700 | `positive` / `negative` with ▲/▼ and a sign, never color alone |
 | Source line | `font-mono` | 10px | 400 | `soft`, bottom-left inside the SVG |
 
-Numbers are always mono with tabular figures, so columns of values align. Names are always sans. The serif is reserved for the page title and editorial callouts.
+Numbers take the `font-mono` role with tabular figures, so columns of values align; in this skin that role is Inter, so one family sets the whole page. A profile can point `font-mono` at a true monospace and `font-title` at a serif; the renderer measures each by its kind (sans, serif or mono).
 
 ### Font source
 
@@ -96,7 +100,7 @@ Font source: `web`
 
 | Value | What ships | Network |
 |---|---|---|
-| `web` (default) | One Google Fonts `<link>` for Newsreader, Inter, IBM Plex Mono | One stylesheet request plus font files |
+| `web` (default) | One Google Fonts `<link>` for the known web families the font tokens name (Inter, Newsreader, IBM Plex Mono) | One stylesheet request plus font files |
 | `system` | No font `<link>`; every stack falls through to platform faces | None |
 
 Use `system` when the user asks for offline output or no Google Fonts (`render.py --system-fonts`). The renderer sizes boxes from a per-family width estimate with 8px of slack, so system faces still fit.

@@ -11,12 +11,14 @@
 ```json
 {
   "type": "stacked-bar",
-  "title": "Renewals carry the quarter, but new logos are now a third of bookings",
+  "title": "Expansion doubled in two years and is now a third of new ARR while net new held flat",
   "source": "Illustrative data",
-  "data": [{"quarter": "Q4 2026", "type": "New logo", "arr": 760000}, {"quarter": "Q4 2026", "type": "Renewal", "arr": 1210000}],
+  "data": [{"quarter": "Q3 2026", "type": "Expansion", "arr": 1240000},
+           {"quarter": "Q3 2026", "type": "Net New", "arr": 2380000}],
   "encoding": {"x": "quarter", "series": "type", "y": "arr"},
-  "focus": ["New logo"],
-  "options": {"sort": "none"}
+  "focus": ["Expansion"],
+  "format": {"kind": "si", "prefix": "$", "precision": 2},
+  "options": {"sort": "none", "orientation": "horizontal"}
 }
 ```
 

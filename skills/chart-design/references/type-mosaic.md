@@ -1,6 +1,6 @@
 # Mosaic plot
 
-**Best for:** how two categoric variables split one population when both the size of each group and its mix matter: renewal outcome by company size, plan by region.
+**Best for:** how two categoric variables split one population when both the size of each group and its mix matter: deal outcome by segment, plan by region.
 
 **Decision-tree route:** CATEGORIC → two categoric variables → *Percent stacked barplot*, extended so column width carries each group's size.
 **Encoding:** area (Cleveland rank 5). Column width ∝ column total; tile height ∝ share within the column; so tile area ∝ count.
@@ -11,11 +11,14 @@
 ```json
 {
   "type": "mosaic",
-  "title": "Small practices are half the base and churn at twice the rate of enterprise",
+  "title": "Nearly half of Enterprise deals end in no decision, more than are lost to a competitor",
   "source": "Illustrative data",
-  "data": [{"size": "Small practice", "outcome": "Churned", "accounts": 170}, {"size": "Enterprise", "outcome": "Churned", "accounts": 11}],
-  "encoding": {"x": "size", "y": "outcome", "value": "accounts"},
-  "focus": ["Churned"]
+  "data": [{"segment": "Enterprise", "outcome": "Won", "deals": 36},
+           {"segment": "Enterprise", "outcome": "Lost", "deals": 58},
+           {"segment": "Enterprise", "outcome": "No decision", "deals": 86}],
+  "encoding": {"x": "segment", "y": "outcome", "value": "deals"},
+  "focus": ["No decision"],
+  "format": "int"
 }
 ```
 

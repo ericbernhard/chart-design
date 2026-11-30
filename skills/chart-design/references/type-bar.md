@@ -1,6 +1,6 @@
 # Bar chart
 
-**Best for:** comparing one quantity across categories: tickets by tier, revenue by region, adoption by feature. The comparison between bars is the message.
+**Best for:** comparing one quantity across categories: win rate by lead source, revenue by region, adoption by feature. The comparison between bars is the message.
 
 **Decision-tree route:** CATEGORIC → one categoric variable → *Barplot*; CATEGORIC AND NUMERIC → one numeric + one categoric → *Barplot*.
 **Encoding:** length on a common zero baseline (Cleveland rank 3).
@@ -11,11 +11,12 @@
 ```json
 {
   "type": "bar",
-  "title": "Support tickets fell fastest in the self-serve tier",
+  "title": "Partner-sourced deals win at more than twice the rate of paid social",
   "source": "Illustrative data",
-  "data": [{"tier": "Enterprise", "tickets": 42}, {"tier": "Self-serve", "tickets": 8}],
-  "encoding": {"x": "tier", "y": "tickets"},
-  "focus": ["Self-serve"]
+  "data": [{"source": "Partners", "win_rate": 0.34}, {"source": "Events", "win_rate": 0.29}],
+  "encoding": {"x": "source", "y": "win_rate"},
+  "focus": ["Partners"],
+  "format": "pct"
 }
 ```
 

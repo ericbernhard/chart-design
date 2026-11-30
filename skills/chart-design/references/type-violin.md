@@ -11,12 +11,12 @@
 ```json
 {
   "type": "violin",
-  "title": "Team-plan users split into light and heavy users; the median sits between them",
+  "title": "High-priority tickets split in two: same-day fixes and three-day engineering waits",
   "source": "Illustrative data",
-  "data": [{"plan": "Starter", "minutes": 34}, {"plan": "Team", "minutes": 152}],
-  "encoding": {"x": "plan", "y": "minutes"},
-  "focus": ["Team"],
-  "options": {"value_title": "Active minutes per week"}
+  "data": [{"priority": "Urgent", "hours": 5.3}, {"priority": "High", "hours": 51.0}],
+  "encoding": {"x": "priority", "y": "hours"},
+  "focus": ["High"],
+  "options": {"scale": "width", "value_title": "Hours to resolution"}
 }
 ```
 

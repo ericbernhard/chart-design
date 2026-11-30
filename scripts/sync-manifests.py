@@ -15,18 +15,19 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "1.0.0"
+VERSION = "2.0.0"
 NAME = "chart-design"
 REPO = "https://github.com/ericbernhard/chart-design"
 AUTHOR = {"name": "Eric Bernhard", "url": "https://github.com/ericbernhard"}
 DESCRIPTION = (
-    "Honest, editorial data charts in your brand, as one self-contained HTML + SVG file. 52 chart types chosen "
-    "by data shape: distributions, correlations, rankings, part-to-whole, time series, hierarchies, networks, "
-    "flows and maps. Every mark is checked proportional to its value. Imports CSV, TSV, JSON and Google Sheets; "
-    "exports SVG and PNG."
+    "Chart Sales, Marketing and Operations metrics honestly, in one clean business style, as self-contained "
+    "HTML + SVG files. A metric playbook maps ~40 metrics (win rate, pipeline coverage, bookings vs quota, MQLs, "
+    "CAC, NRR, churn, cohort retention, SLAs) to the right chart; KPI tiles and one-page dashboards; 52 chart "
+    "types underneath. Every mark is checked proportional to its value and every value axis starts at zero. "
+    "Imports CSV, TSV, JSON and Google Sheets; exports SVG and PNG."
 )
-KEYWORDS = ["charts", "data-visualization", "svg", "dataviz", "editorial", "tufte", "accessibility",
-            "csv", "google-sheets", "choropleth", "sankey", "small-multiples"]
+KEYWORDS = ["charts", "data-visualization", "dashboards", "kpi", "sales-metrics", "marketing-metrics",
+            "saas-metrics", "svg", "dataviz", "accessibility", "csv", "google-sheets"]
 GALLERY = "https://ericbernhard.github.io/chart-design/"
 
 BASE = {"name": NAME, "description": DESCRIPTION, "version": VERSION, "author": AUTHOR, "homepage": GALLERY,
@@ -36,10 +37,17 @@ BASE = {"name": NAME, "description": DESCRIPTION, "version": VERSION, "author": 
 def manifests() -> dict[str, dict]:
     codex = {**BASE, "skills": "./skills/", "interface": {
         "displayName": "Chart Design",
-        "shortDescription": "Create honest editorial charts",
+        "shortDescription": "Chart Sales, Marketing and Ops metrics",
         "longDescription": (
-            "Chart Design turns a dataset and a question into an editorial chart that matches your brand: one "
-            "self-contained HTML file with inline SVG that opens in any browser and exports to SVG or PNG.\n\n"
+            "Chart Design turns Sales, Marketing and Operations data into charts and one-page dashboards in one "
+            "clean business style: white paper, slate for context, one navy accent for the point, green and red "
+            "only for good and bad change. Each is one self-contained HTML file with inline SVG that opens in any "
+            "browser and exports to SVG or PNG.\n\n"
+            "A metric playbook covers about 40 metrics (bookings vs quota, pipeline coverage, win rate, sales "
+            "cycle, MQLs, MQL to SQL, CAC, CAC payback, NRR, GRR, churn, cohort retention, first response time, "
+            "DSO and more): what each means, the chart that shows it, the usual way it gets charted badly, and a "
+            "ready spec. Dashboards put one headline number first, then KPI tiles with their change vs plan or "
+            "last year, then up to six chart panels.\n\n"
             "It picks the chart from the shape of your data (variable types first, then the perceptual hierarchy: "
             "position, length, angle, area, color), titles it with the takeaway, reserves the accent for the one "
             "or two things that matter, and refuses the classic lies: truncated bar axes, area for 1-D data, raw "
@@ -57,10 +65,10 @@ def manifests() -> dict[str, dict]:
         "supportURL": f"{REPO}/issues",
         "privacyPolicyURL": f"{REPO}/blob/main/PRIVACY.md",
         "termsOfServiceURL": f"{REPO}/blob/main/LICENSE",
-        "defaultPrompt": ["Chart this CSV and tell me what it shows.",
-                          "What chart should I use for revenue by region over time?",
-                          "Make this chart more honest and easier to read."],
-        "brandColor": "#c2410c",
+        "defaultPrompt": ["Build a Q3 sales dashboard from this pipeline export.",
+                          "What chart should I use for NRR and churn by quarter?",
+                          "Chart this CSV and tell me what it shows."],
+        "brandColor": "#1b1464",
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/composer-icon.png",
     }}

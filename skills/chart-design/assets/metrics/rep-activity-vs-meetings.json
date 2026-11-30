@@ -1,0 +1,32 @@
+{
+  "type": "scatter",
+  "eyebrow": "Sales · Rep activity vs meetings",
+  "title": "More activity did not book more meetings: the top two bookers log average volume",
+  "subtitle": "Calls and emails logged vs meetings booked, per BDR, weekly average, Sep-Nov 2026.",
+  "source": "Illustrative data",
+  "units": "per rep per week",
+  "period": "Sep-Nov 2026",
+  "note": "n = 16 BDRs",
+  "data": [
+    {"rep": "Alex P.", "activities": 210, "meetings": 3},
+    {"rep": "Bea N.", "activities": 304, "meetings": 4},
+    {"rep": "Carlos V.", "activities": 271, "meetings": 4},
+    {"rep": "Dev A.", "activities": 236, "meetings": 11},
+    {"rep": "Elle F.", "activities": 270, "meetings": 4},
+    {"rep": "Finn J.", "activities": 322, "meetings": 4},
+    {"rep": "Gia L.", "activities": 288, "meetings": 6},
+    {"rep": "Hugo S.", "activities": 313, "meetings": 3},
+    {"rep": "Ivy C.", "activities": 188, "meetings": 3},
+    {"rep": "Jon E.", "activities": 248, "meetings": 10},
+    {"rep": "Kai M.", "activities": 249, "meetings": 4},
+    {"rep": "Lia O.", "activities": 166, "meetings": 2},
+    {"rep": "Max Q.", "activities": 190, "meetings": 4},
+    {"rep": "Nia T.", "activities": 227, "meetings": 2},
+    {"rep": "Omar Z.", "activities": 157, "meetings": 4},
+    {"rep": "Pia U.", "activities": 302, "meetings": 4}
+  ],
+  "encoding": {"x": "activities", "y": "meetings", "label": "rep"},
+  "focus": ["Dev A.", "Jon E."],
+  "options": {"trend": true, "x_title": "Activities per week", "y_title": "Meetings per week", "label_points": ["Finn J."]},
+  "format": "int"
+}

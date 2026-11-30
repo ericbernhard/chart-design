@@ -53,9 +53,22 @@ def _tip(c, s, cells, totals):
 def _horizontal(ctx, cats, series, cells, totals, color, value_of, label_of, scale_id, domain, normalize) -> None:
     left = 24 + ctx.label_width(cats) + 14
     right = 24 + (0 if normalize else max(mono_w(ctx.fmt(t), FONT_VALUE) for t in totals.values()) + 10)
-    plot = ctx.plot_rect(left=left, right=right + float(ctx.opt.get("callout_space", 0)), top=40, bottom=36)
-    x = Linear(domain, [plot.x, plot.x1], zero=True)
-    band = Band(cats, [plot.y, plot.y1], padding_inner=0.3, padding_outer=0.1)
+
+    def layout():
+        plot = ctx.plot_rect(left=left, right=right + float(ctx.opt.get("callout_space", 0)), top=40, bottom=36)
+        return plot, Linear(domain, [plot.x, plot.x1], zero=True), Band(cats, [plot.y, plot.y1], padding_inner=0.3,
+                                                                          padding_outer=0.1)
+
+    plot, x, band = layout()
+    # series names centered over the top bar's segments, else a legend; a legend needs its band
+    # reserved before layout, so register it and lay out again
+    top = cats[0]
+    segs = [(s, x(acc), x(acc + v)) for c, s, acc, v in _segments([top], series, cells, value_of)]
+    fits = len(segs) == len(series) and all(sans_w(s, FONT_LABEL - 1) <= x1 - x0 + 4 for s, x0, x1 in segs)
+    if not fits:
+        for s in series:
+            ctx.legend(s, color(s))
+        plot, x, band = layout()
     if normalize:
         _pct_ticks(ctx, x, plot, vertical=False)
     else:
@@ -82,17 +95,11 @@ def _horizontal(ctx, cats, series, cells, totals, color, value_of, label_of, sca
         else:
             ctx.anchor(c, plot.x1 + 6, cy)
     axes.baseline(ctx, plot, x=x(0))
-    # series names centered over the top bar's segments, else a legend
-    top = cats[0]
-    segs = [(s, x(acc), x(acc + v)) for c, s, acc, v in _segments([top], series, cells, value_of)]
-    fits = len(segs) == len(series) and all(sans_w(s, FONT_LABEL - 1) <= x1 - x0 + 4 for s, x0, x1 in segs)
     if fits:
-        for s, x0, x1 in segs:
+        for s, *_ in segs:
+            x0, x1 = next((x(acc), x(acc + v)) for c, s2, acc, v in _segments([top], series, cells, value_of) if s2 == s)
             ctx.add_overlay(ctx.label((x0 + x1) / 2, band(top) - 8, s, size=FONT_LABEL - 1,
                                       role=color(s), anchor="middle"))
-    else:
-        for s in series:
-            ctx.legend(s, color(s))
 
 
 def _vertical(ctx, cats, series, cells, totals, color, value_of, label_of, scale_id, domain, normalize) -> None:

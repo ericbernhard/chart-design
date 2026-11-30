@@ -44,7 +44,7 @@ def render(ctx) -> None:
         if ctx.is_focus(n.name) or ctx.is_focus(n.key):
             return ctx.c("accent")
         if by_group:
-            return ctx.alpha(f"series-{n.group + 1}", 0.62 if has_focus else 1.0)
+            return ctx.group_color(n.group, 0.62 if has_focus else 1.0)
         return ctx.alpha("muted", 0.85)
 
     tiles, labels = [], []

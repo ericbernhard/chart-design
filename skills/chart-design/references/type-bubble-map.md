@@ -1,6 +1,6 @@
 # Bubble map
 
-**Best for:** counts or totals at real places (cities, sites, stores, warehouses) where both location and amount matter: open postings by metro, patients by clinic.
+**Best for:** counts or totals at real places (cities, sites, stores, warehouses) where both location and amount matter: customers by metro, open roles by office.
 
 **Decision-tree route:** MAP → geographic representation → *Bubble map*.
 **Encoding:** circle area at a projected position (rank 5 for the amount). Area ∝ value through `scales.Sqrt`; `verify_marks.py` re-measures every circle.
@@ -11,12 +11,13 @@
 ```json
 {
   "type": "bubble-map",
-  "title": "Texas metros now hold more open nursing roles than California",
+  "title": "Dallas passed Denver this year to become our largest metro",
   "source": "Illustrative data",
-  "data": [{"metro": "Dallas", "lon": -96.8, "lat": 32.78, "postings": 7400}],
-  "encoding": {"label": "metro", "size": "postings", "lon": "lon", "lat": "lat"},
-  "format": "si",
-  "focus": ["Dallas"]
+  "data": [{"metro": "Dallas", "lon": -96.8, "lat": 32.78, "customers": 91}, {"metro": "Denver", "lon": -104.99, "lat": 39.74, "customers": 87}],
+  "encoding": {"label": "metro", "size": "customers", "lon": "lon", "lat": "lat"},
+  "format": "int",
+  "focus": ["Dallas"],
+  "options": {"key_title": "Customers", "labels": 9}
 }
 ```
 

@@ -1,0 +1,26 @@
+{
+  "type": "dot-plot",
+  "eyebrow": "Sales · Forecast vs actual",
+  "title": "Q2 was the one quarter in five that missed its forecast, by 10%",
+  "subtitle": "Week-4 commit forecast vs closed-won bookings (ARR) by quarter, Q3 2025 to Q3 2026.",
+  "source": "Illustrative data",
+  "units": "USD ARR",
+  "period": "Q3 2025 - Q3 2026",
+  "data": [
+    {"quarter": "Q3 2025", "kind": "Week-4 forecast", "arr": 2200000.0},
+    {"quarter": "Q3 2025", "kind": "Actual", "arr": 2300000.0},
+    {"quarter": "Q4 2025", "kind": "Week-4 forecast", "arr": 2400000.0},
+    {"quarter": "Q4 2025", "kind": "Actual", "arr": 2450000.0},
+    {"quarter": "Q1 2026", "kind": "Week-4 forecast", "arr": 2350000.0},
+    {"quarter": "Q1 2026", "kind": "Actual", "arr": 2400000.0},
+    {"quarter": "Q2 2026", "kind": "Week-4 forecast", "arr": 2950000.0},
+    {"quarter": "Q2 2026", "kind": "Actual", "arr": 2650000.0},
+    {"quarter": "Q3 2026", "kind": "Week-4 forecast", "arr": 2700000.0},
+    {"quarter": "Q3 2026", "kind": "Actual", "arr": 2750000.0}
+  ],
+  "encoding": {"x": "quarter", "y": "arr", "series": "kind"},
+  "focus": ["Actual"],
+  "annotations": [{"target": "Q2 2026", "text": "Two enterprise deals slipped to Q3"}],
+  "options": {"sort": "none", "zero": true},
+  "format": {"kind": "si", "prefix": "$", "precision": 2}
+}

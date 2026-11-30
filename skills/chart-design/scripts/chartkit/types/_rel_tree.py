@@ -225,5 +225,5 @@ def depth_fill(ctx, node, root) -> str:
     if ctx.focus:
         fade *= 0.7
     if len(root.children) <= 6:
-        return ctx.alpha(f"series-{node.group + 1}", fade)
+        return ctx.group_color(node.group, fade)
     return ctx.alpha("muted", fade * 0.9)

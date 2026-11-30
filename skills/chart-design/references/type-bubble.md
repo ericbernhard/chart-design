@@ -11,13 +11,12 @@
 ```json
 {
   "type": "bubble",
-  "title": "The two fastest-growing product lines are still the smallest",
+  "title": "Partners bring the cheapest customers on the smallest budget; paid social the costliest",
   "source": "Illustrative data",
-  "data": [{"line": "Scheduling", "growth": 0.04, "margin": 0.62, "revenue": 48}, {"line": "Reputation", "growth": 0.24, "margin": 0.57, "revenue": 4}],
-  "encoding": {"x": "growth", "y": "margin", "size": "revenue", "label": "line"},
-  "focus": ["Reputation", "Analytics"],
-  "options": {"x_format": "pct", "y_format": "pct", "size_title": "Revenue ($M)",
-              "size_format": {"kind": "int", "prefix": "$", "suffix": "M"}}
+  "data": [{"channel": "Paid social", "conversion": 0.009, "cac_k": 20.0, "spend": 1100000}, {"channel": "Paid search", "conversion": 0.02, "cac_k": 12.5, "spend": 1400000}],
+  "encoding": {"x": "conversion", "y": "cac_k", "size": "spend", "label": "channel"},
+  "focus": ["Partners", "Paid social"],
+  "options": {"x_title": "Lead-to-customer conversion", "y_title": "Marketing CAC", "x_format": {"kind": "pct", "precision": 0}, "y_format": {"kind": "int", "prefix": "$", "suffix": "k"}, "size_title": "Annual spend", "size_format": {"kind": "si", "prefix": "$"}}
 }
 ```
 

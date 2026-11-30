@@ -11,12 +11,12 @@
 ```json
 {
   "type": "scatter-3d",
-  "title": "Course completion is high only where training time and check-ins are both high",
+  "title": "Discounts above 20% appear only on deals that are both large and slow",
   "source": "Illustrative data",
-  "data": [{"clinic": "Summit", "training_hours": 18.5, "checkins": 7.4, "completion": 0.94}],
-  "encoding": {"x": "training_hours", "y": "checkins", "z": "completion", "label": "clinic"},
-  "focus": ["Summit", "Riverbend"],
-  "options": {"z_format": "pct", "x_title": "Training hours", "y_title": "Check-ins / month", "z_title": "Completion"}
+  "data": [{"deal": "Opp 4290", "acv_k": 92.0, "cycle_days": 188, "discount": 0.29}, {"deal": "Opp 3100", "acv_k": 26.2, "cycle_days": 193, "discount": 0.106}],
+  "encoding": {"x": "acv_k", "y": "cycle_days", "z": "discount", "label": "deal"},
+  "focus": ["Opp 4290", "Opp 4307"],
+  "options": {"x_title": "Contract value", "y_title": "Days to close", "z_title": "Discount", "x_format": {"kind": "int", "prefix": "$", "suffix": "k"}, "z_format": {"kind": "pct", "precision": 0}}
 }
 ```
 

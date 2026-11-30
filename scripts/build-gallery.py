@@ -9,6 +9,7 @@ light, dark and full examples and the type reference.
 """
 from __future__ import annotations
 
+import json
 import sys
 from html import escape
 from pathlib import Path
@@ -18,7 +19,7 @@ SKILL = ROOT / "skills" / "chart-design"
 sys.path.insert(0, str(SKILL / "scripts"))
 
 from chartkit import registry  # noqa: E402
-from chartkit.theme import GOOGLE_FONTS_LINK, load_theme  # noqa: E402
+from chartkit.theme import load_theme  # noqa: E402
 
 REPO = "https://github.com/ericbernhard/chart-design"
 FAMILY_TITLES = {
@@ -53,15 +54,71 @@ def card(mod) -> str:
       </article>"""
 
 
+AREAS = (("Sales", "Bookings, pipeline, win rate, deal size, cycle, quota."),
+         ("Marketing", "MQLs, conversion, CAC, sourced pipeline, campaigns, traffic."),
+         ("Operations", "Retention, churn, support, SLAs, capacity, cash."))
+
+
+def _dash_card(spec_path: Path) -> str:
+    slug = spec_path.stem
+    d = json.loads(spec_path.read_text(encoding="utf-8"))
+    name = d.get("eyebrow", slug).split("·")[0].strip()
+    return f"""
+      <article class="card wide" id="dashboard-{slug}">
+        <a class="thumb" href="dashboard-{slug}.html" aria-label="{escape(name)}, light">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/dashboard-{slug}-dark.png">
+            <img src="thumbs/dashboard-{slug}.png" alt="{escape(name)} preview" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>{escape(name)}</h3>
+        <p>{escape(d["title"])}</p>
+        <nav><a href="dashboard-{slug}.html">light</a><a href="dashboard-{slug}-dark.html">dark</a><a href="{REPO}/blob/main/skills/chart-design/assets/dashboards/{slug}.json">spec</a></nav>
+      </article>"""
+
+
+def _metric_card(spec_path: Path, types: dict) -> tuple[str, str]:
+    slug = spec_path.stem
+    d = json.loads(spec_path.read_text(encoding="utf-8"))
+    area, _, name = (d.get("eyebrow") or f"Other · {slug}").partition("·")
+    mod = types.get(d["type"])
+    tname = mod.META["name"] if mod else d["type"]
+    return area.strip(), f"""
+      <article class="card" id="metric-{slug}">
+        <a class="thumb" href="metrics/{slug}.html" aria-label="{escape(name.strip())}">
+          <img src="thumbs/metric-{slug}.png" alt="{escape(name.strip())} chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>{escape(name.strip())}</h3>
+        <p>{escape(tname)}: {escape(d["title"])}</p>
+        <nav><a href="metrics/{slug}.html">chart</a><a href="{REPO}/blob/main/skills/chart-design/assets/metrics/{slug}.json">spec</a><a href="{REPO}/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>"""
+
+
 def build() -> str:
     types = registry.load_types()
+    assets = SKILL / "assets"
+    dashes = [_dash_card(sp) for sp in sorted((assets / "dashboards").glob("*.json"),
+                                               key=lambda q: ["sales", "marketing", "operations"].index(q.stem)
+                                               if q.stem in ("sales", "marketing", "operations") else 9)]
+    by_area: dict[str, list] = {}
+    for sp in sorted((assets / "metrics").glob("*.json")):
+        area, html = _metric_card(sp, types)
+        by_area.setdefault(area, []).append(html)
+    biz_toc = (('<a href="#dashboards">Dashboards <span>%d</span></a>' % len(dashes)) if dashes else "") + "".join(
+        f'<a href="#m-{a.lower()}">{a} metrics <span>{len(by_area[a])}</span></a>' for a, _ in AREAS if a in by_area)
+    biz = (f'<section id="dashboards"><header><h2>Dashboards</h2><p>KPI tiles and chart panels on one page, '
+           f'rendered by <code>render_dashboard.py</code>.</p></header><div class="grid dash">{"".join(dashes)}</div></section>'
+           if dashes else "")
+    biz += "".join(
+        f'<section id="m-{a.lower()}"><header><h2>{a} metrics</h2><p>{desc}</p></header>'
+        f'<div class="grid">{"".join(by_area[a])}</div></section>' for a, desc in AREAS if a in by_area)
     lt, dk = load_theme("light"), load_theme("dark")
     by_family: dict[str, list] = {}
     for mod in sorted(types.values(), key=lambda m: m.META["name"]):
         by_family.setdefault(mod.META["family"], []).append(mod)
-    toc = "".join(f'<a href="#f-{f}">{FAMILY_TITLES[f][0]} <span>{len(by_family[f])}</span></a>'
+    toc = biz_toc + "".join(f'<a href="#f-{f}">{FAMILY_TITLES[f][0]} <span>{len(by_family[f])}</span></a>'
                   for f in FAMILY_TITLES if f in by_family)
-    sections = "".join(
+    sections = biz + "".join(
         f'<section id="f-{f}"><header><h2>{FAMILY_TITLES[f][0]}</h2><p>{FAMILY_TITLES[f][1]}</p></header>'
         f'<div class="grid">{"".join(card(m) for m in by_family[f])}</div></section>'
         for f in FAMILY_TITLES if f in by_family)
@@ -76,9 +133,9 @@ def build() -> str:
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chart Design gallery</title>
-  <meta name="description" content="{len(types)} editorial chart types rendered as self-contained HTML + SVG.">
+  <meta name="description" content="Sales, Marketing and Operations dashboards, a metric playbook and {len(types)} chart types, rendered as self-contained HTML + SVG.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="{GOOGLE_FONTS_LINK}" rel="stylesheet">
+  <link href="{lt.fonts_link}" rel="stylesheet">
   <style>
     *,*::before,*::after{{box-sizing:border-box;margin:0;padding:0}}
     :root{{{tokens(lt)}--font-title:{lt.c('font-title')};--font-sans:{lt.c('font-sans')};--font-mono:{lt.c('font-mono')};color-scheme:light dark}}
@@ -86,7 +143,7 @@ def build() -> str:
     body{{background:var(--paper);color:var(--ink);font-family:var(--font-sans);line-height:1.5}}
     .wrap{{max-width:1240px;margin:0 auto;padding:3.5rem 16px 4rem}}
     .eyebrow{{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}}
-    h1{{font-family:var(--font-title);font-weight:400;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.02em;line-height:1.1;margin:.4rem 0 .8rem}}
+    h1{{font-family:var(--font-title);font-weight:650;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.02em;line-height:1.1;margin:.4rem 0 .8rem}}
     .lede{{max-width:62ch;color:var(--muted);font-size:1.05rem}}
     .lede code{{font-family:var(--font-mono);font-size:.9em;background:var(--paper-2);padding:.1em .35em;border-radius:4px}}
     .toc{{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0 1rem}}
@@ -95,9 +152,11 @@ def build() -> str:
     .toc span{{color:var(--soft)}}
     section{{margin-top:3rem}}
     section header{{border-top:1px solid var(--rule);padding-top:1rem;margin-bottom:1.25rem;display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap}}
-    h2{{font-family:var(--font-title);font-weight:400;font-size:1.6rem}}
+    h2{{font-family:var(--font-title);font-weight:600;font-size:1.5rem}}
     section header p{{color:var(--muted)}}
     .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.25rem}}
+    .grid.dash{{grid-template-columns:repeat(auto-fill,minmax(360px,1fr))}}
+    section header code{{font-family:var(--font-mono);font-size:.9em;background:var(--paper-2);padding:.1em .35em;border-radius:4px}}
     .card{{border:1px solid var(--rule);border-radius:6px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column}}
     .thumb{{display:block;background:var(--paper);border-bottom:1px solid var(--rule)}}
     .thumb img{{display:block;width:100%;height:auto}}
@@ -113,12 +172,13 @@ def build() -> str:
 <body>
   <main class="wrap">
     <p class="eyebrow">Chart Design · gallery</p>
-    <h1>{len(types)} chart types, one honest design system</h1>
-    <p class="lede">Every chart here is one self-contained HTML file with inline SVG, rendered from a JSON spec by
-    <code>scripts/render.py</code>. Marks are proportional to their values by construction and checked by
-    <code>verify_marks.py</code>. Thumbnails follow your light or dark setting; each card links to the light, dark and full
-    editorial variants and the type reference.</p>
-    <nav class="toc" aria-label="Chart families">{toc}</nav>
+    <h1>Sales, Marketing and Operations metrics, charted one honest way</h1>
+    <p class="lede">Ready-made dashboards, a playbook that maps each business metric to its chart, and the {len(types)}
+    chart types underneath. Every page is one self-contained HTML file with inline SVG, rendered from a JSON spec by
+    <code>scripts/render.py</code> or <code>scripts/render_dashboard.py</code>. Marks are proportional to their values by
+    construction and checked by <code>verify_marks.py</code>; value axes start at zero. Thumbnails follow your light or
+    dark setting.</p>
+    <nav class="toc" aria-label="Sections">{toc}</nav>
     {sections}
     <footer>Chart Design · MIT · <a href="{REPO}">{REPO.removeprefix("https://")}</a> · all example data is illustrative</footer>
   </main>

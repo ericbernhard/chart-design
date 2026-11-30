@@ -11,12 +11,15 @@
 ```json
 {
   "type": "percent-stacked-bar",
-  "title": "Self-serve is the top channel for new accounts in every segment except Enterprise",
+  "title": "Detractors fell from 24% to 14% of survey responses in a year, lifting NPS from 16 to 38",
   "source": "Illustrative data",
-  "note": "n = 3,412 new accounts",
-  "data": [{"segment": "Enterprise", "channel": "Self-serve", "accounts": 12}, {"segment": "Enterprise", "channel": "Sales-assisted", "accounts": 58}],
-  "encoding": {"x": "segment", "series": "channel", "y": "accounts"},
-  "focus": ["Self-serve"]
+  "note": "n = 2,510 responses",
+  "data": [{"quarter": "Q3 2026", "response": "Detractor (0-6)", "responses": 91},
+           {"quarter": "Q3 2026", "response": "Passive (7-8)", "responses": 221},
+           {"quarter": "Q3 2026", "response": "Promoter (9-10)", "responses": 338}],
+  "encoding": {"x": "quarter", "series": "response", "y": "responses"},
+  "focus": ["Detractor (0-6)"],
+  "options": {"sort": "none"}
 }
 ```
 

@@ -1,0 +1,19 @@
+{
+  "type": "bullet",
+  "eyebrow": "Sales · Bookings vs quota",
+  "title": "Central closed 64% of its Q3 quota; every other region hit 100%",
+  "subtitle": "Closed-won bookings (new + expansion ARR) against quota by region, Q3 2026. Company total $2.75M of $2.90M (95%).",
+  "source": "Illustrative data",
+  "units": "USD ARR",
+  "period": "Q3 2026",
+  "data": [
+    {"region": "West", "bookings": 1000000.0, "quota": 950000.0, "poor": 665000, "fair": 855000, "good": 1187500},
+    {"region": "Central", "bookings": 450000.0, "quota": 700000.0, "poor": 490000, "fair": 630000, "good": 875000},
+    {"region": "East", "bookings": 850000.0, "quota": 850000.0, "poor": 595000, "fair": 765000, "good": 1062500},
+    {"region": "International", "bookings": 450000.0, "quota": 400000.0, "poor": 280000, "fair": 360000, "good": 500000}
+  ],
+  "encoding": {"x": "region", "y": "bookings", "target": "quota", "ranges": ["poor", "fair", "good"]},
+  "focus": ["Central"],
+  "options": {"range_labels": ["<70%", "70-90%", "90%+"], "shared_scale": true},
+  "format": {"kind": "si", "prefix": "$", "precision": 2}
+}

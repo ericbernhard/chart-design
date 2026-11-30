@@ -46,11 +46,11 @@ jobs:
           python3 scripts/build-gallery.py --check
           python3 scripts/build-readme.py --check
 
-      - name: Accessible SVG + single-file contract (every example)
-        run: python3 skills/chart-design/scripts/self_check.py skills/chart-design/assets/example-*.html
+      - name: Accessible SVG + single-file contract (every example, dashboard and metric chart)
+        run: python3 skills/chart-design/scripts/self_check.py skills/chart-design/assets/example-*.html skills/chart-design/assets/dashboard-*.html skills/chart-design/assets/metrics/*.html
 
-      - name: Lie factor within 0.95–1.05 (every example)
-        run: python3 skills/chart-design/scripts/verify_marks.py skills/chart-design/assets/example-*.html
+      - name: Lie factor within 0.95–1.05 (every example, dashboard panel and metric chart)
+        run: python3 skills/chart-design/scripts/verify_marks.py skills/chart-design/assets/example-*.html skills/chart-design/assets/dashboard-*.html skills/chart-design/assets/metrics/*.html
 
       - name: Doctor
         run: python3 skills/chart-design/scripts/doctor.py
@@ -76,7 +76,7 @@ jobs:
           python3 -m pip install "playwright==1.60.0"
           python3 -m playwright install --with-deps chromium
 
-      - name: No overlapping or clipped text in any light or dark example
+      - name: No overlapping or clipped text in any example, dashboard or metric chart
         run: python3 scripts/lint-render.py
 
       - name: Skill ZIP for Claude Desktop stays under its file limit

@@ -11,13 +11,14 @@
 ```json
 {
   "type": "funnel",
-  "title": "Most trials stall at connecting data: only 36% get past it",
+  "title": "Fewer than half of demos turn into a proposal",
   "source": "Illustrative data",
-  "data": [{"stage": "Started trial", "accounts": 9640},
-           {"stage": "Created a project", "accounts": 7810},
-           {"stage": "Connected data", "accounts": 2810}],
-  "encoding": {"x": "stage", "y": "accounts"},
-  "focus": ["Connected data"]
+  "data": [{"stage": "Prospect", "opportunities": 5200},
+           {"stage": "Qualified", "opportunities": 2080},
+           {"stage": "Demo", "opportunities": 1250}],
+  "encoding": {"x": "stage", "y": "opportunities"},
+  "focus": ["Proposal"],
+  "format": "int"
 }
 ```
 

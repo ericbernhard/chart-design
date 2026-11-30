@@ -11,14 +11,13 @@
 ```json
 {
   "type": "bullet",
-  "title": "Activation is the one Q2 goal still well short of target",
+  "title": "International is the only region below last year, and 30% short of quota",
   "source": "Illustrative data",
-  "data": [{"measure": "Activation rate", "unit": "share of new accounts", "actual": 0.41,
-            "target": 0.55, "poor": 0.40, "fair": 0.50, "good": 0.65}],
-  "encoding": {"x": "measure", "y": "actual", "target": "target",
-               "ranges": ["poor", "fair", "good"], "unit": "unit"},
-  "focus": ["Activation rate"],
-  "options": {"range_labels": ["Poor", "Fair", "Good"], "formats": {"Activation rate": "pct"}}
+  "data": [{"region": "International", "prior": "FY2025: $1.25M", "bookings": 1120000, "quota": 1600000, "under": 1280000, "near": 1600000, "over": 1920000}],
+  "encoding": {"x": "region", "y": "bookings", "target": "quota", "ranges": ["under", "near", "over"], "unit": "prior"},
+  "focus": ["International"],
+  "format": {"kind": "si", "prefix": "$", "precision": 2},
+  "options": {"shared_scale": true, "range_labels": ["Under 80%", "80-100%", "Over quota"]}
 }
 ```
 

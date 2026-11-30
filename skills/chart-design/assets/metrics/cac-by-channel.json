@@ -1,0 +1,23 @@
+{
+  "type": "bar",
+  "eyebrow": "Marketing · CAC by channel",
+  "title": "Events cost $31k to win a customer, six times what organic costs",
+  "subtitle": "Sales and marketing cost per new customer, by first-touch channel, Jan-Nov 2026. Blended CAC: $15.8k.",
+  "source": "Illustrative data",
+  "units": "USD per new customer",
+  "period": "Jan-Nov 2026",
+  "data": [
+    {"channel": "Events", "cac": 31000},
+    {"channel": "Paid social", "cac": 28000},
+    {"channel": "Outbound", "cac": 24000},
+    {"channel": "Paid search", "cac": 16000},
+    {"channel": "Webinars", "cac": 12000},
+    {"channel": "Content", "cac": 9500},
+    {"channel": "Partners", "cac": 8000},
+    {"channel": "Organic", "cac": 5200}
+  ],
+  "encoding": {"x": "channel", "y": "cac"},
+  "focus": ["Events"],
+  "options": {"sort": "desc"},
+  "format": {"kind": "si", "prefix": "$", "precision": 1}
+}

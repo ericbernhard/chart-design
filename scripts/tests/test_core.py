@@ -31,6 +31,32 @@ class FormatTests(unittest.TestCase):
         self.assertEqual(fmt.format_number(-3.25, "fixed1"), "−3.2")
         self.assertEqual(fmt.format_number(1234.5, {"kind": "fixed2", "prefix": "$"}), "$1,234.50")
 
+    def test_si_precision_zero_keeps_whole_number_zeros(self):
+        # "$10k" once rendered as "$1k" (trailing zeros stripped from a whole number)
+        self.assertEqual(fmt.format_number(10000, {"kind": "si", "prefix": "$", "precision": 0}), "$10k")
+        self.assertEqual(fmt.format_number(100000, {"kind": "si", "precision": 0}), "100k")
+        self.assertEqual(fmt.format_number(1_500_000, {"kind": "si", "precision": 0}), "2M")
+
+    def test_negative_bar_label_clears_category_label(self):
+        # a bar at exactly the nice domain floor (-10%) put its value label on its category label
+        spec = {"type": "bar", "title": "t", "source": "s", "format": "pct", "options": {"sort": "none"},
+                "data": [{"m": m, "v": v} for m, v in zip(["Jun", "Jul", "Aug", "Sep"], [0.12, 0.05, -0.10, 0.08])],
+                "encoding": {"x": "m", "y": "v"}}
+        with tempfile.TemporaryDirectory() as tmp:
+            for orient in ("vertical", "horizontal"):
+                p, out = Path(tmp) / f"{orient}.json", Path(tmp) / f"{orient}.html"
+                p.write_text(json.dumps({**spec, "options": {"sort": "none", "orientation": orient}}))
+                self.assertEqual(render.main([str(p), "-o", str(out)]), 0)
+                html = out.read_text()
+                val = re.search(r'<text x="([-\d.]+)" y="([-\d.]+)"[^>]*>−10%</text>', html)
+                cat = re.search(r'<text x="([-\d.]+)" y="([-\d.]+)"[^>]*>Aug</text>', html)
+                self.assertIsNotNone(val, orient)
+                self.assertIsNotNone(cat, orient)
+                if orient == "vertical":  # value label must sit above the category label row
+                    self.assertLess(float(val.group(2)), float(cat.group(2)) - 11, orient)
+                else:  # value label (end-anchored) must end right of the category label column
+                    self.assertGreater(float(val.group(1)) - 30, float(cat.group(1)), orient)
+
     def test_tick_formatter_matches_step(self):
         self.assertEqual(fmt.tick_formatter(None, 5000)(25000), "25k")
         self.assertEqual(fmt.tick_formatter(None, 0.25)(0.75), "0.8")
@@ -135,9 +161,11 @@ class VerifierTests(unittest.TestCase):
 
     def test_inflated_bar_is_caught(self):
         html = self.out.read_text()
-        m = re.search(r'(<rect [^>]*?height=")([\d.]+)("[^>]*data-v="42")', html)
+        # whichever axis the shipped bar example uses, stretch its first length-encoded bar by 20%
+        m = (re.search(r'(<rect [^>]*?height=")([\d.]+)("[^>]*data-enc="len-y")', html)
+             or re.search(r'(<rect [^>]*?width=")([\d.]+)("[^>]*data-enc="len-x")', html))
         self.assertIsNotNone(m)
-        lied = html.replace(m.group(0), f"{m.group(1)}{float(m.group(2)) * 1.2:.2f}{m.group(3)}")
+        lied = html.replace(m.group(0), f"{m.group(1)}{float(m.group(2)) * 1.2:.2f}{m.group(3)}", 1)
         self.out.write_text(lied)
         errs = verify_marks.check(self.out)
         self.assertTrue(any("lie factor" in e for e in errs), errs)
@@ -177,6 +205,14 @@ class AngleTests(unittest.TestCase):
         for a0, a1, r0 in ((0, 1.0, 0), (0.5, 4.0, 40), (1, 6.2, 0)):
             d = svg.arc_path(200, 200, r0, 100, a0, a1)
             self.assertAlmostEqual(verify_marks.arc_sweep(d), math.degrees(a1 - a0), places=1)
+
+    def test_half_circle_wedges_measure_exactly(self):
+        # chord-based asin lost ~0.07° near 180° and failed a 50.5% pie slice; atan2 about the center doesn't
+        import math
+        from chartkit import svg
+        for frac in (0.495, 0.5, 0.505):
+            d = svg.arc_path(480, 270, 0, 180, 0.4, 0.4 + 2 * math.pi * frac)
+            self.assertAlmostEqual(verify_marks.arc_sweep(d), 360 * frac, delta=0.02)
 
     def test_widened_wedge_is_caught(self):
         with tempfile.TemporaryDirectory() as tmp:

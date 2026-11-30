@@ -1,0 +1,25 @@
+{
+  "type": "stacked-bar",
+  "eyebrow": "Sales · Net new + expansion bookings",
+  "title": "Expansion passed new business for the first time in Q3",
+  "subtitle": "Closed-won bookings (ARR) by quarter, split into new-business and expansion, Q3 2025 to Q3 2026.",
+  "source": "Illustrative data",
+  "units": "USD ARR",
+  "period": "Q3 2025 - Q3 2026",
+  "data": [
+    {"quarter": "Q3 2025", "type": "New business", "arr": 1450000.0},
+    {"quarter": "Q3 2025", "type": "Expansion", "arr": 850000.0},
+    {"quarter": "Q4 2025", "type": "New business", "arr": 1500000.0},
+    {"quarter": "Q4 2025", "type": "Expansion", "arr": 950000.0},
+    {"quarter": "Q1 2026", "type": "New business", "arr": 1300000.0},
+    {"quarter": "Q1 2026", "type": "Expansion", "arr": 1100000.0},
+    {"quarter": "Q2 2026", "type": "New business", "arr": 1400000.0},
+    {"quarter": "Q2 2026", "type": "Expansion", "arr": 1250000.0},
+    {"quarter": "Q3 2026", "type": "New business", "arr": 1350000.0},
+    {"quarter": "Q3 2026", "type": "Expansion", "arr": 1400000.0}
+  ],
+  "encoding": {"x": "quarter", "series": "type", "y": "arr"},
+  "focus": ["Expansion"],
+  "options": {"sort": "none", "orientation": "horizontal"},
+  "format": {"kind": "si", "prefix": "$", "precision": 2}
+}

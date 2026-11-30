@@ -1,6 +1,6 @@
 # Multi-line chart
 
-**Best for:** two to five series over the same period where each series' own trajectory, and where they cross, is the message: signups by channel, latency by region.
+**Best for:** two to five series over the same period where each series' own trajectory, and where they cross, is the message: MQLs by channel, win rate by segment.
 
 **Decision-tree route:** TIME SERIES → several variables → *Multi-line chart*; NUMERIC → three or more numeric, ordered → *Line plot*.
 **Encoding:** position on a common scale (Cleveland rank 1); every line shares one y axis.
@@ -11,12 +11,12 @@
 ```json
 {
   "type": "multi-line",
-  "title": "Mobile overtook desktop as the top signup channel in 2026",
+  "title": "Webinars overtook paid search as the top MQL source in May 2026",
   "source": "Illustrative data",
-  "data": [{"month": "2025-01", "channel": "Mobile app", "signups": 1800},
-           {"month": "2025-01", "channel": "Desktop web", "signups": 4200}],
-  "encoding": {"x": "month", "y": "signups", "series": "channel"},
-  "focus": ["Mobile app"]
+  "data": [{"month": "2025-01", "channel": "Webinars", "mqls": 110},
+           {"month": "2025-01", "channel": "Paid search", "mqls": 438}],
+  "encoding": {"x": "month", "y": "mqls", "series": "channel"},
+  "focus": ["Webinars"]
 }
 ```
 

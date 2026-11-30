@@ -64,19 +64,24 @@ def load_spec(path: Path) -> dict:
     return spec
 
 
-def render_variant(spec: dict, mod, variant: str, slug: str, style: str | None, system_fonts: bool) -> str:
+def render_svg(spec: dict, mod, theme, slug: str, size_name: str | None = None) -> tuple[str, tuple[int, int]]:
+    """One chart's <svg> markup and its pixel size (used by pages and by dashboard panels)."""
     meta = mod.META
-    theme = load_theme("dark" if variant == "dark" else "light", style, system_fonts)
-    size_name = spec.get("size") or meta.get("size", "doc-inline")
+    size_name = size_name or spec.get("size") or meta.get("size", "doc-inline")
     if size_name not in SIZE_PRESETS:
         raise SpecError(f"size {size_name!r} unknown; use one of {', '.join(SIZE_PRESETS)}")
     size = SIZE_PRESETS[size_name]
-    var_slug = slug if variant == "light" else f"{slug}-{variant}"
-    ctx = Ctx(copy.deepcopy(spec), theme, size, var_slug, meta)  # a type may not leak spec edits into the next variant
+    ctx = Ctx(copy.deepcopy(spec), theme, size, slug, meta)  # a type may not leak spec edits into the next variant
     mod.render(ctx)
     desc = spec.get("description") or f"{meta['name']}: {spec['title']}"
-    svg_markup = compose.compose(ctx, spec.get("svg_title") or spec["title"][:60], desc)
-    return page.build(spec, svg_markup, theme, size[0], meta, variant)
+    return compose.compose(ctx, spec.get("svg_title") or spec["title"][:60], desc), size
+
+
+def render_variant(spec: dict, mod, variant: str, slug: str, style: str | None, system_fonts: bool) -> str:
+    theme = load_theme("dark" if variant == "dark" else "light", style, system_fonts)
+    var_slug = slug if variant == "light" else f"{slug}-{variant}"
+    svg_markup, size = render_svg(spec, mod, theme, var_slug)
+    return page.build(spec, svg_markup, theme, size[0], mod.META, variant)
 
 
 def main(argv=None) -> int:

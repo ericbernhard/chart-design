@@ -11,12 +11,11 @@
 ```json
 {
   "type": "density",
-  "title": "The checkout rebuild cut the slow tail far more than the typical load",
+  "title": "After-hours tickets wait a median of nearly 10 hours for a first reply, against 1.2 in the day",
   "source": "Illustrative data",
-  "data": [{"release": "Before", "seconds": 2.61}, {"release": "After", "seconds": 2.14}],
-  "encoding": {"x": "seconds", "group": "release"},
-  "focus": ["After"],
-  "x_format": {"suffix": " s"},
+  "data": [{"window": "Business hours", "hours": 1.03}, {"window": "After hours", "hours": 11.1}],
+  "encoding": {"x": "hours", "group": "window"},
+  "focus": ["After hours"],
   "options": {"domain": [0, null]}
 }
 ```

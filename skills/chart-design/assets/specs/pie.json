@@ -1,18 +1,36 @@
 {
   "type": "pie",
-  "title": "Two of every three support conversations now start in chat",
-  "subtitle": "Support conversations opened in Q3, by the channel the customer used first.",
+  "title": "Inbound marketing sourced more than half of this year's new pipeline",
+  "subtitle": "New pipeline created in fiscal 2026 (opportunity ARR at creation), by source.",
   "source": "Illustrative data",
-  "units": "conversations",
-  "period": "Q3",
-  "data": [
-    {"channel": "Chat", "conversations": 8120},
-    {"channel": "Email", "conversations": 2540},
-    {"channel": "Phone", "conversations": 1310},
-    {"channel": "Community forum", "conversations": 430}
+  "units": "$ pipeline ARR",
+  "period": "FY2026",
+  "note": "total = $19.1M",
+  "encoding": {
+    "x": "source",
+    "y": "pipeline"
+  },
+  "focus": [
+    "Inbound marketing"
   ],
-  "encoding": {"x": "channel", "y": "conversations"},
-  "focus": ["Chat"],
-  "format": "int",
-  "annotations": [{"target": "Chat", "text": "Chat moved from the help menu to every page in March", "dx": 24, "dy": 44, "width": 170}]
+  "format": {
+    "kind": "si",
+    "prefix": "$",
+    "precision": 1
+  },
+  "annotations": [
+    {
+      "target": "Inbound marketing",
+      "text": "Up from 38% in FY2025 as webinars scaled",
+      "dx": 20,
+      "dy": 40,
+      "width": 150
+    }
+  ],
+  "data": [
+    {"source": "Inbound marketing", "pipeline": 10300000},
+    {"source": "Outbound", "pipeline": 4900000},
+    {"source": "Partners", "pipeline": 2300000},
+    {"source": "AE-sourced", "pipeline": 1600000}
+  ]
 }

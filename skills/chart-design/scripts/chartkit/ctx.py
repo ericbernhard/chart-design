@@ -27,6 +27,8 @@ SIZE_PRESETS = {
     "social-og": (1200, 630),
     "social-square": (1080, 1080),
     "square": (760, 760),
+    "panel": (600, 360),        # one dashboard column (render_dashboard.py)
+    "panel-wide": (1240, 400),  # a panel spanning both dashboard columns
 }
 
 FONT_TICK = 11
@@ -96,6 +98,18 @@ class Ctx:
 
     def series(self, i: int) -> str:
         return self.theme.series_color(i)
+
+    def group_color(self, i: int, alpha: float = 1.0) -> str:
+        """Series color i for a group: the full palette without a focus; beside a focus, the
+        palette minus the accent's hue family (context_series)."""
+        base = self.context_series(i) if self.focus else self.series(i)
+        return colorlib.with_alpha(base, alpha) if alpha < 1 else base
+
+    def context_series(self, i: int) -> str:
+        """Palette colors for parts beside a focal (accent) part: skips any series color in the
+        accent's hue family, so the focus stays the only thing in that hue."""
+        pal = [c for c in self.theme.series if not colorlib.same_hue(c, self.c("accent"))] or list(self.theme.series)
+        return pal[i % len(pal)]
 
     def ramp(self, role: str = "seq") -> list[str]:
         return self.theme.ramp(role)
@@ -197,10 +211,17 @@ class Ctx:
                         text_anchor=anchor if anchor != "start" else None, **kw)
 
     def mono(self, x, y, s, size=FONT_TICK, role="muted", anchor="start", weight=400, **kw) -> str:
+        if "-" not in str(s):  # Inter's tabular figures also widen the ASCII hyphen; numbers use U+2212
+            kw.setdefault("style", "font-variant-numeric:tabular-nums")
         return self.label(x, y, s, size=size, role=role, anchor=anchor, weight=weight, family="mono", **kw)
 
     def _family(self, family: str) -> str:
-        return self.c({"sans": "font-sans", "mono": "font-mono", "serif": "font-title"}[family])
+        return self.c({"sans": "font-sans", "mono": "font-mono", "serif": "font-title", "title": "font-title"}[family])
+
+    def kind(self, family: str) -> str:
+        """The width-estimate kind for a label family key ('sans', 'mono', 'title'/'serif')."""
+        role = {"sans": "font-sans", "mono": "font-mono", "serif": "font-title", "title": "font-title"}[family]
+        return self.theme.kind(role)
 
     # ---------- verification attrs ----------
     @staticmethod

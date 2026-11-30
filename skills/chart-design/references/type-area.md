@@ -1,6 +1,6 @@
 # Area chart
 
-**Best for:** one quantity over time where the amount (storage held, backlog open, people enrolled) is the message, not just the change.
+**Best for:** one quantity over time where the amount (bookings to date, open backlog, customers live) is the message, not just the change.
 
 **Decision-tree route:** TIME SERIES → one variable → *Area chart*; NUMERIC → two numeric, ordered → *Area plot*.
 **Encoding:** position of the top edge (Cleveland rank 1) plus length from the zero baseline to the edge.
@@ -11,11 +11,13 @@
 ```json
 {
   "type": "area",
-  "title": "Storage held quadrupled since 2024, most of it after video upload shipped",
+  "title": "Bookings reached $11.2M by November, 6% ahead of plan",
   "source": "Illustrative data",
-  "data": [{"month": "2024-01", "tb": 38}, {"month": "2024-02", "tb": 40}],
-  "encoding": {"x": "month", "y": "tb"},
-  "options": {"series_label": "Storage held, TB"}
+  "data": [{"month": "2026-01", "booked": 560000},
+           {"month": "2026-02", "booked": 1280000}],
+  "encoding": {"x": "month", "y": "booked"},
+  "format": {"kind": "si", "prefix": "$", "precision": 1},
+  "options": {"series_label": "Booked, fiscal year to date", "value_title": "New ARR booked"}
 }
 ```
 

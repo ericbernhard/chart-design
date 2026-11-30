@@ -1,0 +1,20 @@
+{
+  "type": "slope",
+  "eyebrow": "Marketing · CAC payback",
+  "title": "Enterprise CAC payback stretched from 24 to 31 months",
+  "subtitle": "Months of gross-margin-adjusted revenue to recover the cost of acquiring a customer, by segment, FY2025 vs FY2026 YTD.",
+  "source": "Illustrative data",
+  "units": "months",
+  "period": "FY2025 vs FY2026 YTD",
+  "data": [
+    {"year": "FY2025", "segment": "SMB", "months": 11},
+    {"year": "FY2026", "segment": "SMB", "months": 13},
+    {"year": "FY2025", "segment": "Mid-Market", "months": 16},
+    {"year": "FY2026", "segment": "Mid-Market", "months": 15},
+    {"year": "FY2025", "segment": "Enterprise", "months": 24},
+    {"year": "FY2026", "segment": "Enterprise", "months": 31}
+  ],
+  "encoding": {"x": "year", "y": "months", "series": "segment"},
+  "focus": ["Enterprise"],
+  "format": "int"
+}

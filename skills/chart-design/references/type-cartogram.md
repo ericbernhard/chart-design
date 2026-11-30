@@ -11,11 +11,13 @@
 ```json
 {
   "type": "cartogram",
-  "title": "California, Texas and Florida hold a third of all accounts",
+  "title": "Florida customers open nearly twice the support tickets of the average account",
   "source": "Illustrative data",
-  "data": [{"state": "TX", "accounts": 524}, {"state": "WY", "accounts": 6}],
-  "encoding": {"region": "state", "size": "accounts"},
-  "focus": ["TX"]
+  "data": [{"state": "FL", "customers": 145, "tickets_per_customer": 11.8}, {"state": "CA", "customers": 250, "tickets_per_customer": 5.3}],
+  "encoding": {"region": "state", "size": "customers", "color": "tickets_per_customer"},
+  "format": "int",
+  "focus": ["FL"],
+  "options": {"key_title": "Customers", "color_title": "Tickets per customer", "color_format": "fixed1", "breaks": [5, 6, 7, 8, 10, 12]}
 }
 ```
 

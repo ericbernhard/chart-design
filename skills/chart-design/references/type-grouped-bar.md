@@ -11,12 +11,13 @@
 ```json
 {
   "type": "grouped-bar",
-  "title": "Every region grew new bookings this year, the West fastest",
+  "title": "Webinar MQLs nearly doubled; paid social was the only channel that shrank",
   "source": "Illustrative data",
-  "data": [{"region": "West", "year": "FY2025", "bookings": 610000}, {"region": "West", "year": "FY2026", "bookings": 1040000}],
-  "encoding": {"x": "region", "series": "year", "y": "bookings"},
+  "data": [{"channel": "Webinars", "year": "FY2025", "mqls": 1150},
+           {"channel": "Webinars", "year": "FY2026", "mqls": 2180}],
+  "encoding": {"x": "channel", "series": "year", "y": "mqls"},
   "focus": ["FY2026"],
-  "format": {"kind": "si", "prefix": "$", "precision": 2}
+  "format": "int"
 }
 ```
 
