@@ -11,13 +11,14 @@
 ```json
 {
   "type": "sankey",
-  "title": "Most trials that churn never invited a teammate",
+  "title": "Six in ten MQLs are turned away by sales, the biggest leak before a deal",
   "source": "Illustrative data",
   "data": {
-    "nodes": [{"id": "solo", "label": "Stayed solo"}, {"id": "churned", "label": "Churned"}],
-    "links": [{"source": "solo", "target": "churned", "value": 430}]
+    "nodes": [{"id": "mql", "label": "MQL"}, {"id": "rejected", "label": "Not accepted by sales"}],
+    "links": [{"source": "mql", "target": "rejected", "value": 7224}]
   },
-  "focus": ["solo → churned"]
+  "focus": ["mql → rejected"],
+  "options": {"order": "data"}
 }
 ```
 

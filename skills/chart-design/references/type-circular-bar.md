@@ -1,6 +1,6 @@
 # Circular barplot
 
-**Best for:** a sorted ranking of 12–40 categories where a compact, striking overall shape (a long head, a short tail) is the message, not exact comparison: completions by specialty, sessions by country.
+**Best for:** a sorted ranking of 12–40 categories where a compact, striking overall shape (a long head, a short tail) is the message, not exact comparison: support tickets by category, sessions by country.
 
 **Decision-tree route:** CATEGORIC → one categoric variable → *Circular barplot*. Cleveland filter (decision-tree §3, Example A): bars on a circle lose the common baseline, so it ranks below a straight bar chart; use it for shape, not precise rank.
 **Encoding:** radial length from an inner ring (between Cleveland ranks 2 and 3); bars are drawn as annular wedges, which `verify_marks.py` can't measure, so they carry `data-v` but no `data-enc` tag. The radial scale is linear from the ring and always includes zero.
@@ -11,11 +11,12 @@
 ```json
 {
   "type": "circular-bar",
-  "title": "Five specialties account for three of every five course completions",
+  "title": "Three of 18 categories drive 42% of support tickets",
   "source": "Illustrative data",
-  "data": [{"specialty": "Nursing", "completions": 4820}, {"specialty": "Dental", "completions": 3910}, {"specialty": "Pharmacy", "completions": 2780}],
-  "encoding": {"x": "specialty", "y": "completions"},
-  "focus": ["Nursing"]
+  "data": [{"category": "Login and SSO", "tickets": 2840}, {"category": "Billing", "tickets": 2310}],
+  "encoding": {"x": "category", "y": "tickets"},
+  "focus": ["Login and SSO"],
+  "format": "int"
 }
 ```
 

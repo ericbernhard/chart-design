@@ -4,7 +4,8 @@
   python3 scripts/doctor.py
 
 Checks Python, the resolved style guide, the palette contract, the type
-registry, a render smoke test, both verifiers, and (optional) Playwright.
+registry, a chart and a dashboard render smoke test, both verifiers, and
+(optional) Playwright.
 """
 from __future__ import annotations
 
@@ -61,6 +62,13 @@ def main() -> int:
             good &= row(not sc, "self_check", "accessible SVG contract" if not sc else sc[0])
             vm = verify_marks.check(out)
             good &= row(not vm, "verify_marks", "lie factor within 0.95–1.05" if not vm else vm[0])
+        import render_dashboard
+
+        dash = SKILL / "assets" / "dashboards" / "sales.json"
+        dout = Path(tmp) / "dash.html"
+        rc = render_dashboard.main([str(dash), "-o", str(dout)]) if dash.exists() else 1
+        errs = (self_check.check(dout) + verify_marks.check(dout)) if dout.exists() else ["no output"]
+        good &= row(rc == 0 and not errs, "dashboard", "sales.json → KPI tiles + panels" if not errs else errs[0])
     try:
         import playwright  # noqa: F401
 

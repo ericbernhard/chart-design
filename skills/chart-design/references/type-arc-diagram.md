@@ -11,13 +11,15 @@
 ```json
 {
   "type": "arc-diagram",
-  "title": "Every customer-facing service calls auth on every request",
+  "title": "One in four new customers goes from onboarding straight to Support, with no CSM",
   "source": "Illustrative data",
   "data": {
-    "nodes": [{"id": "gateway", "group": "Edge"}, {"id": "auth", "group": "Core"}],
-    "links": [{"source": "gateway", "target": "auth", "value": 90}]
+    "nodes": [{"id": "AE SMB", "label": "AE SMB", "group": "Sales"}, {"id": "Onboarding", "label": "Onboarding", "group": "Customer success"}],
+    "links": [{"source": "AE SMB", "target": "Onboarding", "value": 25}]
   },
-  "focus": ["auth"]
+  "format": "int",
+  "focus": ["Onboarding"],
+  "options": {"order": "data"}
 }
 ```
 

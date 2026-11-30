@@ -1,31 +1,87 @@
 {
   "type": "chord",
-  "title": "Most ICU transfers go to step-down, not straight to the ward",
-  "subtitle": "Patient transfers between five hospital units in October. Ribbons take the color of the unit they leave.",
+  "title": "Growth to Pro is the busiest move at renewal, and almost no one leaves Enterprise",
+  "subtitle": "Customers who changed plan tier at renewal, last 12 months: 262 upgrades, 66 downgrades. Ribbon width is customers moving in that direction; customers who stayed on their tier are not shown.",
   "source": "Illustrative data",
-  "units": "transfers per month",
-  "period": "October 2026",
+  "units": "customers",
+  "period": "Dec 2025 - Nov 2026",
+  "format": "int",
+  "focus": [
+    "Growth → Pro"
+  ],
+  "annotations": [
+    {
+      "target": "Growth → Pro",
+      "text": "Pro now bundles the reporting add-on Growth customers kept buying",
+      "dy": -60,
+      "width": 200
+    }
+  ],
   "data": {
     "nodes": [
-      {"id": "ED", "label": "Emergency"},
-      {"id": "ICU", "label": "ICU"},
-      {"id": "SD", "label": "Step-down"},
-      {"id": "MS", "label": "Med-surg ward"},
-      {"id": "OR", "label": "Surgery"}
+      {
+        "id": "Starter",
+        "label": "Starter"
+      },
+      {
+        "id": "Growth",
+        "label": "Growth"
+      },
+      {
+        "id": "Pro",
+        "label": "Pro"
+      },
+      {
+        "id": "Enterprise",
+        "label": "Enterprise"
+      }
     ],
     "links": [
-      {"source": "ED", "target": "ICU", "value": 120}, {"source": "ED", "target": "OR", "value": 90},
-      {"source": "ED", "target": "MS", "value": 310}, {"source": "ED", "target": "SD", "value": 40},
-      {"source": "ICU", "target": "SD", "value": 140}, {"source": "ICU", "target": "MS", "value": 35},
-      {"source": "ICU", "target": "OR", "value": 20},
-      {"source": "OR", "target": "ICU", "value": 60}, {"source": "OR", "target": "SD", "value": 70},
-      {"source": "OR", "target": "MS", "value": 150},
-      {"source": "SD", "target": "MS", "value": 160}, {"source": "SD", "target": "ICU", "value": 25},
-      {"source": "MS", "target": "ICU", "value": 30}, {"source": "MS", "target": "SD", "value": 20},
-      {"source": "MS", "target": "OR", "value": 25}
+      {
+        "source": "Starter",
+        "target": "Growth",
+        "value": 85
+      },
+      {
+        "source": "Starter",
+        "target": "Pro",
+        "value": 12
+      },
+      {
+        "source": "Growth",
+        "target": "Pro",
+        "value": 118
+      },
+      {
+        "source": "Growth",
+        "target": "Enterprise",
+        "value": 9
+      },
+      {
+        "source": "Pro",
+        "target": "Enterprise",
+        "value": 38
+      },
+      {
+        "source": "Growth",
+        "target": "Starter",
+        "value": 30
+      },
+      {
+        "source": "Pro",
+        "target": "Growth",
+        "value": 26
+      },
+      {
+        "source": "Pro",
+        "target": "Starter",
+        "value": 4
+      },
+      {
+        "source": "Enterprise",
+        "target": "Pro",
+        "value": 6
+      }
     ]
-  },
-  "format": "int",
-  "focus": ["ICU → SD"],
-  "annotations": [{"target": "ICU → SD", "text": "Twelve step-down beds opened in March, so ICU patients leave a day sooner", "dy": -60, "width": 200}]
+  }
 }

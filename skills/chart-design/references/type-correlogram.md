@@ -1,6 +1,6 @@
 # Correlogram
 
-**Best for:** screening which of 4–12 numeric variables move together, before choosing the pairs worth a scatter plot: compliance measures across clinics, product metrics across accounts.
+**Best for:** screening which of 4–12 numeric variables move together, before choosing the pairs worth a scatter plot: account-health signals across customers, campaign metrics across channels.
 
 **Decision-tree route:** NUMERIC → more than three numeric variables, not ordered → *Correlogram*.
 **Encoding:** color hue and saturation on the diverging `div` ramp centered on r = 0 (a true midpoint), with Pearson's r printed in every cell.
@@ -11,11 +11,12 @@
 ```json
 {
   "type": "correlogram",
-  "title": "Clinics that finish their training log fewer incidents",
+  "title": "Seat usage tracks net retention far more closely than NPS does",
   "source": "Illustrative data",
-  "data": [{"clinic": "Ashford", "Staff": 41, "Training completion": 82.5, "Incidents per 100 staff": 3.1}],
-  "encoding": {"label": "clinic", "columns": ["Staff", "Training completion", "Incidents per 100 staff"]},
-  "focus": ["Training completion|Incidents per 100 staff"]
+  "data": [{"account": "Acct 1000", "Logins per user": 1.3, "Seats used": 46, "Support tickets": 0, "NPS response": 8, "Net retention": 0}, {"account": "Acct 1007", "Logins per user": 3.3, "Seats used": 66, "Support tickets": 1, "NPS response": 9, "Net retention": 106}],
+  "encoding": {"label": "account", "columns": ["Seats used", "Logins per user", "Support tickets", "NPS response", "Net retention"]},
+  "focus": ["Seats used|Net retention"],
+  "options": {"order": "none"}
 }
 ```
 

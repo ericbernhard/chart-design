@@ -1,0 +1,26 @@
+{
+  "type": "bar",
+  "eyebrow": "Marketing · Lead velocity rate",
+  "title": "Qualified leads grew in 9 of 11 months; August fell 11% after the paid social cut",
+  "subtitle": "Month-over-month change in qualified leads (MQL + SQL), Jan-Nov 2026.",
+  "source": "Illustrative data",
+  "units": "% change vs prior month",
+  "period": "Jan-Nov 2026",
+  "data": [
+    {"month": "Jan", "lvr": 0.048},
+    {"month": "Feb", "lvr": 0.026},
+    {"month": "Mar", "lvr": -0.011},
+    {"month": "Apr", "lvr": 0.049},
+    {"month": "May", "lvr": 0.039},
+    {"month": "Jun", "lvr": 0.038},
+    {"month": "Jul", "lvr": 0.03},
+    {"month": "Aug", "lvr": -0.11},
+    {"month": "Sep", "lvr": 0.05},
+    {"month": "Oct", "lvr": 0.044},
+    {"month": "Nov", "lvr": 0.043}
+  ],
+  "encoding": {"x": "month", "y": "lvr"},
+  "focus": ["Aug"],
+  "options": {"sort": "none", "orientation": "vertical"},
+  "format": {"kind": "pct", "precision": 0}
+}

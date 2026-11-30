@@ -1,7 +1,7 @@
 {
   "name": "chart-design",
-  "description": "Honest, editorial data charts in your brand, as one self-contained HTML + SVG file. 52 chart types chosen by data shape: distributions, correlations, rankings, part-to-whole, time series, hierarchies, networks, flows and maps. Every mark is checked proportional to its value. Imports CSV, TSV, JSON and Google Sheets; exports SVG and PNG.",
-  "version": "1.0.0",
+  "description": "Chart Sales, Marketing and Operations metrics honestly, in one clean business style, as self-contained HTML + SVG files. A metric playbook maps ~40 metrics (win rate, pipeline coverage, bookings vs quota, MQLs, CAC, NRR, churn, cohort retention, SLAs) to the right chart; KPI tiles and one-page dashboards; 52 chart types underneath. Every mark is checked proportional to its value and every value axis starts at zero. Imports CSV, TSV, JSON and Google Sheets; exports SVG and PNG.",
+  "version": "2.0.0",
   "author": {
     "name": "Eric Bernhard",
     "url": "https://github.com/ericbernhard"
@@ -12,16 +12,16 @@
   "keywords": [
     "charts",
     "data-visualization",
+    "dashboards",
+    "kpi",
+    "sales-metrics",
+    "marketing-metrics",
+    "saas-metrics",
     "svg",
     "dataviz",
-    "editorial",
-    "tufte",
     "accessibility",
     "csv",
-    "google-sheets",
-    "choropleth",
-    "sankey",
-    "small-multiples"
+    "google-sheets"
   ],
   "commands": "./commands/",
   "skills": "./skills/"

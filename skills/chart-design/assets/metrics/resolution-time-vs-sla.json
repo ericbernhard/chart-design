@@ -1,0 +1,19 @@
+{
+  "type": "bullet",
+  "eyebrow": "Operations · Resolution time vs SLA",
+  "title": "Urgent tickets met their 4-hour resolution SLA only 81% of the time",
+  "subtitle": "Share of tickets resolved within the SLA for their priority, Sep-Nov 2026. Target 95% for every priority.",
+  "source": "Illustrative data",
+  "units": "% within SLA",
+  "period": "Sep-Nov 2026",
+  "data": [
+    {"priority": "P1 Urgent", "unit": "SLA 4 h", "within": 0.81, "target": 0.95, "poor": 0.85, "fair": 0.95, "good": 1.0},
+    {"priority": "P2 High", "unit": "SLA 1 day", "within": 0.93, "target": 0.95, "poor": 0.85, "fair": 0.95, "good": 1.0},
+    {"priority": "P3 Normal", "unit": "SLA 3 days", "within": 0.96, "target": 0.95, "poor": 0.85, "fair": 0.95, "good": 1.0},
+    {"priority": "P4 Low", "unit": "SLA 7 days", "within": 0.98, "target": 0.95, "poor": 0.85, "fair": 0.95, "good": 1.0}
+  ],
+  "encoding": {"x": "priority", "y": "within", "target": "target", "ranges": ["poor", "fair", "good"], "unit": "unit"},
+  "focus": ["P1 Urgent"],
+  "options": {"range_labels": ["Under 85%", "85-95%", "95%+"], "shared_scale": true},
+  "format": "pct"
+}

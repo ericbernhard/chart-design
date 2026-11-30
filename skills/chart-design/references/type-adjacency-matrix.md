@@ -11,13 +11,15 @@
 ```json
 {
   "type": "adjacency-matrix",
-  "title": "Platform is the only team in regular contact with every other team",
+  "title": "Reporting sells alongside every other module; Payments is mostly bought on its own",
   "source": "Illustrative data",
   "data": {
-    "nodes": [{"id": "Checkout", "group": "Product squads"}, {"id": "Platform", "group": "Platform"}],
-    "links": [{"source": "Platform", "target": "Checkout", "value": 14}]
+    "nodes": [{"id": "Reporting", "group": "Core modules"}, {"id": "Workflows", "group": "Core modules"}],
+    "links": [{"source": "Reporting", "target": "Workflows", "value": 1040}]
   },
-  "focus": ["Platform"]
+  "format": "int",
+  "focus": ["Reporting"],
+  "options": {"key_title": "Customers owning both"}
 }
 ```
 

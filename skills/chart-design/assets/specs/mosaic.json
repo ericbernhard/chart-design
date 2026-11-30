@@ -1,92 +1,41 @@
 {
- "type": "mosaic",
- "title": "Small practices are half the base and churn at twice the rate of enterprise",
- "subtitle": "Accounts up for renewal in 2026 by company size and renewal outcome. Column width is each size band's share of all renewals.",
- "source": "Illustrative data",
- "units": "accounts",
- "period": "2026 renewals",
- "note": "n = 2,000 accounts",
- "data": [
-  {
-   "size": "Small practice",
-   "outcome": "Renewed",
-   "accounts": 740
+  "type": "mosaic",
+  "title": "Nearly half of Enterprise deals end in no decision, more than are lost to a competitor",
+  "subtitle": "Opportunities closed in the last 12 months, by segment and outcome. Column width is each segment's share of all closed deals.",
+  "source": "Illustrative data",
+  "units": "opportunities",
+  "period": "Dec 2025 - Nov 2026",
+  "note": "n = 1,600 closed opportunities",
+  "encoding": {
+    "x": "segment",
+    "y": "outcome",
+    "value": "deals"
   },
-  {
-   "size": "Small practice",
-   "outcome": "Downgraded",
-   "accounts": 90
+  "focus": [
+    "No decision"
+  ],
+  "format": "int",
+  "options": {
+    "callout_space": 200
   },
-  {
-   "size": "Small practice",
-   "outcome": "Churned",
-   "accounts": 170
-  },
-  {
-   "size": "Mid-size",
-   "outcome": "Renewed",
-   "accounts": 480
-  },
-  {
-   "size": "Mid-size",
-   "outcome": "Downgraded",
-   "accounts": 60
-  },
-  {
-   "size": "Mid-size",
-   "outcome": "Churned",
-   "accounts": 70
-  },
-  {
-   "size": "Multi-site",
-   "outcome": "Renewed",
-   "accounts": 210
-  },
-  {
-   "size": "Multi-site",
-   "outcome": "Downgraded",
-   "accounts": 30
-  },
-  {
-   "size": "Multi-site",
-   "outcome": "Churned",
-   "accounts": 20
-  },
-  {
-   "size": "Enterprise",
-   "outcome": "Renewed",
-   "accounts": 112
-  },
-  {
-   "size": "Enterprise",
-   "outcome": "Downgraded",
-   "accounts": 7
-  },
-  {
-   "size": "Enterprise",
-   "outcome": "Churned",
-   "accounts": 11
-  }
- ],
- "encoding": {
-  "x": "size",
-  "y": "outcome",
-  "value": "accounts"
- },
- "focus": [
-  "Churned"
- ],
- "format": "int",
- "options": {
-  "callout_space": 170
- },
- "annotations": [
-  {
-   "target": "Churned",
-   "text": "Most small-practice churn follows a missed onboarding call",
-   "dx": 14,
-   "dy": 70,
-   "width": 160
-  }
- ]
+  "annotations": [
+    {
+      "target": "No decision",
+      "text": "Most stall with no executive sponsor named",
+      "dx": 6,
+      "dy": 40,
+      "width": 150
+    }
+  ],
+  "data": [
+    {"segment": "SMB", "outcome": "Won", "deals": 270},
+    {"segment": "SMB", "outcome": "Lost", "deals": 450},
+    {"segment": "SMB", "outcome": "No decision", "deals": 180},
+    {"segment": "Mid-Market", "outcome": "Won", "deals": 130},
+    {"segment": "Mid-Market", "outcome": "Lost", "deals": 230},
+    {"segment": "Mid-Market", "outcome": "No decision", "deals": 160},
+    {"segment": "Enterprise", "outcome": "Won", "deals": 36},
+    {"segment": "Enterprise", "outcome": "Lost", "deals": 58},
+    {"segment": "Enterprise", "outcome": "No decision", "deals": 86}
+  ]
 }

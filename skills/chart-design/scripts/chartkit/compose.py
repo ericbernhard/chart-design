@@ -21,14 +21,19 @@ def _callouts(ctx: Ctx) -> list[str]:
         ax, ay = ctx.anchors[target]
         dx, dy = float(note.get("dx", 28)), float(note.get("dy", -36))
         width = float(note.get("width", 210))
-        lines = textlib.wrap(note["text"], width, FONT_CALLOUT, "serif", max_lines=99)
+        fam = ctx.kind("title")
+        lines = textlib.wrap(note["text"], width, FONT_CALLOUT, fam, max_lines=99)
         if len(lines) > 3:
             raise SpecError(f"annotation {i}: text needs {len(lines)} lines at width {width:g}; "
                             "callouts get 3 lines max. Shorten it or raise `width`.")
-        tw = max(textlib.width(ln, FONT_CALLOUT, "serif") for ln in lines)
+        tw = max(textlib.width(ln, FONT_CALLOUT, fam, 500) for ln in lines)
         tx, anchor = ax + dx, "start"
         if dx < 0 or tx + tw > ctx.W - 16:
             tx, anchor = ax - abs(dx), "end"
+        x0 = tx - tw if anchor == "end" else tx
+        if x0 < 4 or x0 + tw > ctx.W - 4:
+            raise SpecError(f"annotation {i}: text would run off the chart (x {x0:.0f} to {x0 + tw:.0f} of "
+                            f"{ctx.W}). Make `dx` smaller, flip its sign, or lower `width`.")
         ty = ay + dy
         block_h = FONT_CALLOUT * 1.25 * len(lines)
         ty = max(18 + FONT_CALLOUT, min(ty, ctx.H - SOURCE_BAND - block_h))
@@ -45,7 +50,8 @@ def _callouts(ctx: Ctx) -> list[str]:
             svg.el("tspan", svg.esc(ln), x=float(tx), dy=None if k == 0 else f"{FONT_CALLOUT * 1.25:g}")
             for k, ln in enumerate(lines))
         out.append(svg.el("text", tspans, x=float(tx), y=float(ty), fill=ctx.c("ink"), font_size=FONT_CALLOUT,
-                          font_family=ctx.c("font-title"), font_style="italic",
+                          font_family=ctx.c("font-title"), font_style="italic" if fam == "serif" else None,
+                          font_weight=None if fam == "serif" else 500,
                           text_anchor=None if anchor == "start" else "end", class_="callout"))
     return out
 

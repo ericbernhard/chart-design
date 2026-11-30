@@ -11,12 +11,12 @@
 ```json
 {
   "type": "streamgraph",
-  "title": "Help searches moved from billing to integrations in two years",
+  "title": "AI features is now the largest content topic, a year after being the smallest",
   "source": "Illustrative data",
-  "data": [{"month": "2024-01", "topic": "Billing", "searches": 640},
-           {"month": "2024-01", "topic": "Integrations", "searches": 120}],
-  "encoding": {"x": "month", "y": "searches", "series": "topic"},
-  "focus": ["Integrations"]
+  "data": [{"month": "2024-11", "topic": "AI features", "reads": 150},
+           {"month": "2024-11", "topic": "Product tutorials", "reads": 1900}],
+  "encoding": {"x": "month", "y": "reads", "series": "topic"},
+  "focus": ["AI features"]
 }
 ```
 

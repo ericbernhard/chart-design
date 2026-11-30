@@ -1,23 +1,51 @@
 {
   "type": "dot-plot",
-  "title": "Every department's patient satisfaction rose; Emergency gained the most",
-  "subtitle": "Share of surveyed patients rating their visit 9 or 10 out of 10, by department, 2024 and 2026.",
+  "title": "Webinar leads got a third cheaper while paid social rose 28%",
+  "subtitle": "Program spend per marketing-qualified lead, by channel, fiscal 2025 and fiscal 2026.",
   "source": "Illustrative data",
-  "units": "% of respondents rating 9–10",
-  "data": [
-    {"dept": "Maternity", "year": "2024", "score": 84}, {"dept": "Maternity", "year": "2026", "score": 89},
-    {"dept": "Cardiology", "year": "2024", "score": 81}, {"dept": "Cardiology", "year": "2026", "score": 86},
-    {"dept": "Oncology", "year": "2024", "score": 80}, {"dept": "Oncology", "year": "2026", "score": 84},
-    {"dept": "Pediatrics", "year": "2024", "score": 78}, {"dept": "Pediatrics", "year": "2026", "score": 83},
-    {"dept": "Orthopedics", "year": "2024", "score": 74}, {"dept": "Orthopedics", "year": "2026", "score": 79},
-    {"dept": "Emergency", "year": "2024", "score": 58}, {"dept": "Emergency", "year": "2026", "score": 77},
-    {"dept": "Radiology", "year": "2024", "score": 71}, {"dept": "Radiology", "year": "2026", "score": 75},
-    {"dept": "Outpatient surgery", "year": "2024", "score": 69}, {"dept": "Outpatient surgery", "year": "2026", "score": 72},
-    {"dept": "Behavioral health", "year": "2024", "score": 63}, {"dept": "Behavioral health", "year": "2026", "score": 68},
-    {"dept": "Urgent care", "year": "2024", "score": 61}, {"dept": "Urgent care", "year": "2026", "score": 65}
+  "units": "$ per MQL",
+  "period": "FY2025 and FY2026",
+  "encoding": {
+    "x": "channel",
+    "y": "cpl",
+    "series": "year"
+  },
+  "focus": [
+    "FY2026"
   ],
-  "encoding": {"x": "dept", "y": "score", "series": "year"},
-  "focus": ["2026"],
-  "options": {"value_title": "% rating 9–10"},
-  "annotations": [{"target": "Emergency|2026", "text": "A triage-nurse role cut the median wait to 22 minutes", "dx": 110, "dy": 118, "width": 220}]
+  "format": {
+    "kind": "int",
+    "prefix": "$"
+  },
+  "options": {
+    "value_title": "Cost per MQL",
+    "zero": true
+  },
+  "annotations": [
+    {
+      "target": "Webinars|FY2026",
+      "text": "Each recording keeps producing leads for months as on-demand content",
+      "dx": 180,
+      "dy": 30,
+      "width": 230
+    }
+  ],
+  "data": [
+    {"channel": "Events", "year": "FY2025", "cpl": 320},
+    {"channel": "Events", "year": "FY2026", "cpl": 290},
+    {"channel": "Outbound", "year": "FY2025", "cpl": 260},
+    {"channel": "Outbound", "year": "FY2026", "cpl": 275},
+    {"channel": "Paid search", "year": "FY2025", "cpl": 210},
+    {"channel": "Paid search", "year": "FY2026", "cpl": 245},
+    {"channel": "Paid social", "year": "FY2025", "cpl": 180},
+    {"channel": "Paid social", "year": "FY2026", "cpl": 230},
+    {"channel": "Partners", "year": "FY2025", "cpl": 150},
+    {"channel": "Partners", "year": "FY2026", "cpl": 140},
+    {"channel": "Webinars", "year": "FY2025", "cpl": 140},
+    {"channel": "Webinars", "year": "FY2026", "cpl": 95},
+    {"channel": "Content", "year": "FY2025", "cpl": 120},
+    {"channel": "Content", "year": "FY2026", "cpl": 110},
+    {"channel": "Organic", "year": "FY2025", "cpl": 60},
+    {"channel": "Organic", "year": "FY2026", "cpl": 55}
+  ]
 }

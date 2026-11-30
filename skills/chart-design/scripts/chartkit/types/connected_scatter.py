@@ -34,7 +34,8 @@ def render(ctx) -> None:
     dc.check_focus(ctx, order, "period (a value of encoding.order)")
     every = int(dc.opt_num(ctx, "label_every", 0, lo=0, hi=100) or 0)
     plot, x, y = dc.xy_frame(ctx, xs, ys, pad=0.08, x_title=ctx.opt.get("x_title"),
-                             y_title_s=ctx.opt.get("y_title"))
+                             y_title_s=ctx.opt.get("y_title"),
+                             x_zero=bool(ctx.opt.get("x_zero")), y_zero=bool(ctx.opt.get("y_zero")))
     dc.coord_anchors(ctx, x, y)
     pts = [(x(a), y(b)) for a, b in zip(xs, ys)]
     placer = dc.Placer(plot)

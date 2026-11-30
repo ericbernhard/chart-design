@@ -1,0 +1,26 @@
+{
+  "type": "bar",
+  "eyebrow": "Operations · Logo churn",
+  "title": "Logo churn nearly doubled in July, the month the legacy plan price rose",
+  "subtitle": "Customers lost in the month as a share of customers at the start of the month, Jan-Nov 2026 (about 2,500 customers).",
+  "source": "Illustrative data",
+  "units": "% of customers",
+  "period": "Jan-Nov 2026",
+  "data": [
+    {"month": "Jan", "churn": 0.009},
+    {"month": "Feb", "churn": 0.01},
+    {"month": "Mar", "churn": 0.009},
+    {"month": "Apr", "churn": 0.011},
+    {"month": "May", "churn": 0.01},
+    {"month": "Jun", "churn": 0.011},
+    {"month": "Jul", "churn": 0.019},
+    {"month": "Aug", "churn": 0.015},
+    {"month": "Sep", "churn": 0.012},
+    {"month": "Oct", "churn": 0.011},
+    {"month": "Nov", "churn": 0.01}
+  ],
+  "encoding": {"x": "month", "y": "churn"},
+  "focus": ["Jul"],
+  "options": {"sort": "none", "orientation": "vertical"},
+  "format": {"kind": "pct", "precision": 1}
+}

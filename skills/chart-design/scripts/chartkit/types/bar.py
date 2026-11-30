@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from .. import axes, svg
+from .. import text as textlib
 from ..ctx import FONT_VALUE, SpecError
 from ..scales import Band, Linear
 
@@ -36,7 +37,10 @@ def render(ctx) -> None:
     if horizontal:
         left = 24 + ctx.label_width(keys) + 14
         plot = ctx.plot_rect(left=left, right=56, top=20, bottom=36)
-        x = Linear([vmin, vmax], [plot.x, plot.x1], zero=True)
+        # a negative bar's value label sits beyond its end: keep room for it inside the plot,
+        # past the nice domain floor, so it never lands on the category labels
+        neg_pad = max((textlib.width(ctx.fmt(v), FONT_VALUE, "mono", 500) + 10 for v in vals if v < 0), default=0)
+        x = Linear([vmin, vmax], [plot.x + neg_pad, plot.x1], zero=True)
         band = Band(keys, [plot.y, plot.y1], padding_inner=0.28)
         axes.x_linear(ctx, x, plot, title=ctx.opt.get("value_title"))
         axes.y_band(ctx, band, plot)
@@ -57,7 +61,8 @@ def render(ctx) -> None:
         return
 
     plot = ctx.plot_rect(left=64, right=24, top=28, bottom=36)
-    y = Linear([vmin, vmax], [plot.y1, plot.y], zero=True)
+    neg_pad = 20 if vmin < 0 else 0  # room under the lowest negative bar for its value label
+    y = Linear([vmin, vmax], [plot.y1 - neg_pad, plot.y], zero=True)
     plot.x = 24 + axes.tick_label_width(ctx, y) + 12
     plot.w = ctx.W - plot.x - 24
     band = Band(keys, [plot.x, plot.x1], padding_inner=0.3)

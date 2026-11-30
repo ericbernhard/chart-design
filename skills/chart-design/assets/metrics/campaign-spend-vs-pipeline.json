@@ -1,0 +1,31 @@
+{
+  "type": "scatter",
+  "eyebrow": "Marketing · Campaign spend vs pipeline",
+  "title": "The two regional summits returned twice the pipeline of a trade show that cost more",
+  "subtitle": "Program spend vs new pipeline (ARR) attributed to each campaign, Jan-Nov 2026.",
+  "source": "Illustrative data",
+  "units": "USD",
+  "period": "Jan-Nov 2026",
+  "note": "n = 16 campaigns",
+  "data": [
+    {"campaign": "Spring webinar series", "spend": 42000, "pipeline": 610000},
+    {"campaign": "Regional summit West", "spend": 120000, "pipeline": 1650000},
+    {"campaign": "Regional summit East", "spend": 115000, "pipeline": 1520000},
+    {"campaign": "Q1 paid search", "spend": 88000, "pipeline": 560000},
+    {"campaign": "Q2 paid search", "spend": 92000, "pipeline": 600000},
+    {"campaign": "Q3 paid search", "spend": 95000, "pipeline": 640000},
+    {"campaign": "LinkedIn awareness", "spend": 70000, "pipeline": 150000},
+    {"campaign": "LinkedIn retargeting", "spend": 38000, "pipeline": 120000},
+    {"campaign": "Partner co-marketing", "spend": 30000, "pipeline": 420000},
+    {"campaign": "Content syndication", "spend": 45000, "pipeline": 210000},
+    {"campaign": "Trade show booth", "spend": 140000, "pipeline": 760000},
+    {"campaign": "Fall webinar series", "spend": 40000, "pipeline": 540000},
+    {"campaign": "Analyst report promo", "spend": 25000, "pipeline": 160000},
+    {"campaign": "Customer roadshow", "spend": 60000, "pipeline": 520000},
+    {"campaign": "Direct mail", "spend": 35000, "pipeline": 140000},
+    {"campaign": "SEO refresh", "spend": 20000, "pipeline": 260000}
+  ],
+  "encoding": {"x": "spend", "y": "pipeline", "label": "campaign"},
+  "focus": ["Regional summit West", "Regional summit East"],
+  "options": {"trend": true, "x_title": "Program spend", "y_title": "Pipeline created", "label_points": ["Trade show booth"], "x_format": {"kind": "si", "prefix": "$", "precision": 1}, "y_format": {"kind": "si", "prefix": "$", "precision": 1}}
+}

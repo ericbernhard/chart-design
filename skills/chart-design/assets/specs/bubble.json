@@ -1,54 +1,55 @@
 {
   "type": "bubble",
-  "title": "The two fastest-growing product lines are still the smallest",
-  "subtitle": "Year-over-year revenue growth vs. gross margin by product line; bubble area is annual revenue.",
+  "title": "Partners bring the cheapest customers on the smallest budget; paid social the costliest",
+  "subtitle": "Lead-to-customer conversion vs. marketing cost per new customer (CAC), by channel, FY2026. Bubble area is annual channel spend.",
   "source": "Illustrative data",
-  "period": "FY2025",
+  "period": "FY2026",
+  "note": "483 new customers",
   "encoding": {
-    "x": "growth",
-    "y": "margin",
-    "size": "revenue",
-    "label": "line"
+    "x": "conversion",
+    "y": "cac_k",
+    "size": "spend",
+    "label": "channel"
   },
   "focus": [
-    "Reputation",
-    "Analytics"
+    "Partners",
+    "Paid social"
   ],
   "options": {
-    "x_title": "Revenue growth, year over year",
-    "y_title": "Gross margin",
-    "x_format": "pct",
-    "y_format": "pct",
-    "size_title": "Revenue ($M)",
-    "size_format": {
+    "x_title": "Lead-to-customer conversion",
+    "y_title": "Marketing CAC",
+    "x_format": {
+      "kind": "pct",
+      "precision": 0
+    },
+    "y_format": {
       "kind": "int",
       "prefix": "$",
-      "suffix": "M"
+      "suffix": "k"
+    },
+    "size_title": "Annual spend",
+    "size_format": {
+      "kind": "si",
+      "prefix": "$"
     }
   },
   "annotations": [
     {
-      "target": "Reputation",
-      "text": "Both launched in 2024; under 5% of revenue between them",
-      "dx": -40,
-      "dy": 70,
-      "width": 200
+      "target": "Partners",
+      "text": "Referred deals arrive with a champion and a budget already in place",
+      "dx": -60,
+      "dy": -110,
+      "width": 210
     }
   ],
   "data": [
-    {"line": "Scheduling", "growth": 0.04, "margin": 0.62, "revenue": 48},
-    {"line": "Billing", "growth": 0.06, "margin": 0.55, "revenue": 41},
-    {"line": "Credentialing", "growth": 0.09, "margin": 0.58, "revenue": 30},
-    {"line": "Compliance", "growth": 0.11, "margin": 0.66, "revenue": 26},
-    {"line": "Learning", "growth": 0.08, "margin": 0.71, "revenue": 34},
-    {"line": "Payroll", "growth": 0.02, "margin": 0.38, "revenue": 22},
-    {"line": "Telehealth", "growth": 0.15, "margin": 0.44, "revenue": 12},
-    {"line": "Patient intake", "growth": 0.13, "margin": 0.52, "revenue": 9},
-    {"line": "Analytics", "growth": 0.19, "margin": 0.69, "revenue": 6},
-    {"line": "Inventory", "growth": 0.03, "margin": 0.31, "revenue": 14},
-    {"line": "Messaging", "growth": 0.12, "margin": 0.6, "revenue": 11},
-    {"line": "Referrals", "growth": 0.07, "margin": 0.47, "revenue": 8},
-    {"line": "Reputation", "growth": 0.24, "margin": 0.57, "revenue": 4},
-    {"line": "Forms", "growth": 0.05, "margin": 0.49, "revenue": 7}
+    {"channel": "Paid search", "conversion": 0.02, "cac_k": 12.5, "spend": 1400000},
+    {"channel": "Paid social", "conversion": 0.009, "cac_k": 20.0, "spend": 1100000},
+    {"channel": "Organic", "conversion": 0.0179, "cac_k": 5.2, "spend": 450000},
+    {"channel": "Events", "conversion": 0.0261, "cac_k": 20.8, "spend": 1250000},
+    {"channel": "Partners", "conversion": 0.0732, "cac_k": 5.0, "spend": 300000},
+    {"channel": "Outbound", "conversion": 0.016, "cac_k": 18.8, "spend": 900000},
+    {"channel": "Webinars", "conversion": 0.0119, "cac_k": 8.4, "spend": 260000},
+    {"channel": "Content", "conversion": 0.0079, "cac_k": 11.0, "spend": 340000}
   ]
 }

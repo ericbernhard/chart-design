@@ -11,12 +11,14 @@
 ```json
 {
   "type": "strip",
-  "title": "Riverside is the only West clinic scoring below 80",
+  "title": "Sam P. discounts a median 19%, more than double the rest of the team",
   "source": "Illustrative data",
-  "data": [{"region": "West", "clinic": "Riverside", "csat": 64.0}, {"region": "West", "clinic": "Clinic 101", "csat": 88.4}],
-  "encoding": {"x": "region", "y": "csat", "label": "clinic"},
-  "focus": ["Riverside"],
-  "options": {"orientation": "horizontal", "value_title": "CSAT score"}
+  "data": [{"rep": "Dana R.", "deal": "Deal 1001", "discount": 7.8},
+           {"rep": "Sam P.", "deal": "Deal 1072", "discount": 8.4}],
+  "encoding": {"x": "rep", "y": "discount", "label": "deal"},
+  "focus": ["Sam P."],
+  "format": {"kind": "fixed1", "suffix": "%"},
+  "options": {"orientation": "horizontal", "sort": "median-desc", "value_title": "Discount off list"}
 }
 ```
 

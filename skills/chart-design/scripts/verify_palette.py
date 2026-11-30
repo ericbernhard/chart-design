@@ -4,7 +4,8 @@
   python3 scripts/verify_palette.py [--style path/to/style-guide.md]
 
 Contrast (WCAG 2.x, translucent colors composited first), in both skins:
-  text roles  ink, muted, soft, accent, link       ≥ 4.5:1 on paper and on paper-2
+  text roles  ink, muted, soft, accent, link,
+              positive, negative                   ≥ 4.5:1 on paper and on paper-2
   mark roles  muted, accent, series-1..6           ≥ 3:1 on paper
   ramps       strongest stop of seq / seq-alt      ≥ 3:1 on paper
 Separation (CIE76 ΔE in Lab), in both skins:
@@ -68,7 +69,7 @@ def check(style: str | None) -> list[str]:
     for mode in ("light", "dark"):
         t = load_theme(mode, style)
         paper, paper2 = t.c("paper"), t.c("paper-2")
-        for role in ("ink", "muted", "soft", "accent", "link"):
+        for role in ("ink", "muted", "soft", "accent", "link", "positive", "negative"):
             for bg_name, bg in (("paper", paper), ("paper-2", paper2)):
                 r = color.contrast(t.c(role), bg)
                 if r < 4.5:

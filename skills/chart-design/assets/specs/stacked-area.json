@@ -1,80 +1,579 @@
 {
   "type": "stacked-area",
-  "title": "Support contacts rose 67%, and chat absorbed all of the growth",
-  "subtitle": "Customer support contacts per month by channel, January 2025 to June 2026.",
+  "title": "Website sessions grew 50%, and organic search brought three quarters of the gain",
+  "subtitle": "Website sessions per month by traffic source, January 2025 to October 2026.",
   "source": "Illustrative data",
-  "units": "contacts per month",
+  "units": "sessions per month",
   "data": [
-    {"month": "2025-01", "channel": "Chat", "contacts": 900},
-    {"month": "2025-02", "channel": "Chat", "contacts": 950},
-    {"month": "2025-03", "channel": "Chat", "contacts": 1000},
-    {"month": "2025-04", "channel": "Chat", "contacts": 1100},
-    {"month": "2025-05", "channel": "Chat", "contacts": 1150},
-    {"month": "2025-06", "channel": "Chat", "contacts": 1250},
-    {"month": "2025-07", "channel": "Chat", "contacts": 1300},
-    {"month": "2025-08", "channel": "Chat", "contacts": 1400},
-    {"month": "2025-09", "channel": "Chat", "contacts": 2100},
-    {"month": "2025-10", "channel": "Chat", "contacts": 2600},
-    {"month": "2025-11", "channel": "Chat", "contacts": 2900},
-    {"month": "2025-12", "channel": "Chat", "contacts": 3100},
-    {"month": "2026-01", "channel": "Chat", "contacts": 3300},
-    {"month": "2026-02", "channel": "Chat", "contacts": 3500},
-    {"month": "2026-03", "channel": "Chat", "contacts": 3600},
-    {"month": "2026-04", "channel": "Chat", "contacts": 3800},
-    {"month": "2026-05", "channel": "Chat", "contacts": 3900},
-    {"month": "2026-06", "channel": "Chat", "contacts": 4100},
-    {"month": "2025-01", "channel": "Email", "contacts": 2100},
-    {"month": "2025-02", "channel": "Email", "contacts": 2150},
-    {"month": "2025-03", "channel": "Email", "contacts": 2200},
-    {"month": "2025-04", "channel": "Email", "contacts": 2150},
-    {"month": "2025-05", "channel": "Email", "contacts": 2250},
-    {"month": "2025-06", "channel": "Email", "contacts": 2300},
-    {"month": "2025-07", "channel": "Email", "contacts": 2250},
-    {"month": "2025-08", "channel": "Email", "contacts": 2300},
-    {"month": "2025-09", "channel": "Email", "contacts": 2200},
-    {"month": "2025-10", "channel": "Email", "contacts": 2150},
-    {"month": "2025-11", "channel": "Email", "contacts": 2100},
-    {"month": "2025-12", "channel": "Email", "contacts": 2150},
-    {"month": "2026-01", "channel": "Email", "contacts": 2200},
-    {"month": "2026-02", "channel": "Email", "contacts": 2150},
-    {"month": "2026-03", "channel": "Email", "contacts": 2200},
-    {"month": "2026-04", "channel": "Email", "contacts": 2250},
-    {"month": "2026-05", "channel": "Email", "contacts": 2200},
-    {"month": "2026-06", "channel": "Email", "contacts": 2250},
-    {"month": "2025-01", "channel": "Phone", "contacts": 1500},
-    {"month": "2025-02", "channel": "Phone", "contacts": 1480},
-    {"month": "2025-03", "channel": "Phone", "contacts": 1520},
-    {"month": "2025-04", "channel": "Phone", "contacts": 1500},
-    {"month": "2025-05", "channel": "Phone", "contacts": 1450},
-    {"month": "2025-06", "channel": "Phone", "contacts": 1430},
-    {"month": "2025-07", "channel": "Phone", "contacts": 1400},
-    {"month": "2025-08", "channel": "Phone", "contacts": 1420},
-    {"month": "2025-09", "channel": "Phone", "contacts": 1350},
-    {"month": "2025-10", "channel": "Phone", "contacts": 1300},
-    {"month": "2025-11", "channel": "Phone", "contacts": 1280},
-    {"month": "2025-12", "channel": "Phone", "contacts": 1250},
-    {"month": "2026-01", "channel": "Phone", "contacts": 1260},
-    {"month": "2026-02", "channel": "Phone", "contacts": 1240},
-    {"month": "2026-03", "channel": "Phone", "contacts": 1220},
-    {"month": "2026-04", "channel": "Phone", "contacts": 1200},
-    {"month": "2026-05", "channel": "Phone", "contacts": 1180},
-    {"month": "2026-06", "channel": "Phone", "contacts": 1170}
+    {
+      "month": "2025-01",
+      "source": "Organic search",
+      "sessions": 31000
+    },
+    {
+      "month": "2025-02",
+      "source": "Organic search",
+      "sessions": 31700
+    },
+    {
+      "month": "2025-03",
+      "source": "Organic search",
+      "sessions": 32400
+    },
+    {
+      "month": "2025-04",
+      "source": "Organic search",
+      "sessions": 33100
+    },
+    {
+      "month": "2025-05",
+      "source": "Organic search",
+      "sessions": 33800
+    },
+    {
+      "month": "2025-06",
+      "source": "Organic search",
+      "sessions": 34500
+    },
+    {
+      "month": "2025-07",
+      "source": "Organic search",
+      "sessions": 36200
+    },
+    {
+      "month": "2025-08",
+      "source": "Organic search",
+      "sessions": 37900
+    },
+    {
+      "month": "2025-09",
+      "source": "Organic search",
+      "sessions": 39700
+    },
+    {
+      "month": "2025-10",
+      "source": "Organic search",
+      "sessions": 41400
+    },
+    {
+      "month": "2025-11",
+      "source": "Organic search",
+      "sessions": 43100
+    },
+    {
+      "month": "2025-12",
+      "source": "Organic search",
+      "sessions": 44800
+    },
+    {
+      "month": "2026-01",
+      "source": "Organic search",
+      "sessions": 46500
+    },
+    {
+      "month": "2026-02",
+      "source": "Organic search",
+      "sessions": 48200
+    },
+    {
+      "month": "2026-03",
+      "source": "Organic search",
+      "sessions": 50000
+    },
+    {
+      "month": "2026-04",
+      "source": "Organic search",
+      "sessions": 51700
+    },
+    {
+      "month": "2026-05",
+      "source": "Organic search",
+      "sessions": 53400
+    },
+    {
+      "month": "2026-06",
+      "source": "Organic search",
+      "sessions": 55100
+    },
+    {
+      "month": "2026-07",
+      "source": "Organic search",
+      "sessions": 56800
+    },
+    {
+      "month": "2026-08",
+      "source": "Organic search",
+      "sessions": 58600
+    },
+    {
+      "month": "2026-09",
+      "source": "Organic search",
+      "sessions": 60300
+    },
+    {
+      "month": "2026-10",
+      "source": "Organic search",
+      "sessions": 62000
+    },
+    {
+      "month": "2025-01",
+      "source": "Direct",
+      "sessions": 21000
+    },
+    {
+      "month": "2025-02",
+      "source": "Direct",
+      "sessions": 21800
+    },
+    {
+      "month": "2025-03",
+      "source": "Direct",
+      "sessions": 21000
+    },
+    {
+      "month": "2025-04",
+      "source": "Direct",
+      "sessions": 21900
+    },
+    {
+      "month": "2025-05",
+      "source": "Direct",
+      "sessions": 21800
+    },
+    {
+      "month": "2025-06",
+      "source": "Direct",
+      "sessions": 22600
+    },
+    {
+      "month": "2025-07",
+      "source": "Direct",
+      "sessions": 21700
+    },
+    {
+      "month": "2025-08",
+      "source": "Direct",
+      "sessions": 22600
+    },
+    {
+      "month": "2025-09",
+      "source": "Direct",
+      "sessions": 22500
+    },
+    {
+      "month": "2025-10",
+      "source": "Direct",
+      "sessions": 23300
+    },
+    {
+      "month": "2025-11",
+      "source": "Direct",
+      "sessions": 22500
+    },
+    {
+      "month": "2025-12",
+      "source": "Direct",
+      "sessions": 23400
+    },
+    {
+      "month": "2026-01",
+      "source": "Direct",
+      "sessions": 23300
+    },
+    {
+      "month": "2026-02",
+      "source": "Direct",
+      "sessions": 24100
+    },
+    {
+      "month": "2026-03",
+      "source": "Direct",
+      "sessions": 23300
+    },
+    {
+      "month": "2026-04",
+      "source": "Direct",
+      "sessions": 24200
+    },
+    {
+      "month": "2026-05",
+      "source": "Direct",
+      "sessions": 24000
+    },
+    {
+      "month": "2026-06",
+      "source": "Direct",
+      "sessions": 24800
+    },
+    {
+      "month": "2026-07",
+      "source": "Direct",
+      "sessions": 24000
+    },
+    {
+      "month": "2026-08",
+      "source": "Direct",
+      "sessions": 24900
+    },
+    {
+      "month": "2026-09",
+      "source": "Direct",
+      "sessions": 24800
+    },
+    {
+      "month": "2026-10",
+      "source": "Direct",
+      "sessions": 25600
+    },
+    {
+      "month": "2025-01",
+      "source": "Paid search",
+      "sessions": 17000
+    },
+    {
+      "month": "2025-02",
+      "source": "Paid search",
+      "sessions": 17700
+    },
+    {
+      "month": "2025-03",
+      "source": "Paid search",
+      "sessions": 16800
+    },
+    {
+      "month": "2025-04",
+      "source": "Paid search",
+      "sessions": 17600
+    },
+    {
+      "month": "2025-05",
+      "source": "Paid search",
+      "sessions": 17400
+    },
+    {
+      "month": "2025-06",
+      "source": "Paid search",
+      "sessions": 18100
+    },
+    {
+      "month": "2025-07",
+      "source": "Paid search",
+      "sessions": 17200
+    },
+    {
+      "month": "2025-08",
+      "source": "Paid search",
+      "sessions": 18000
+    },
+    {
+      "month": "2025-09",
+      "source": "Paid search",
+      "sessions": 17800
+    },
+    {
+      "month": "2025-10",
+      "source": "Paid search",
+      "sessions": 18500
+    },
+    {
+      "month": "2025-11",
+      "source": "Paid search",
+      "sessions": 17600
+    },
+    {
+      "month": "2025-12",
+      "source": "Paid search",
+      "sessions": 18300
+    },
+    {
+      "month": "2026-01",
+      "source": "Paid search",
+      "sessions": 18100
+    },
+    {
+      "month": "2026-02",
+      "source": "Paid search",
+      "sessions": 18800
+    },
+    {
+      "month": "2026-03",
+      "source": "Paid search",
+      "sessions": 17900
+    },
+    {
+      "month": "2026-04",
+      "source": "Paid search",
+      "sessions": 18700
+    },
+    {
+      "month": "2026-05",
+      "source": "Paid search",
+      "sessions": 18500
+    },
+    {
+      "month": "2026-06",
+      "source": "Paid search",
+      "sessions": 19200
+    },
+    {
+      "month": "2026-07",
+      "source": "Paid search",
+      "sessions": 18300
+    },
+    {
+      "month": "2026-08",
+      "source": "Paid search",
+      "sessions": 19100
+    },
+    {
+      "month": "2026-09",
+      "source": "Paid search",
+      "sessions": 18900
+    },
+    {
+      "month": "2026-10",
+      "source": "Paid search",
+      "sessions": 19600
+    },
+    {
+      "month": "2025-01",
+      "source": "Referral and partners",
+      "sessions": 8000
+    },
+    {
+      "month": "2025-02",
+      "source": "Referral and partners",
+      "sessions": 8100
+    },
+    {
+      "month": "2025-03",
+      "source": "Referral and partners",
+      "sessions": 8200
+    },
+    {
+      "month": "2025-04",
+      "source": "Referral and partners",
+      "sessions": 8400
+    },
+    {
+      "month": "2025-05",
+      "source": "Referral and partners",
+      "sessions": 8500
+    },
+    {
+      "month": "2025-06",
+      "source": "Referral and partners",
+      "sessions": 8600
+    },
+    {
+      "month": "2025-07",
+      "source": "Referral and partners",
+      "sessions": 8700
+    },
+    {
+      "month": "2025-08",
+      "source": "Referral and partners",
+      "sessions": 8800
+    },
+    {
+      "month": "2025-09",
+      "source": "Referral and partners",
+      "sessions": 9000
+    },
+    {
+      "month": "2025-10",
+      "source": "Referral and partners",
+      "sessions": 9100
+    },
+    {
+      "month": "2025-11",
+      "source": "Referral and partners",
+      "sessions": 9200
+    },
+    {
+      "month": "2025-12",
+      "source": "Referral and partners",
+      "sessions": 9300
+    },
+    {
+      "month": "2026-01",
+      "source": "Referral and partners",
+      "sessions": 9400
+    },
+    {
+      "month": "2026-02",
+      "source": "Referral and partners",
+      "sessions": 9500
+    },
+    {
+      "month": "2026-03",
+      "source": "Referral and partners",
+      "sessions": 9700
+    },
+    {
+      "month": "2026-04",
+      "source": "Referral and partners",
+      "sessions": 9800
+    },
+    {
+      "month": "2026-05",
+      "source": "Referral and partners",
+      "sessions": 9900
+    },
+    {
+      "month": "2026-06",
+      "source": "Referral and partners",
+      "sessions": 10000
+    },
+    {
+      "month": "2026-07",
+      "source": "Referral and partners",
+      "sessions": 10100
+    },
+    {
+      "month": "2026-08",
+      "source": "Referral and partners",
+      "sessions": 10300
+    },
+    {
+      "month": "2026-09",
+      "source": "Referral and partners",
+      "sessions": 10400
+    },
+    {
+      "month": "2026-10",
+      "source": "Referral and partners",
+      "sessions": 10500
+    },
+    {
+      "month": "2025-01",
+      "source": "Social",
+      "sessions": 6000
+    },
+    {
+      "month": "2025-02",
+      "source": "Social",
+      "sessions": 6000
+    },
+    {
+      "month": "2025-03",
+      "source": "Social",
+      "sessions": 6100
+    },
+    {
+      "month": "2025-04",
+      "source": "Social",
+      "sessions": 6100
+    },
+    {
+      "month": "2025-05",
+      "source": "Social",
+      "sessions": 6200
+    },
+    {
+      "month": "2025-06",
+      "source": "Social",
+      "sessions": 6200
+    },
+    {
+      "month": "2025-07",
+      "source": "Social",
+      "sessions": 6300
+    },
+    {
+      "month": "2025-08",
+      "source": "Social",
+      "sessions": 6300
+    },
+    {
+      "month": "2025-09",
+      "source": "Social",
+      "sessions": 6400
+    },
+    {
+      "month": "2025-10",
+      "source": "Social",
+      "sessions": 6400
+    },
+    {
+      "month": "2025-11",
+      "source": "Social",
+      "sessions": 6500
+    },
+    {
+      "month": "2025-12",
+      "source": "Social",
+      "sessions": 6500
+    },
+    {
+      "month": "2026-01",
+      "source": "Social",
+      "sessions": 6600
+    },
+    {
+      "month": "2026-02",
+      "source": "Social",
+      "sessions": 6600
+    },
+    {
+      "month": "2026-03",
+      "source": "Social",
+      "sessions": 6700
+    },
+    {
+      "month": "2026-04",
+      "source": "Social",
+      "sessions": 6700
+    },
+    {
+      "month": "2026-05",
+      "source": "Social",
+      "sessions": 6800
+    },
+    {
+      "month": "2026-06",
+      "source": "Social",
+      "sessions": 6800
+    },
+    {
+      "month": "2026-07",
+      "source": "Social",
+      "sessions": 6900
+    },
+    {
+      "month": "2026-08",
+      "source": "Social",
+      "sessions": 6900
+    },
+    {
+      "month": "2026-09",
+      "source": "Social",
+      "sessions": 7000
+    },
+    {
+      "month": "2026-10",
+      "source": "Social",
+      "sessions": 7000
+    }
   ],
   "encoding": {
     "x": "month",
-    "y": "contacts",
-    "series": "channel"
+    "y": "sessions",
+    "series": "source"
   },
   "focus": [
-    "Chat"
+    "Organic search"
   ],
+  "format": {
+    "kind": "si"
+  },
   "annotations": [
     {
-      "target": "Chat:2025-09",
-      "text": "Chat moved inside the app in September",
-      "dx": -40,
-      "dy": -40,
-      "width": 160
+      "target": "Organic search:2025-06",
+      "text": "Comparison and pricing pages went live in June 2025",
+      "dx": 60,
+      "dy": -270,
+      "width": 250
     }
   ]
 }

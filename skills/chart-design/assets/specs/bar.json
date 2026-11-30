@@ -1,18 +1,39 @@
 {
   "type": "bar",
-  "title": "Support tickets fell fastest in the self-serve tier",
-  "subtitle": "Median monthly tickets per 100 accounts, by plan tier, Q3.",
+  "title": "Partner-sourced deals win at more than twice the rate of paid social",
+  "subtitle": "Win rate (closed-won share of closed opportunities) by lead source, opportunities closed in the last 12 months.",
   "source": "Illustrative data",
-  "units": "tickets per 100 accounts",
-  "period": "Q3",
-  "data": [
-    {"tier": "Enterprise", "tickets": 42},
-    {"tier": "Business", "tickets": 31},
-    {"tier": "Team", "tickets": 27},
-    {"tier": "Starter", "tickets": 19},
-    {"tier": "Self-serve", "tickets": 8}
+  "units": "% of closed opportunities",
+  "period": "Dec 2025 - Nov 2026",
+  "note": "n = 1,600 closed opportunities",
+  "encoding": {
+    "x": "source",
+    "y": "win_rate"
+  },
+  "focus": [
+    "Partners"
   ],
-  "encoding": {"x": "tier", "y": "tickets"},
-  "focus": ["Self-serve"],
-  "annotations": [{"target": "Self-serve", "text": "Down from 23 after in-app guides shipped", "dx": -24, "dy": -120, "width": 170}]
+  "format": "pct",
+  "options": {
+    "value_title": "Win rate"
+  },
+  "annotations": [
+    {
+      "target": "Partners",
+      "text": "Partners bring a warm intro and a reference customer to the first call",
+      "dx": -20,
+      "dy": 175,
+      "width": 200
+    }
+  ],
+  "data": [
+    {"source": "Partners", "win_rate": 0.34},
+    {"source": "Events", "win_rate": 0.29},
+    {"source": "Webinars", "win_rate": 0.27},
+    {"source": "Outbound", "win_rate": 0.23},
+    {"source": "Organic", "win_rate": 0.21},
+    {"source": "Content", "win_rate": 0.19},
+    {"source": "Paid search", "win_rate": 0.17},
+    {"source": "Paid social", "win_rate": 0.15}
+  ]
 }

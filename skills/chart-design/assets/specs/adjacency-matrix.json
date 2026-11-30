@@ -1,68 +1,328 @@
 {
   "type": "adjacency-matrix",
-  "title": "Platform is the only team in regular contact with every other team",
-  "subtitle": "Cross-team messages per week between 12 teams, October. Darker cells carry more messages; blank means none.",
+  "title": "Reporting sells alongside every other module; Payments is mostly bought on its own",
+  "subtitle": "Customers who own both modules in each pair, out of about 2,500 customers, November. Darker cells mean more customers; blank means fewer than 40.",
   "source": "Illustrative data",
-  "units": "messages per week",
-  "period": "October 2026",
-  "data": {
-    "nodes": [
-      {"id": "Checkout", "group": "Product squads"},
-      {"id": "Search", "group": "Product squads"},
-      {"id": "Onboarding", "group": "Product squads"},
-      {"id": "Mobile", "group": "Product squads"},
-      {"id": "Growth", "group": "Product squads"},
-      {"id": "Platform", "group": "Platform"},
-      {"id": "Data", "group": "Platform"},
-      {"id": "Security", "group": "Platform"},
-      {"id": "Sales", "group": "Go-to-market"},
-      {"id": "Support", "group": "Go-to-market"},
-      {"id": "Marketing", "group": "Go-to-market"},
-      {"id": "Success", "group": "Go-to-market"}
-    ],
-    "links": [
-      {"source": "Checkout", "target": "Search", "value": 6},
-      {"source": "Checkout", "target": "Mobile", "value": 9},
-      {"source": "Search", "target": "Growth", "value": 5},
-      {"source": "Onboarding", "target": "Growth", "value": 11},
-      {"source": "Mobile", "target": "Onboarding", "value": 7},
-      {"source": "Checkout", "target": "Growth", "value": 4},
-      {"source": "Platform", "target": "Checkout", "value": 14},
-      {"source": "Platform", "target": "Search", "value": 12},
-      {"source": "Platform", "target": "Onboarding", "value": 10},
-      {"source": "Platform", "target": "Mobile", "value": 13},
-      {"source": "Platform", "target": "Growth", "value": 9},
-      {"source": "Platform", "target": "Data", "value": 16},
-      {"source": "Platform", "target": "Security", "value": 11},
-      {"source": "Data", "target": "Security", "value": 6},
-      {"source": "Data", "target": "Growth", "value": 8},
-      {"source": "Data", "target": "Search", "value": 5},
-      {"source": "Platform", "target": "Sales", "value": 4},
-      {"source": "Platform", "target": "Support", "value": 7},
-      {"source": "Platform", "target": "Marketing", "value": 3},
-      {"source": "Platform", "target": "Success", "value": 5},
-      {"source": "Sales", "target": "Success", "value": 12},
-      {"source": "Sales", "target": "Marketing", "value": 10},
-      {"source": "Support", "target": "Success", "value": 15},
-      {"source": "Marketing", "target": "Success", "value": 4},
-      {"source": "Support", "target": "Sales", "value": 3},
-      {"source": "Support", "target": "Onboarding", "value": 6},
-      {"source": "Marketing", "target": "Growth", "value": 7}
-    ]
-  },
+  "units": "customers",
+  "period": "November 2026",
   "format": "int",
   "options": {
-    "key_title": "Messages per week"
+    "key_title": "Customers owning both"
   },
   "focus": [
-    "Platform"
+    "Reporting"
   ],
   "annotations": [
     {
-      "target": "Platform",
-      "text": "Every squad routes deploy and on-call questions through one team",
-      "dy": -70,
+      "target": "Payments",
+      "text": "Bought mostly by small customers that bill their own clients by card",
+      "dy": 30,
       "width": 180
     }
-  ]
+  ],
+  "data": {
+    "nodes": [
+      {
+        "id": "Reporting",
+        "group": "Core modules"
+      },
+      {
+        "id": "Workflows",
+        "group": "Core modules"
+      },
+      {
+        "id": "Forms",
+        "group": "Core modules"
+      },
+      {
+        "id": "Scheduling",
+        "group": "Core modules"
+      },
+      {
+        "id": "E-signature",
+        "group": "Add-ons"
+      },
+      {
+        "id": "API access",
+        "group": "Add-ons"
+      },
+      {
+        "id": "SSO",
+        "group": "Add-ons"
+      },
+      {
+        "id": "Audit log",
+        "group": "Add-ons"
+      },
+      {
+        "id": "Payments",
+        "group": "Add-ons"
+      },
+      {
+        "id": "Onboarding pack",
+        "group": "Services"
+      },
+      {
+        "id": "Premium support",
+        "group": "Services"
+      }
+    ],
+    "links": [
+      {
+        "source": "Reporting",
+        "target": "Workflows",
+        "value": 1040
+      },
+      {
+        "source": "Reporting",
+        "target": "Forms",
+        "value": 880
+      },
+      {
+        "source": "Reporting",
+        "target": "Scheduling",
+        "value": 720
+      },
+      {
+        "source": "Reporting",
+        "target": "E-signature",
+        "value": 560
+      },
+      {
+        "source": "Reporting",
+        "target": "API access",
+        "value": 480
+      },
+      {
+        "source": "Reporting",
+        "target": "SSO",
+        "value": 400
+      },
+      {
+        "source": "Reporting",
+        "target": "Audit log",
+        "value": 360
+      },
+      {
+        "source": "Reporting",
+        "target": "Payments",
+        "value": 130
+      },
+      {
+        "source": "Reporting",
+        "target": "Onboarding pack",
+        "value": 640
+      },
+      {
+        "source": "Reporting",
+        "target": "Premium support",
+        "value": 320
+      },
+      {
+        "source": "Workflows",
+        "target": "Forms",
+        "value": 570
+      },
+      {
+        "source": "Workflows",
+        "target": "Scheduling",
+        "value": 470
+      },
+      {
+        "source": "Workflows",
+        "target": "E-signature",
+        "value": 360
+      },
+      {
+        "source": "Workflows",
+        "target": "API access",
+        "value": 310
+      },
+      {
+        "source": "Workflows",
+        "target": "SSO",
+        "value": 260
+      },
+      {
+        "source": "Workflows",
+        "target": "Audit log",
+        "value": 230
+      },
+      {
+        "source": "Workflows",
+        "target": "Payments",
+        "value": 80
+      },
+      {
+        "source": "Workflows",
+        "target": "Onboarding pack",
+        "value": 420
+      },
+      {
+        "source": "Workflows",
+        "target": "Premium support",
+        "value": 210
+      },
+      {
+        "source": "Forms",
+        "target": "Scheduling",
+        "value": 400
+      },
+      {
+        "source": "Forms",
+        "target": "E-signature",
+        "value": 310
+      },
+      {
+        "source": "Forms",
+        "target": "API access",
+        "value": 260
+      },
+      {
+        "source": "Forms",
+        "target": "SSO",
+        "value": 220
+      },
+      {
+        "source": "Forms",
+        "target": "Audit log",
+        "value": 200
+      },
+      {
+        "source": "Forms",
+        "target": "Payments",
+        "value": 70
+      },
+      {
+        "source": "Forms",
+        "target": "Onboarding pack",
+        "value": 350
+      },
+      {
+        "source": "Forms",
+        "target": "Premium support",
+        "value": 180
+      },
+      {
+        "source": "Scheduling",
+        "target": "E-signature",
+        "value": 250
+      },
+      {
+        "source": "Scheduling",
+        "target": "API access",
+        "value": 220
+      },
+      {
+        "source": "Scheduling",
+        "target": "SSO",
+        "value": 180
+      },
+      {
+        "source": "Scheduling",
+        "target": "Audit log",
+        "value": 160
+      },
+      {
+        "source": "Scheduling",
+        "target": "Payments",
+        "value": 60
+      },
+      {
+        "source": "Scheduling",
+        "target": "Onboarding pack",
+        "value": 290
+      },
+      {
+        "source": "Scheduling",
+        "target": "Premium support",
+        "value": 140
+      },
+      {
+        "source": "E-signature",
+        "target": "API access",
+        "value": 170
+      },
+      {
+        "source": "E-signature",
+        "target": "SSO",
+        "value": 140
+      },
+      {
+        "source": "E-signature",
+        "target": "Audit log",
+        "value": 130
+      },
+      {
+        "source": "E-signature",
+        "target": "Payments",
+        "value": 40
+      },
+      {
+        "source": "E-signature",
+        "target": "Onboarding pack",
+        "value": 220
+      },
+      {
+        "source": "E-signature",
+        "target": "Premium support",
+        "value": 110
+      },
+      {
+        "source": "API access",
+        "target": "SSO",
+        "value": 220
+      },
+      {
+        "source": "API access",
+        "target": "Audit log",
+        "value": 110
+      },
+      {
+        "source": "API access",
+        "target": "Onboarding pack",
+        "value": 190
+      },
+      {
+        "source": "API access",
+        "target": "Premium support",
+        "value": 100
+      },
+      {
+        "source": "SSO",
+        "target": "Audit log",
+        "value": 200
+      },
+      {
+        "source": "SSO",
+        "target": "Onboarding pack",
+        "value": 160
+      },
+      {
+        "source": "SSO",
+        "target": "Premium support",
+        "value": 80
+      },
+      {
+        "source": "Audit log",
+        "target": "Onboarding pack",
+        "value": 140
+      },
+      {
+        "source": "Audit log",
+        "target": "Premium support",
+        "value": 70
+      },
+      {
+        "source": "Payments",
+        "target": "Onboarding pack",
+        "value": 50
+      },
+      {
+        "source": "Onboarding pack",
+        "target": "Premium support",
+        "value": 130
+      }
+    ]
+  }
 }

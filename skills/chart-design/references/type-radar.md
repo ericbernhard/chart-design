@@ -17,15 +17,13 @@ Use it only when all of these hold: every spoke uses the same unit and a true ze
 ```json
 {
   "type": "radar",
-  "title": "Our plan wins on price and support but trails the incumbent on integrations",
+  "title": "Our newest account executive out-prospects the team but trails it on negotiation",
   "source": "Illustrative data",
-  "data": [
-    {"plan": "Incumbent", "Price": 5.1, "Support": 6.0, "Integrations": 8.6},
-    {"plan": "Our plan", "Price": 8.4, "Support": 8.9, "Integrations": 5.2}
-  ],
-  "encoding": {"series": "plan", "axes": ["Price", "Support", "Integrations"]},
-  "focus": ["Our plan"],
-  "options": {"max": 10}
+  "data": [{"rep": "Team average", "Discovery": 3.9, "Demo": 4.0, "Objection handling": 3.6},
+           {"rep": "Jordan P.", "Discovery": 4.1, "Demo": 3.8, "Objection handling": 3.0}],
+  "encoding": {"series": "rep", "axes": ["Discovery", "Demo", "Objection handling"]},
+  "focus": ["Jordan P."],
+  "options": {"max": 5}
 }
 ```
 

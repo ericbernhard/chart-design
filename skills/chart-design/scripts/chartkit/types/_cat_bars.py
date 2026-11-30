@@ -34,7 +34,8 @@ def table(ctx, slug: str, allow_negative: bool = True):
 
 
 def series_color(ctx, series: list[str]):
-    """Focal series in accent; with a focus the rest are muted (2 series) or keep the palette (3+)."""
+    """Focal series in accent; with a focus the rest are muted (2 series) or take palette colors
+    outside the accent's hue family (3+), so nothing competes with the focus."""
     focus = [s for s in series if ctx.is_focus(s)]
 
     def color(s):
@@ -43,7 +44,7 @@ def series_color(ctx, series: list[str]):
         if focus and len(series) == 2:
             return ctx.c("muted")
         rest = [x for x in series if x not in focus]
-        return ctx.series(rest.index(s))
+        return ctx.context_series(rest.index(s)) if focus else ctx.series(rest.index(s))
     return color
 
 

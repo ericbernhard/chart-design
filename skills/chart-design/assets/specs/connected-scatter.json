@@ -1,52 +1,47 @@
 {
   "type": "connected-scatter",
-  "title": "Conversion stayed flat while ad spend doubled, then climbed once onboarding changed",
-  "subtitle": "Quarterly paid-acquisition spend vs. trial-to-paid conversion rate, 2023 Q1 to 2026 Q2.",
+  "title": "Tickets per agent fell by a third after the help center launched, with no new hires",
+  "subtitle": "Support agents vs. tickets handled per agent per month, by quarter, 2024 Q1 to 2026 Q3.",
   "source": "Illustrative data",
+  "units": "tickets per agent per month",
+  "period": "2024 Q1 - 2026 Q3",
   "encoding": {
-    "x": "spend",
-    "y": "conversion",
+    "x": "agents",
+    "y": "tickets_per_agent",
     "order": "quarter"
   },
   "focus": [
-    "2024 Q4"
+    "2026 Q3"
   ],
   "options": {
-    "x_title": "Paid spend per quarter",
-    "y_title": "Trial-to-paid conversion",
-    "x_format": {
-      "prefix": "$",
-      "suffix": "k"
-    },
-    "y_format": {
-      "kind": "pct",
-      "precision": 0
-    },
-    "label_every": 2
+    "x_title": "Support agents",
+    "y_title": "Tickets per agent per month",
+    "x_format": "int",
+    "y_format": "int",
+    "label_every": 0,
+    "x_zero": true,
+    "y_zero": true
   },
   "annotations": [
     {
-      "target": "2025 Q1",
-      "text": "Guided onboarding launched in October 2024; conversion turned up the next quarter",
-      "dx": -40,
-      "dy": 6,
-      "width": 230
+      "target": "2025 Q4",
+      "text": "Help center and in-app guides launched in October 2025",
+      "dx": -200,
+      "dy": 30,
+      "width": 190
     }
   ],
   "data": [
-    {"quarter": "2023 Q1", "spend": 58, "conversion": 0.092},
-    {"quarter": "2023 Q2", "spend": 66, "conversion": 0.095},
-    {"quarter": "2023 Q3", "spend": 74, "conversion": 0.089},
-    {"quarter": "2023 Q4", "spend": 85, "conversion": 0.094},
-    {"quarter": "2024 Q1", "spend": 97, "conversion": 0.091},
-    {"quarter": "2024 Q2", "spend": 112, "conversion": 0.096},
-    {"quarter": "2024 Q3", "spend": 128, "conversion": 0.093},
-    {"quarter": "2024 Q4", "spend": 131, "conversion": 0.104},
-    {"quarter": "2025 Q1", "spend": 124, "conversion": 0.118},
-    {"quarter": "2025 Q2", "spend": 118, "conversion": 0.129},
-    {"quarter": "2025 Q3", "spend": 121, "conversion": 0.138},
-    {"quarter": "2025 Q4", "spend": 115, "conversion": 0.146},
-    {"quarter": "2026 Q1", "spend": 112, "conversion": 0.151},
-    {"quarter": "2026 Q2", "spend": 109, "conversion": 0.157}
+    {"quarter": "2024 Q1", "agents": 10, "tickets_per_agent": 410},
+    {"quarter": "2024 Q2", "agents": 11, "tickets_per_agent": 420},
+    {"quarter": "2024 Q3", "agents": 12, "tickets_per_agent": 430},
+    {"quarter": "2024 Q4", "agents": 14, "tickets_per_agent": 415},
+    {"quarter": "2025 Q1", "agents": 15, "tickets_per_agent": 420},
+    {"quarter": "2025 Q2", "agents": 16, "tickets_per_agent": 425},
+    {"quarter": "2025 Q3", "agents": 18, "tickets_per_agent": 410},
+    {"quarter": "2025 Q4", "agents": 18, "tickets_per_agent": 350},
+    {"quarter": "2026 Q1", "agents": 18, "tickets_per_agent": 310},
+    {"quarter": "2026 Q2", "agents": 18, "tickets_per_agent": 290},
+    {"quarter": "2026 Q3", "agents": 18, "tickets_per_agent": 280}
   ]
 }

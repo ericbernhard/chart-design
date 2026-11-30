@@ -1,96 +1,54 @@
 {
- "type": "stacked-bar",
- "title": "Renewals carry the quarter, but new logos are now a third of bookings",
- "subtitle": "Bookings by quarter and type, annual recurring revenue.",
- "source": "Illustrative data",
- "units": "$ annual recurring revenue",
- "data": [
-  {
-   "quarter": "Q1 2026",
-   "type": "New logo",
-   "arr": 410000
+  "type": "stacked-bar",
+  "title": "Expansion doubled in two years and is now a third of new ARR while net new held flat",
+  "subtitle": "New ARR bookings by quarter: Net New (new logos) plus Expansion (upsell and cross-sell to existing customers).",
+  "source": "Illustrative data",
+  "units": "$ new ARR",
+  "period": "Q4 2024 - Q3 2026",
+  "encoding": {
+    "x": "quarter",
+    "series": "type",
+    "y": "arr"
   },
-  {
-   "quarter": "Q1 2026",
-   "type": "Expansion",
-   "arr": 260000
+  "focus": [
+    "Expansion"
+  ],
+  "format": {
+    "kind": "si",
+    "prefix": "$",
+    "precision": 2
   },
-  {
-   "quarter": "Q1 2026",
-   "type": "Renewal",
-   "arr": 1180000
+  "options": {
+    "sort": "none",
+    "orientation": "horizontal",
+    "value_title": "New ARR bookings",
+    "callout_space": 190
   },
-  {
-   "quarter": "Q2 2026",
-   "type": "New logo",
-   "arr": 520000
-  },
-  {
-   "quarter": "Q2 2026",
-   "type": "Expansion",
-   "arr": 300000
-  },
-  {
-   "quarter": "Q2 2026",
-   "type": "Renewal",
-   "arr": 1090000
-  },
-  {
-   "quarter": "Q3 2026",
-   "type": "New logo",
-   "arr": 640000
-  },
-  {
-   "quarter": "Q3 2026",
-   "type": "Expansion",
-   "arr": 290000
-  },
-  {
-   "quarter": "Q3 2026",
-   "type": "Renewal",
-   "arr": 1150000
-  },
-  {
-   "quarter": "Q4 2026",
-   "type": "New logo",
-   "arr": 760000
-  },
-  {
-   "quarter": "Q4 2026",
-   "type": "Expansion",
-   "arr": 340000
-  },
-  {
-   "quarter": "Q4 2026",
-   "type": "Renewal",
-   "arr": 1210000
-  }
- ],
- "encoding": {
-  "x": "quarter",
-  "series": "type",
-  "y": "arr"
- },
- "focus": [
-  "New logo"
- ],
- "format": {
-  "kind": "si",
-  "prefix": "$",
-  "precision": 2
- },
- "options": {
-  "sort": "none",
-  "value_title": "Bookings",
-  "callout_space": 190
- },
- "annotations": [
-  {
-   "target": "New logo",
-   "text": "Outbound team doubled in Q2; their deals closed in Q4",
-   "dx": 14,
-   "dy": 34,
-   "width": 175
-  }
- ]
+  "annotations": [
+    {
+      "target": "Q1 2026",
+      "text": "Customer success took over upsell quotas this quarter",
+      "dx": 30,
+      "dy": 0,
+      "width": 175
+    }
+  ],
+  "data": [
+    {"quarter": "Q4 2024", "type": "Expansion", "arr": 610000},
+    {"quarter": "Q4 2024", "type": "Net New", "arr": 2310000},
+    {"quarter": "Q1 2025", "type": "Expansion", "arr": 640000},
+    {"quarter": "Q1 2025", "type": "Net New", "arr": 2120000},
+    {"quarter": "Q2 2025", "type": "Expansion", "arr": 700000},
+    {"quarter": "Q2 2025", "type": "Net New", "arr": 2280000},
+    {"quarter": "Q3 2025", "type": "Expansion", "arr": 760000},
+    {"quarter": "Q3 2025", "type": "Net New", "arr": 2350000},
+    {"quarter": "Q4 2025", "type": "Expansion", "arr": 880000},
+    {"quarter": "Q4 2025", "type": "Net New", "arr": 2420000},
+    {"quarter": "Q1 2026", "type": "Expansion", "arr": 1010000},
+    {"quarter": "Q1 2026", "type": "Net New", "arr": 2190000},
+    {"quarter": "Q2 2026", "type": "Expansion", "arr": 1120000},
+    {"quarter": "Q2 2026", "type": "Net New", "arr": 2330000},
+    {"quarter": "Q3 2026", "type": "Expansion", "arr": 1240000},
+    {"quarter": "Q3 2026", "type": "Net New", "arr": 2380000}
+  ]
 }

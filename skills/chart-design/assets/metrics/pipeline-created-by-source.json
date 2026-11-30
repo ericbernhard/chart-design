@@ -1,0 +1,23 @@
+{
+  "type": "bar",
+  "eyebrow": "Sales · Pipeline created by source",
+  "title": "Outbound and events created nearly half of this year's new pipeline",
+  "subtitle": "New pipeline (ARR) created by first-touch source, all eight sources, Jan-Nov 2026. Total $21.4M.",
+  "source": "Illustrative data",
+  "units": "USD ARR",
+  "period": "Jan-Nov 2026",
+  "data": [
+    {"source": "Outbound", "pipeline": 6200000.0},
+    {"source": "Events", "pipeline": 4100000.0},
+    {"source": "Paid search", "pipeline": 3400000.0},
+    {"source": "Partners", "pipeline": 2600000.0},
+    {"source": "Webinars", "pipeline": 1900000.0},
+    {"source": "Organic", "pipeline": 1700000.0},
+    {"source": "Content", "pipeline": 900000.0},
+    {"source": "Paid social", "pipeline": 600000.0}
+  ],
+  "encoding": {"x": "source", "y": "pipeline"},
+  "focus": ["Outbound", "Events"],
+  "options": {"sort": "desc"},
+  "format": {"kind": "si", "prefix": "$", "precision": 1}
+}

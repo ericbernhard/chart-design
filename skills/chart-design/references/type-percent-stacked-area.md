@@ -11,12 +11,13 @@
 ```json
 {
   "type": "percent-stacked-area",
-  "title": "Digital wallets more than tripled their share of checkout since 2023",
+  "title": "Negotiation-stage deals doubled their share of open pipeline to 21%",
   "source": "Illustrative data",
-  "data": [{"quarter": "2023-01", "method": "Card", "share_of_orders": 64},
-           {"quarter": "2023-01", "method": "Digital wallet", "share_of_orders": 12}],
-  "encoding": {"x": "quarter", "y": "share_of_orders", "series": "method"},
-  "focus": ["Digital wallet"]
+  "data": [{"month": "2025-11", "stage": "Negotiation", "pipeline_k": 1500},
+           {"month": "2025-11", "stage": "Proposal", "pipeline_k": 2900}],
+  "encoding": {"x": "month", "y": "pipeline_k", "series": "stage"},
+  "focus": ["Negotiation"],
+  "options": {"order": ["Negotiation", "Proposal", "Demo", "Discovery"]}
 }
 ```
 

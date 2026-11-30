@@ -13,16 +13,17 @@ Rows with a level list (outermost first), or a nested object:
 ```json
 {
   "type": "treemap",
-  "title": "One analytics warehouse costs more than all of networking",
+  "title": "Analytics is a $6.1M product line, and two thirds of it comes from Enterprise",
   "source": "Illustrative data",
-  "data": [{"area": "Data", "service": "Analytics warehouse", "usd": 54300},
-           {"area": "Networking", "service": "Data egress", "usd": 24100}],
-  "encoding": {"levels": ["area", "service"], "value": "usd"},
-  "focus": ["Analytics warehouse"]
+  "data": [{"segment": "Enterprise", "product": "Core platform", "arr": 9800000},
+           {"segment": "Enterprise", "product": "Analytics", "arr": 4100000}],
+  "encoding": {"levels": ["segment", "product"], "value": "arr"},
+  "focus": ["Enterprise / Analytics"],
+  "format": {"kind": "si", "prefix": "$", "precision": 1}
 }
 ```
 
-Nested form: `"data": {"name": "All", "children": [{"name": "Data", "children": [{"name": "Analytics warehouse", "value": 54300}]}]}`. Internal values are always the sum of their leaves.
+Nested form: `"data": {"name": "All", "children": [{"name": "Enterprise", "children": [{"name": "Analytics", "value": 4100000}]}]}`. Internal values are always the sum of their leaves.
 
 | Channel | Column type | Meaning |
 |---|---|---|

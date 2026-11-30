@@ -1,0 +1,28 @@
+{
+  "type": "bullet",
+  "eyebrow": "Sales · Quota attainment by rep",
+  "title": "Five of twelve reps are at or above quota; two are below 60%",
+  "subtitle": "Closed-won bookings as a share of year-to-date quota, account executives, Jan-Nov 2026.",
+  "source": "Illustrative data",
+  "units": "% of YTD quota",
+  "period": "Jan-Nov 2026",
+  "data": [
+    {"rep": "Dana R.", "attainment": 1.31, "quota": 1.0, "poor": 0.7, "fair": 1.0, "good": 1.4},
+    {"rep": "Marcus T.", "attainment": 1.18, "quota": 1.0, "poor": 0.7, "fair": 1.0, "good": 1.4},
+    {"rep": "Priya S.", "attainment": 1.09, "quota": 1.0, "poor": 0.7, "fair": 1.0, "good": 1.4},
+    {"rep": "Owen K.", "attainment": 1.04, "quota": 1.0, "poor": 0.7, "fair": 1.0, "good": 1.4},
+    {"rep": "Lena M.", "attainment": 1.0, "quota": 1.0, "poor": 0.7, "fair": 1.0, "good": 1.4},
+    {"rep": "Jamal B.", "attainment": 0.94, "quota": 1.0, "poor": 0.7, "fair": 1.0, "good": 1.4},
+    {"rep": "Sofia G.", "attainment": 0.91, "quota": 1.0, "poor": 0.7, "fair": 1.0, "good": 1.4},
+    {"rep": "Ethan W.", "attainment": 0.86, "quota": 1.0, "poor": 0.7, "fair": 1.0, "good": 1.4},
+    {"rep": "Nora H.", "attainment": 0.79, "quota": 1.0, "poor": 0.7, "fair": 1.0, "good": 1.4},
+    {"rep": "Caleb P.", "attainment": 0.71, "quota": 1.0, "poor": 0.7, "fair": 1.0, "good": 1.4},
+    {"rep": "Iris D.", "attainment": 0.58, "quota": 1.0, "poor": 0.7, "fair": 1.0, "good": 1.4},
+    {"rep": "Victor L.", "attainment": 0.52, "quota": 1.0, "poor": 0.7, "fair": 1.0, "good": 1.4}
+  ],
+  "encoding": {"x": "rep", "y": "attainment", "target": "quota", "ranges": ["poor", "fair", "good"]},
+  "focus": ["Iris D.", "Victor L."],
+  "options": {"range_labels": ["Under 70%", "70-100%", "100%+"], "shared_scale": true},
+  "format": "pct",
+  "size": "doc-tall"
+}

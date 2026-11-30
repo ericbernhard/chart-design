@@ -1,0 +1,27 @@
+{
+  "type": "stacked-bar",
+  "eyebrow": "Operations · DSO / AR aging",
+  "title": "Invoices 90+ days past due tripled to $1.2M since June, now 16% of receivables",
+  "subtitle": "Open accounts receivable at month end, 90+ days past due vs everything younger, Jun-Nov 2026. DSO rose from 55 to 66 days.",
+  "source": "Illustrative data",
+  "units": "USD",
+  "period": "Jun-Nov 2026",
+  "data": [
+    {"month": "Jun", "bucket": "90+ days past due", "ar": 400000},
+    {"month": "Jun", "bucket": "Current to 90 days", "ar": 5750000},
+    {"month": "Jul", "bucket": "90+ days past due", "ar": 480000},
+    {"month": "Jul", "bucket": "Current to 90 days", "ar": 5950000},
+    {"month": "Aug", "bucket": "90+ days past due", "ar": 620000},
+    {"month": "Aug", "bucket": "Current to 90 days", "ar": 5950000},
+    {"month": "Sep", "bucket": "90+ days past due", "ar": 800000},
+    {"month": "Sep", "bucket": "Current to 90 days", "ar": 6420000},
+    {"month": "Oct", "bucket": "90+ days past due", "ar": 980000},
+    {"month": "Oct", "bucket": "Current to 90 days", "ar": 6330000},
+    {"month": "Nov", "bucket": "90+ days past due", "ar": 1200000},
+    {"month": "Nov", "bucket": "Current to 90 days", "ar": 6500000}
+  ],
+  "encoding": {"x": "month", "series": "bucket", "y": "ar"},
+  "focus": ["90+ days past due"],
+  "options": {"sort": "none", "orientation": "vertical"},
+  "format": {"kind": "si", "prefix": "$", "precision": 1}
+}

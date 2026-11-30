@@ -11,12 +11,13 @@
 ```json
 {
   "type": "stacked-area",
-  "title": "Support contacts rose 67%, and chat absorbed all of the growth",
+  "title": "Website sessions grew 50%, and organic search brought three quarters of the gain",
   "source": "Illustrative data",
-  "data": [{"month": "2025-01", "channel": "Chat", "contacts": 900},
-           {"month": "2025-01", "channel": "Email", "contacts": 2100}],
-  "encoding": {"x": "month", "y": "contacts", "series": "channel"},
-  "focus": ["Chat"]
+  "data": [{"month": "2025-01", "source": "Organic search", "sessions": 31000},
+           {"month": "2025-01", "source": "Direct", "sessions": 21000}],
+  "encoding": {"x": "month", "y": "sessions", "series": "source"},
+  "focus": ["Organic search"],
+  "format": {"kind": "si"}
 }
 ```
 

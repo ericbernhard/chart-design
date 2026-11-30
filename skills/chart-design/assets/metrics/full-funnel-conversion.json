@@ -1,0 +1,19 @@
+{
+  "type": "funnel",
+  "eyebrow": "Marketing · Full-funnel conversion",
+  "title": "Two of every three leads never reach MQL, the biggest drop in the funnel",
+  "subtitle": "Inbound leads created in Q2 2026 and the furthest stage each reached by Nov 30, 2026.",
+  "source": "Illustrative data",
+  "units": "leads",
+  "period": "Q2 2026 cohort",
+  "data": [
+    {"stage": "Leads", "count": 4800},
+    {"stage": "MQLs", "count": 1680},
+    {"stage": "SQLs", "count": 670},
+    {"stage": "Opportunities", "count": 410},
+    {"stage": "Closed won", "count": 88}
+  ],
+  "encoding": {"x": "stage", "y": "count"},
+  "focus": ["MQLs"],
+  "format": "int"
+}

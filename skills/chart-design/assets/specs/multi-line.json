@@ -1,99 +1,576 @@
 {
   "type": "multi-line",
-  "title": "Mobile overtook desktop as the top signup channel in 2026",
-  "subtitle": "New account signups per month by acquisition channel, January 2025 to June 2026.",
+  "title": "Webinars overtook paid search as the top MQL source in May 2026",
+  "subtitle": "Marketing-qualified leads per month by source channel, January 2025 to October 2026.",
   "source": "Illustrative data",
-  "units": "signups per month",
+  "units": "MQLs per month",
   "data": [
-    {"month": "2025-01", "channel": "Desktop web", "signups": 4200},
-    {"month": "2025-02", "channel": "Desktop web", "signups": 4150},
-    {"month": "2025-03", "channel": "Desktop web", "signups": 4300},
-    {"month": "2025-04", "channel": "Desktop web", "signups": 4100},
-    {"month": "2025-05", "channel": "Desktop web", "signups": 4050},
-    {"month": "2025-06", "channel": "Desktop web", "signups": 3900},
-    {"month": "2025-07", "channel": "Desktop web", "signups": 3700},
-    {"month": "2025-08", "channel": "Desktop web", "signups": 3850},
-    {"month": "2025-09", "channel": "Desktop web", "signups": 3800},
-    {"month": "2025-10", "channel": "Desktop web", "signups": 3650},
-    {"month": "2025-11", "channel": "Desktop web", "signups": 3600},
-    {"month": "2025-12", "channel": "Desktop web", "signups": 3400},
-    {"month": "2026-01", "channel": "Desktop web", "signups": 3500},
-    {"month": "2026-02", "channel": "Desktop web", "signups": 3450},
-    {"month": "2026-03", "channel": "Desktop web", "signups": 3380},
-    {"month": "2026-04", "channel": "Desktop web", "signups": 3300},
-    {"month": "2026-05", "channel": "Desktop web", "signups": 3250},
-    {"month": "2026-06", "channel": "Desktop web", "signups": 3200},
-    {"month": "2025-01", "channel": "Mobile app", "signups": 1800},
-    {"month": "2025-02", "channel": "Mobile app", "signups": 1900},
-    {"month": "2025-03", "channel": "Mobile app", "signups": 2050},
-    {"month": "2025-04", "channel": "Mobile app", "signups": 2200},
-    {"month": "2025-05", "channel": "Mobile app", "signups": 2350},
-    {"month": "2025-06", "channel": "Mobile app", "signups": 2500},
-    {"month": "2025-07", "channel": "Mobile app", "signups": 2600},
-    {"month": "2025-08", "channel": "Mobile app", "signups": 2750},
-    {"month": "2025-09", "channel": "Mobile app", "signups": 2900},
-    {"month": "2025-10", "channel": "Mobile app", "signups": 3050},
-    {"month": "2025-11", "channel": "Mobile app", "signups": 3150},
-    {"month": "2025-12", "channel": "Mobile app", "signups": 3250},
-    {"month": "2026-01", "channel": "Mobile app", "signups": 3600},
-    {"month": "2026-02", "channel": "Mobile app", "signups": 4100},
-    {"month": "2026-03", "channel": "Mobile app", "signups": 4350},
-    {"month": "2026-04", "channel": "Mobile app", "signups": 4500},
-    {"month": "2026-05", "channel": "Mobile app", "signups": 4650},
-    {"month": "2026-06", "channel": "Mobile app", "signups": 4800},
-    {"month": "2025-01", "channel": "Partner referral", "signups": 1200},
-    {"month": "2025-02", "channel": "Partner referral", "signups": 1250},
-    {"month": "2025-03", "channel": "Partner referral", "signups": 1300},
-    {"month": "2025-04", "channel": "Partner referral", "signups": 1280},
-    {"month": "2025-05", "channel": "Partner referral", "signups": 1350},
-    {"month": "2025-06", "channel": "Partner referral", "signups": 1400},
-    {"month": "2025-07", "channel": "Partner referral", "signups": 1380},
-    {"month": "2025-08", "channel": "Partner referral", "signups": 1450},
-    {"month": "2025-09", "channel": "Partner referral", "signups": 1500},
-    {"month": "2025-10", "channel": "Partner referral", "signups": 1480},
-    {"month": "2025-11", "channel": "Partner referral", "signups": 1550},
-    {"month": "2025-12", "channel": "Partner referral", "signups": 1600},
-    {"month": "2026-01", "channel": "Partner referral", "signups": 1580},
-    {"month": "2026-02", "channel": "Partner referral", "signups": 1620},
-    {"month": "2026-03", "channel": "Partner referral", "signups": 1650},
-    {"month": "2026-04", "channel": "Partner referral", "signups": 1700},
-    {"month": "2026-05", "channel": "Partner referral", "signups": 1690},
-    {"month": "2026-06", "channel": "Partner referral", "signups": 1720},
-    {"month": "2025-01", "channel": "Paid search", "signups": 2400},
-    {"month": "2025-02", "channel": "Paid search", "signups": 2300},
-    {"month": "2025-03", "channel": "Paid search", "signups": 2350},
-    {"month": "2025-04", "channel": "Paid search", "signups": 2200},
-    {"month": "2025-05", "channel": "Paid search", "signups": 2250},
-    {"month": "2025-06", "channel": "Paid search", "signups": 2100},
-    {"month": "2025-07", "channel": "Paid search", "signups": 2050},
-    {"month": "2025-08", "channel": "Paid search", "signups": null},
-    {"month": "2025-09", "channel": "Paid search", "signups": null},
-    {"month": "2025-10", "channel": "Paid search", "signups": 2000},
-    {"month": "2025-11", "channel": "Paid search", "signups": 1950},
-    {"month": "2025-12", "channel": "Paid search", "signups": 1900},
-    {"month": "2026-01", "channel": "Paid search", "signups": 1850},
-    {"month": "2026-02", "channel": "Paid search", "signups": 1800},
-    {"month": "2026-03", "channel": "Paid search", "signups": 1820},
-    {"month": "2026-04", "channel": "Paid search", "signups": 1750},
-    {"month": "2026-05", "channel": "Paid search", "signups": 1700},
-    {"month": "2026-06", "channel": "Paid search", "signups": 1680}
+    {
+      "month": "2025-01",
+      "channel": "Paid search",
+      "mqls": 438
+    },
+    {
+      "month": "2025-02",
+      "channel": "Paid search",
+      "mqls": 420
+    },
+    {
+      "month": "2025-03",
+      "channel": "Paid search",
+      "mqls": 414
+    },
+    {
+      "month": "2025-04",
+      "channel": "Paid search",
+      "mqls": 419
+    },
+    {
+      "month": "2025-05",
+      "channel": "Paid search",
+      "mqls": 401
+    },
+    {
+      "month": "2025-06",
+      "channel": "Paid search",
+      "mqls": 395
+    },
+    {
+      "month": "2025-07",
+      "channel": "Paid search",
+      "mqls": 401
+    },
+    {
+      "month": "2025-08",
+      "channel": "Paid search",
+      "mqls": 383
+    },
+    {
+      "month": "2025-09",
+      "channel": "Paid search",
+      "mqls": 376
+    },
+    {
+      "month": "2025-10",
+      "channel": "Paid search",
+      "mqls": 382
+    },
+    {
+      "month": "2025-11",
+      "channel": "Paid search",
+      "mqls": 364
+    },
+    {
+      "month": "2025-12",
+      "channel": "Paid search",
+      "mqls": 358
+    },
+    {
+      "month": "2026-01",
+      "channel": "Paid search",
+      "mqls": 364
+    },
+    {
+      "month": "2026-02",
+      "channel": "Paid search",
+      "mqls": 346
+    },
+    {
+      "month": "2026-03",
+      "channel": "Paid search",
+      "mqls": 339
+    },
+    {
+      "month": "2026-04",
+      "channel": "Paid search",
+      "mqls": 345
+    },
+    {
+      "month": "2026-05",
+      "channel": "Paid search",
+      "mqls": 327
+    },
+    {
+      "month": "2026-06",
+      "channel": "Paid search",
+      "mqls": 321
+    },
+    {
+      "month": "2026-07",
+      "channel": "Paid search",
+      "mqls": 327
+    },
+    {
+      "month": "2026-08",
+      "channel": "Paid search",
+      "mqls": 308
+    },
+    {
+      "month": "2026-09",
+      "channel": "Paid search",
+      "mqls": 302
+    },
+    {
+      "month": "2026-10",
+      "channel": "Paid search",
+      "mqls": 308
+    },
+    {
+      "month": "2025-01",
+      "channel": "Organic",
+      "mqls": 244
+    },
+    {
+      "month": "2025-02",
+      "channel": "Organic",
+      "mqls": 260
+    },
+    {
+      "month": "2025-03",
+      "channel": "Organic",
+      "mqls": 252
+    },
+    {
+      "month": "2025-04",
+      "channel": "Organic",
+      "mqls": 267
+    },
+    {
+      "month": "2025-05",
+      "channel": "Organic",
+      "mqls": 259
+    },
+    {
+      "month": "2025-06",
+      "channel": "Organic",
+      "mqls": 275
+    },
+    {
+      "month": "2025-07",
+      "channel": "Organic",
+      "mqls": 267
+    },
+    {
+      "month": "2025-08",
+      "channel": "Organic",
+      "mqls": 283
+    },
+    {
+      "month": "2025-09",
+      "channel": "Organic",
+      "mqls": 274
+    },
+    {
+      "month": "2025-10",
+      "channel": "Organic",
+      "mqls": 290
+    },
+    {
+      "month": "2025-11",
+      "channel": "Organic",
+      "mqls": 282
+    },
+    {
+      "month": "2025-12",
+      "channel": "Organic",
+      "mqls": 298
+    },
+    {
+      "month": "2026-01",
+      "channel": "Organic",
+      "mqls": 290
+    },
+    {
+      "month": "2026-02",
+      "channel": "Organic",
+      "mqls": 306
+    },
+    {
+      "month": "2026-03",
+      "channel": "Organic",
+      "mqls": 297
+    },
+    {
+      "month": "2026-04",
+      "channel": "Organic",
+      "mqls": 313
+    },
+    {
+      "month": "2026-05",
+      "channel": "Organic",
+      "mqls": 305
+    },
+    {
+      "month": "2026-06",
+      "channel": "Organic",
+      "mqls": 321
+    },
+    {
+      "month": "2026-07",
+      "channel": "Organic",
+      "mqls": 313
+    },
+    {
+      "month": "2026-08",
+      "channel": "Organic",
+      "mqls": 328
+    },
+    {
+      "month": "2026-09",
+      "channel": "Organic",
+      "mqls": 320
+    },
+    {
+      "month": "2026-10",
+      "channel": "Organic",
+      "mqls": 336
+    },
+    {
+      "month": "2025-01",
+      "channel": "Webinars",
+      "mqls": 110
+    },
+    {
+      "month": "2025-02",
+      "channel": "Webinars",
+      "mqls": 116
+    },
+    {
+      "month": "2025-03",
+      "channel": "Webinars",
+      "mqls": 122
+    },
+    {
+      "month": "2025-04",
+      "channel": "Webinars",
+      "mqls": 110
+    },
+    {
+      "month": "2025-05",
+      "channel": "Webinars",
+      "mqls": 116
+    },
+    {
+      "month": "2025-06",
+      "channel": "Webinars",
+      "mqls": 122
+    },
+    {
+      "month": "2025-07",
+      "channel": "Webinars",
+      "mqls": 110
+    },
+    {
+      "month": "2025-08",
+      "channel": "Webinars",
+      "mqls": 116
+    },
+    {
+      "month": "2025-09",
+      "channel": "Webinars",
+      "mqls": 164
+    },
+    {
+      "month": "2025-10",
+      "channel": "Webinars",
+      "mqls": 166
+    },
+    {
+      "month": "2025-11",
+      "channel": "Webinars",
+      "mqls": 205
+    },
+    {
+      "month": "2025-12",
+      "channel": "Webinars",
+      "mqls": 212
+    },
+    {
+      "month": "2026-01",
+      "channel": "Webinars",
+      "mqls": 256
+    },
+    {
+      "month": "2026-02",
+      "channel": "Webinars",
+      "mqls": 269
+    },
+    {
+      "month": "2026-03",
+      "channel": "Webinars",
+      "mqls": 298
+    },
+    {
+      "month": "2026-04",
+      "channel": "Webinars",
+      "mqls": 336
+    },
+    {
+      "month": "2026-05",
+      "channel": "Webinars",
+      "mqls": 338
+    },
+    {
+      "month": "2026-06",
+      "channel": "Webinars",
+      "mqls": 378
+    },
+    {
+      "month": "2026-07",
+      "channel": "Webinars",
+      "mqls": 384
+    },
+    {
+      "month": "2026-08",
+      "channel": "Webinars",
+      "mqls": 429
+    },
+    {
+      "month": "2026-09",
+      "channel": "Webinars",
+      "mqls": 441
+    },
+    {
+      "month": "2026-10",
+      "channel": "Webinars",
+      "mqls": 470
+    },
+    {
+      "month": "2025-01",
+      "channel": "Events",
+      "mqls": 70
+    },
+    {
+      "month": "2025-02",
+      "channel": "Events",
+      "mqls": 75
+    },
+    {
+      "month": "2025-03",
+      "channel": "Events",
+      "mqls": 80
+    },
+    {
+      "month": "2025-04",
+      "channel": "Events",
+      "mqls": 210
+    },
+    {
+      "month": "2025-05",
+      "channel": "Events",
+      "mqls": 150
+    },
+    {
+      "month": "2025-06",
+      "channel": "Events",
+      "mqls": 75
+    },
+    {
+      "month": "2025-07",
+      "channel": "Events",
+      "mqls": 80
+    },
+    {
+      "month": "2025-08",
+      "channel": "Events",
+      "mqls": 85
+    },
+    {
+      "month": "2025-09",
+      "channel": "Events",
+      "mqls": 70
+    },
+    {
+      "month": "2025-10",
+      "channel": "Events",
+      "mqls": 230
+    },
+    {
+      "month": "2025-11",
+      "channel": "Events",
+      "mqls": 170
+    },
+    {
+      "month": "2025-12",
+      "channel": "Events",
+      "mqls": 85
+    },
+    {
+      "month": "2026-01",
+      "channel": "Events",
+      "mqls": 70
+    },
+    {
+      "month": "2026-02",
+      "channel": "Events",
+      "mqls": 75
+    },
+    {
+      "month": "2026-03",
+      "channel": "Events",
+      "mqls": 80
+    },
+    {
+      "month": "2026-04",
+      "channel": "Events",
+      "mqls": 220
+    },
+    {
+      "month": "2026-05",
+      "channel": "Events",
+      "mqls": 160
+    },
+    {
+      "month": "2026-06",
+      "channel": "Events",
+      "mqls": 75
+    },
+    {
+      "month": "2026-07",
+      "channel": "Events",
+      "mqls": 80
+    },
+    {
+      "month": "2026-08",
+      "channel": "Events",
+      "mqls": 85
+    },
+    {
+      "month": "2026-09",
+      "channel": "Events",
+      "mqls": 70
+    },
+    {
+      "month": "2026-10",
+      "channel": "Events",
+      "mqls": 75
+    },
+    {
+      "month": "2025-01",
+      "channel": "Partners",
+      "mqls": 85
+    },
+    {
+      "month": "2025-02",
+      "channel": "Partners",
+      "mqls": 88
+    },
+    {
+      "month": "2025-03",
+      "channel": "Partners",
+      "mqls": 90
+    },
+    {
+      "month": "2025-04",
+      "channel": "Partners",
+      "mqls": 93
+    },
+    {
+      "month": "2025-05",
+      "channel": "Partners",
+      "mqls": 95
+    },
+    {
+      "month": "2025-06",
+      "channel": "Partners",
+      "mqls": 98
+    },
+    {
+      "month": "2025-07",
+      "channel": "Partners",
+      "mqls": 101
+    },
+    {
+      "month": "2025-08",
+      "channel": "Partners",
+      "mqls": 103
+    },
+    {
+      "month": "2025-09",
+      "channel": "Partners",
+      "mqls": 106
+    },
+    {
+      "month": "2025-10",
+      "channel": "Partners",
+      "mqls": 109
+    },
+    {
+      "month": "2025-11",
+      "channel": "Partners",
+      "mqls": 111
+    },
+    {
+      "month": "2025-12",
+      "channel": "Partners",
+      "mqls": 114
+    },
+    {
+      "month": "2026-01",
+      "channel": "Partners",
+      "mqls": 116
+    },
+    {
+      "month": "2026-02",
+      "channel": "Partners",
+      "mqls": 119
+    },
+    {
+      "month": "2026-03",
+      "channel": "Partners",
+      "mqls": 122
+    },
+    {
+      "month": "2026-04",
+      "channel": "Partners",
+      "mqls": 124
+    },
+    {
+      "month": "2026-05",
+      "channel": "Partners",
+      "mqls": 127
+    },
+    {
+      "month": "2026-06",
+      "channel": "Partners",
+      "mqls": 130
+    },
+    {
+      "month": "2026-07",
+      "channel": "Partners",
+      "mqls": 132
+    },
+    {
+      "month": "2026-08",
+      "channel": "Partners",
+      "mqls": 135
+    },
+    {
+      "month": "2026-09",
+      "channel": "Partners",
+      "mqls": 137
+    },
+    {
+      "month": "2026-10",
+      "channel": "Partners",
+      "mqls": 140
+    }
   ],
   "encoding": {
     "x": "month",
-    "y": "signups",
+    "y": "mqls",
     "series": "channel"
   },
   "focus": [
-    "Mobile app"
+    "Webinars"
   ],
   "annotations": [
     {
-      "target": "Mobile app:2026-02",
-      "text": "App-store feature in February added ~500 signups a month",
-      "dx": -30,
-      "dy": -60,
-      "width": 200
+      "target": "Webinars:2025-09",
+      "text": "Monthly webinar series started in September 2025",
+      "dx": 120,
+      "dy": 110,
+      "width": 220
     }
-  ],
-  "note": "Paid search: no tracking Aug\u2013Sep 2025"
+  ]
 }

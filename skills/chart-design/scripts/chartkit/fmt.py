@@ -38,7 +38,10 @@ def format_number(v, spec=None) -> str:
         for scale, sym in _SI:
             if a >= scale:
                 val = a / scale
-                body = f"{val:.{p}f}".rstrip("0").rstrip(".") + sym
+                body = f"{val:.{p}f}"
+                if "." in body:  # trim trailing decimal zeros only; "10" must stay "10"
+                    body = body.rstrip("0").rstrip(".")
+                body += sym
                 break
         if body is None:
             body = f"{a:,.{0 if float(a).is_integer() else p}f}"

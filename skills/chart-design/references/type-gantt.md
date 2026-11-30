@@ -11,13 +11,13 @@
 ```json
 {
   "type": "gantt",
-  "title": "Launch moved to May 18 because security review started three weeks late",
+  "title": "Go-live moved to January 19 because the HRIS integration started two weeks late",
   "source": "Illustrative data",
-  "data": [{"phase": "Build", "task": "API changes", "start": "2026-02-23", "end": "2026-03-27", "after": null},
-           {"phase": "Build", "task": "Security review", "start": "2026-04-06", "end": "2026-05-01", "after": "API changes"}],
+  "data": [{"phase": "Kickoff", "task": "Kickoff call", "start": "2026-10-05", "end": "2026-10-05", "after": null},
+           {"phase": "Kickoff", "task": "Success plan signed off", "start": "2026-10-06", "end": "2026-10-16", "after": "Kickoff call"}],
   "encoding": {"task": "task", "start": "start", "end": "end", "group": "phase", "depends": "after"},
-  "focus": ["Security review"],
-  "options": {"today": "2026-04-22"}
+  "focus": ["HRIS integration"],
+  "options": {"today": "2026-11-30"}
 }
 ```
 

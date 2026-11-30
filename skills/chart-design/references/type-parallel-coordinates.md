@@ -1,6 +1,6 @@
 # Parallel coordinates
 
-**Best for:** comparing many observations across 3–8 numeric variables and showing which group stands apart, or where trade-offs between neighbouring variables lie: clinics across compliance measures, plans across price and features.
+**Best for:** comparing many observations across 3–8 numeric variables and showing which group stands apart, or where trade-offs between neighbouring variables lie: reps across scorecard measures, plans across price and features.
 
 **Decision-tree route:** CATEGORIC → several categoric variables → *Parallel coordinates*; also the many-variable alternative to a [radar](type-radar.md) for many observations.
 **Encoding:** position on parallel vertical axes, each with its own scale (Cleveland rank 2, non-aligned scales).
@@ -11,12 +11,12 @@
 ```json
 {
   "type": "parallel-coordinates",
-  "title": "Dental groups are the smallest clinics and lead on every compliance measure",
+  "title": "Dana R. tops quota attainment on mid-pack pipeline by winning over a third of her deals",
   "source": "Illustrative data",
-  "data": [{"clinic": "Ashford", "type": "Dental group", "Staff": 22, "Training completion": 88.1, "Incidents per 100 staff": 2.1}],
-  "encoding": {"label": "clinic", "group": "type", "columns": ["Staff", "Training completion", "Incidents per 100 staff"]},
-  "focus": ["Dental group"],
-  "options": {"invert": ["Incidents per 100 staff"]}
+  "data": [{"rep": "Dana R.", "Pipeline created ($k)": 2150, "Win rate (%)": 35, "Avg deal ($k)": 17.5, "Cycle (days)": 58, "Quota attainment (%)": 116}, {"rep": "Avery B.", "Pipeline created ($k)": 2033, "Win rate (%)": 19, "Avg deal ($k)": 14.8, "Cycle (days)": 96, "Quota attainment (%)": 60}],
+  "encoding": {"label": "rep", "columns": ["Pipeline created ($k)", "Win rate (%)", "Avg deal ($k)", "Cycle (days)", "Quota attainment (%)"]},
+  "focus": ["Dana R."],
+  "options": {"invert": ["Cycle (days)"], "callout_space": 215, "zero": ["Pipeline created ($k)", "Win rate (%)", "Avg deal ($k)", "Quota attainment (%)"]}
 }
 ```
 
@@ -31,6 +31,7 @@ Data is wide: one row per observation (one line each).
 | Option | Default | Effect |
 |---|---|---|
 | `invert` | `[]` | Axis columns to flip so "better" is up on every axis; marked "inverted ↑ better" under the axis |
+| `zero` | `[]` | Axis columns whose scale starts at zero (or `true` for every axis); use it for rate and money axes |
 | `callout_space` | `0` | Pixels reserved on the right for annotations |
 
 `focus` takes a group (its lines `accent`, the rest `muted`) or a line's label (that line `accent` and named at its right end). Without a focus, groups take the series palette and each is named at its median end.

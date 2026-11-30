@@ -11,11 +11,12 @@
 ```json
 {
   "type": "density-2d",
-  "title": "Deals come in two kinds: fast and small, or slow and large",
+  "title": "Most new leads fit our customer profile but have barely engaged",
   "source": "Illustrative data",
-  "data": [{"cycle_days": 28.4, "deal_k": 11.2}, {"cycle_days": 97.0, "deal_k": 64.5}],
-  "encoding": {"x": "cycle_days", "y": "deal_k"},
-  "options": {"show_points": true, "bw_adjust": 1.5, "y_format": {"prefix": "$", "suffix": "k"}}
+  "data": [{"fit_score": 77, "engagement_score": 18}, {"fit_score": 62, "engagement_score": 20}],
+  "encoding": {"x": "fit_score", "y": "engagement_score"},
+  "focus": ["peak"],
+  "options": {"x_title": "Fit score", "y_title": "Engagement score", "x_format": "int", "y_format": "int", "show_points": true, "bw_adjust": 1.3}
 }
 ```
 

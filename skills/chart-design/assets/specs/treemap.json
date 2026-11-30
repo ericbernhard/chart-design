@@ -1,35 +1,94 @@
 {
   "type": "treemap",
-  "title": "One analytics warehouse costs more than all of networking",
-  "subtitle": "Monthly cloud spend by area and service, September. Tile area is spend.",
+  "title": "Analytics is a $6.1M product line, and two thirds of it comes from Enterprise",
+  "subtitle": "Annual recurring revenue by customer segment and product line, October 31, 2026.",
   "source": "Illustrative data",
-  "units": "USD per month",
-  "period": "September 2026",
+  "units": "US dollars of ARR",
+  "period": "October 2026",
+  "size": "doc-wide",
   "data": [
-    {"area": "Compute", "service": "App servers", "usd": 68200},
-    {"area": "Compute", "service": "Batch jobs", "usd": 31400},
-    {"area": "Compute", "service": "Kubernetes nodes", "usd": 27800},
-    {"area": "Compute", "service": "Serverless", "usd": 9100},
-    {"area": "Compute", "service": "GPU inference", "usd": 22600},
-    {"area": "Data", "service": "Analytics warehouse", "usd": 54300},
-    {"area": "Data", "service": "Primary database", "usd": 29700},
-    {"area": "Data", "service": "Read replicas", "usd": 12400},
-    {"area": "Data", "service": "Search cluster", "usd": 10800},
-    {"area": "Data", "service": "Cache", "usd": 5200},
-    {"area": "Storage", "service": "Object storage", "usd": 21900},
-    {"area": "Storage", "service": "Backups", "usd": 11300},
-    {"area": "Storage", "service": "Block volumes", "usd": 8700},
-    {"area": "Storage", "service": "Archive", "usd": 2100},
-    {"area": "Networking", "service": "Data egress", "usd": 24100},
-    {"area": "Networking", "service": "Load balancers", "usd": 7600},
-    {"area": "Networking", "service": "CDN", "usd": 6900},
-    {"area": "Networking", "service": "NAT gateways", "usd": 4800},
-    {"area": "Observability", "service": "Logs", "usd": 14600},
-    {"area": "Observability", "service": "Metrics", "usd": 6300},
-    {"area": "Observability", "service": "Tracing", "usd": 3100}
+    {
+      "segment": "Enterprise",
+      "product": "Core platform",
+      "arr": 9800000
+    },
+    {
+      "segment": "Enterprise",
+      "product": "Analytics",
+      "arr": 4100000
+    },
+    {
+      "segment": "Enterprise",
+      "product": "Automation",
+      "arr": 2300000
+    },
+    {
+      "segment": "Enterprise",
+      "product": "Support",
+      "arr": 1600000
+    },
+    {
+      "segment": "Mid-Market",
+      "product": "Core platform",
+      "arr": 9600000
+    },
+    {
+      "segment": "Mid-Market",
+      "product": "Analytics",
+      "arr": 1500000
+    },
+    {
+      "segment": "Mid-Market",
+      "product": "Automation",
+      "arr": 1900000
+    },
+    {
+      "segment": "Mid-Market",
+      "product": "Support",
+      "arr": 600000
+    },
+    {
+      "segment": "SMB",
+      "product": "Core platform",
+      "arr": 7200000
+    },
+    {
+      "segment": "SMB",
+      "product": "Analytics",
+      "arr": 500000
+    },
+    {
+      "segment": "SMB",
+      "product": "Automation",
+      "arr": 1400000
+    },
+    {
+      "segment": "SMB",
+      "product": "Support",
+      "arr": 300000
+    }
   ],
-  "encoding": {"levels": ["area", "service"], "value": "usd"},
-  "format": {"kind": "si", "prefix": "$", "precision": 1},
-  "focus": ["Analytics warehouse"],
-  "annotations": [{"target": "Analytics warehouse", "text": "Nightly full-table rebuilds; incremental loads would cut this by about half", "dy": -100, "width": 200}]
+  "encoding": {
+    "levels": [
+      "segment",
+      "product"
+    ],
+    "value": "arr"
+  },
+  "format": {
+    "kind": "si",
+    "prefix": "$",
+    "precision": 1
+  },
+  "focus": [
+    "Enterprise / Analytics"
+  ],
+  "annotations": [
+    {
+      "target": "Enterprise / Analytics",
+      "text": "Attached to 58% of Enterprise accounts, against 11% in SMB",
+      "dy": -60,
+      "width": 200
+    }
+  ]
 }

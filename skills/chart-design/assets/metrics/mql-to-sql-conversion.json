@@ -1,0 +1,22 @@
+{
+  "type": "lollipop",
+  "eyebrow": "Marketing · MQL to SQL conversion",
+  "title": "Partner MQLs become SQLs at twice the rate of paid social",
+  "subtitle": "Share of MQLs accepted by sales as SQLs within 30 days, by source channel, Jun-Nov 2026. All channels: 40%.",
+  "source": "Illustrative data",
+  "units": "% of MQLs",
+  "period": "Jun-Nov 2026",
+  "data": [
+    {"channel": "Partners", "rate": 0.52},
+    {"channel": "Events", "rate": 0.44},
+    {"channel": "Webinars", "rate": 0.41},
+    {"channel": "Organic", "rate": 0.38},
+    {"channel": "Paid search", "rate": 0.33},
+    {"channel": "Content", "rate": 0.29},
+    {"channel": "Paid social", "rate": 0.24}
+  ],
+  "encoding": {"x": "channel", "y": "rate"},
+  "focus": ["Partners", "Paid social"],
+  "options": {"sort": "desc"},
+  "format": "pct"
+}

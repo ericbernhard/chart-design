@@ -1,0 +1,23 @@
+{
+  "type": "line",
+  "eyebrow": "Sales · Win rate",
+  "title": "Win rate climbed from 21% to 29% in two years",
+  "subtitle": "Closed-won deals as a share of all closed deals (won + lost), by quarter, Q1 2025 to Q4 2026 (QTD).",
+  "source": "Illustrative data",
+  "units": "% of closed deals",
+  "period": "Q1 2025 - Q4 2026",
+  "data": [
+    {"quarter": "2025-01", "win_rate": 0.21},
+    {"quarter": "2025-04", "win_rate": 0.22},
+    {"quarter": "2025-07", "win_rate": 0.2},
+    {"quarter": "2025-10", "win_rate": 0.23},
+    {"quarter": "2026-01", "win_rate": 0.24},
+    {"quarter": "2026-04", "win_rate": 0.26},
+    {"quarter": "2026-07", "win_rate": 0.27},
+    {"quarter": "2026-10", "win_rate": 0.29}
+  ],
+  "encoding": {"x": "quarter", "y": "win_rate"},
+  "annotations": [{"target": "2026-01", "text": "New discovery playbook rolled out", "dx": -10, "dy": -70}],
+  "options": {"series_label": "Win rate", "value_title": "Win rate"},
+  "format": "pct"
+}

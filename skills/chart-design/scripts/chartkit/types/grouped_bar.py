@@ -34,13 +34,25 @@ def render(ctx) -> None:
         _vertical(ctx, cats, series, cells, color, vmin, vmax)
 
 
-def _vertical(ctx, cats, series, cells, color, vmin, vmax) -> None:
+def _vertical_layout(ctx, cats, series, vmin, vmax):
     plot = ctx.plot_rect(left=64, right=24, top=52, bottom=36)
     y = Linear([vmin, vmax], [plot.y1, plot.y], zero=True)
     plot.x = 24 + axes.tick_label_width(ctx, y) + 12
     plot.w = ctx.W - plot.x - 24
     outer = Band(cats, [plot.x, plot.x1], padding_inner=0.28, padding_outer=0.12)
     inner = Band(series, [0, outer.bandwidth], padding_inner=0.08, padding_outer=0)
+    return plot, y, outer, inner
+
+
+def _vertical(ctx, cats, series, cells, color, vmin, vmax) -> None:
+    plot, y, outer, inner = _vertical_layout(ctx, cats, series, vmin, vmax)
+    # series names over the first cluster when they fit, else a legend; a legend needs its
+    # band reserved before layout, so register it and lay out again
+    direct = all(sans_w(s, FONT_LABEL - 1) <= inner.step + 2 for s in series)
+    if not direct:
+        for s in series:
+            ctx.legend(s, color(s))
+        plot, y, outer, inner = _vertical_layout(ctx, cats, series, vmin, vmax)
     axes.y_linear(ctx, y, plot)
     if ctx.opt.get("value_title"):  # left-aligned: axes.y_linear's right-anchored title overruns a narrow gutter
         axes.axis_title(ctx, ctx.opt["value_title"], 24, plot.y - 36)
@@ -64,17 +76,13 @@ def _vertical(ctx, cats, series, cells, color, vmin, vmax) -> None:
         top = min(y(cells[(c, s)]) for s in series if (c, s) in cells)
         ctx.anchor(c, outer.center(c), top - 20)
     axes.baseline(ctx, plot, y=y0)
-    # series names over the first cluster when they fit, else a legend
     first = cats[0]
-    if all(sans_w(s, FONT_LABEL - 1) <= inner.step + 2 for s in series):
+    if direct:
         for s in series:
             cx = outer(first) + inner(s) + inner.bandwidth / 2
             ctx.add_overlay(ctx.label(cx, plot.y - 16, s, size=FONT_LABEL - 1, role=color(s), anchor="middle"))
             ctx.add(svg.el("line", x1=float(cx), x2=float(cx), y1=float(plot.y - 12), y2=float(plot.y - 4),
                            stroke=ctx.c("rule-solid"), stroke_width=1))
-    else:
-        for s in series:
-            ctx.legend(s, color(s))
 
 
 def _horizontal(ctx, cats, series, cells, color, vmin, vmax) -> None:

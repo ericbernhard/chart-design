@@ -1,64 +1,221 @@
 {
   "type": "arc-diagram",
-  "title": "Every customer-facing service calls auth on every request",
-  "subtitle": "Internal calls per second between 14 services at weekday peak. Arc width is call volume.",
+  "title": "One in four new customers goes from onboarding straight to Support, with no CSM",
+  "subtitle": "Accounts and deals handed from one team to another per month, from first meeting to support, October. Arc width is handoffs; Mid = Mid-Market, Ent = Enterprise, SE = solutions engineering.",
   "source": "Illustrative data",
-  "units": "calls per second",
-  "period": "Peak hour, November 2026",
-  "data": {
-    "nodes": [
-      {"id": "gateway", "group": "Edge"},
-      {"id": "cdn", "group": "Edge"},
-      {"id": "auth", "group": "Core"},
-      {"id": "users", "group": "Core"},
-      {"id": "config", "group": "Core"},
-      {"id": "catalog", "group": "Commerce"},
-      {"id": "cart", "group": "Commerce"},
-      {"id": "orders", "group": "Commerce"},
-      {"id": "payments", "group": "Commerce"},
-      {"id": "inventory", "group": "Commerce"},
-      {"id": "queue", "group": "Async"},
-      {"id": "email", "group": "Async"},
-      {"id": "analytics", "group": "Async"},
-      {"id": "search", "group": "Async"}
-    ],
-    "links": [
-      {"source": "gateway", "target": "auth", "value": 90},
-      {"source": "gateway", "target": "catalog", "value": 60},
-      {"source": "gateway", "target": "cart", "value": 40},
-      {"source": "gateway", "target": "orders", "value": 35},
-      {"source": "cdn", "target": "gateway", "value": 50},
-      {"source": "auth", "target": "users", "value": 70},
-      {"source": "auth", "target": "config", "value": 20},
-      {"source": "cart", "target": "auth", "value": 30},
-      {"source": "orders", "target": "auth", "value": 28},
-      {"source": "payments", "target": "auth", "value": 25},
-      {"source": "catalog", "target": "auth", "value": 22},
-      {"source": "search", "target": "auth", "value": 12},
-      {"source": "catalog", "target": "search", "value": 45},
-      {"source": "cart", "target": "inventory", "value": 22},
-      {"source": "orders", "target": "payments", "value": 26},
-      {"source": "orders", "target": "inventory", "value": 18},
-      {"source": "orders", "target": "queue", "value": 24},
-      {"source": "queue", "target": "email", "value": 15},
-      {"source": "queue", "target": "analytics", "value": 20},
-      {"source": "users", "target": "config", "value": 8},
-      {"source": "catalog", "target": "inventory", "value": 12},
-      {"source": "search", "target": "analytics", "value": 6},
-      {"source": "payments", "target": "queue", "value": 10}
-    ]
-  },
+  "units": "handoffs per month",
+  "period": "October 2026",
   "format": "int",
+  "size": "doc-wide",
+  "options": {
+    "order": "data"
+  },
   "focus": [
-    "auth"
+    "Onboarding"
   ],
   "annotations": [
     {
-      "target": "auth",
-      "text": "Each service re-checks the session token instead of trusting the gateway",
+      "target": "Onboarding",
+      "text": "Accounts under 10 seats have no named CSM, so onboarding passes them to the support queue",
       "dx": 24,
-      "dy": -250,
+      "dy": -280,
       "width": 250
     }
-  ]
+  ],
+  "data": {
+    "nodes": [
+      {
+        "id": "SDR West",
+        "label": "SDR West",
+        "group": "SDR"
+      },
+      {
+        "id": "SDR Central",
+        "label": "SDR Central",
+        "group": "SDR"
+      },
+      {
+        "id": "SDR East",
+        "label": "SDR East",
+        "group": "SDR"
+      },
+      {
+        "id": "AE SMB",
+        "label": "AE SMB",
+        "group": "Sales"
+      },
+      {
+        "id": "AE Mid-Market",
+        "label": "AE Mid",
+        "group": "Sales"
+      },
+      {
+        "id": "AE Enterprise",
+        "label": "AE Ent",
+        "group": "Sales"
+      },
+      {
+        "id": "Solutions eng.",
+        "label": "SE",
+        "group": "Sales"
+      },
+      {
+        "id": "Onboarding",
+        "label": "Onboarding",
+        "group": "Customer success"
+      },
+      {
+        "id": "CSM SMB",
+        "label": "CSM SMB",
+        "group": "Customer success"
+      },
+      {
+        "id": "CSM Mid-Market",
+        "label": "CSM Mid",
+        "group": "Customer success"
+      },
+      {
+        "id": "CSM Enterprise",
+        "label": "CSM Ent",
+        "group": "Customer success"
+      },
+      {
+        "id": "Support T1",
+        "label": "Support T1",
+        "group": "Support"
+      },
+      {
+        "id": "Support T2",
+        "label": "Support T2",
+        "group": "Support"
+      }
+    ],
+    "links": [
+      {
+        "source": "SDR West",
+        "target": "AE SMB",
+        "value": 40
+      },
+      {
+        "source": "SDR West",
+        "target": "AE Mid-Market",
+        "value": 22
+      },
+      {
+        "source": "SDR West",
+        "target": "AE Enterprise",
+        "value": 6
+      },
+      {
+        "source": "SDR Central",
+        "target": "AE SMB",
+        "value": 35
+      },
+      {
+        "source": "SDR Central",
+        "target": "AE Mid-Market",
+        "value": 25
+      },
+      {
+        "source": "SDR Central",
+        "target": "AE Enterprise",
+        "value": 5
+      },
+      {
+        "source": "SDR East",
+        "target": "AE SMB",
+        "value": 45
+      },
+      {
+        "source": "SDR East",
+        "target": "AE Mid-Market",
+        "value": 28
+      },
+      {
+        "source": "SDR East",
+        "target": "AE Enterprise",
+        "value": 8
+      },
+      {
+        "source": "AE SMB",
+        "target": "Solutions eng.",
+        "value": 4
+      },
+      {
+        "source": "AE Mid-Market",
+        "target": "Solutions eng.",
+        "value": 18
+      },
+      {
+        "source": "AE Enterprise",
+        "target": "Solutions eng.",
+        "value": 15
+      },
+      {
+        "source": "AE SMB",
+        "target": "Onboarding",
+        "value": 25
+      },
+      {
+        "source": "AE Mid-Market",
+        "target": "Onboarding",
+        "value": 14
+      },
+      {
+        "source": "AE Enterprise",
+        "target": "Onboarding",
+        "value": 5
+      },
+      {
+        "source": "Onboarding",
+        "target": "CSM SMB",
+        "value": 18
+      },
+      {
+        "source": "Onboarding",
+        "target": "CSM Mid-Market",
+        "value": 10
+      },
+      {
+        "source": "Onboarding",
+        "target": "CSM Enterprise",
+        "value": 5
+      },
+      {
+        "source": "Onboarding",
+        "target": "Support T1",
+        "value": 11
+      },
+      {
+        "source": "CSM SMB",
+        "target": "Support T1",
+        "value": 30
+      },
+      {
+        "source": "CSM Mid-Market",
+        "target": "Support T1",
+        "value": 18
+      },
+      {
+        "source": "CSM Enterprise",
+        "target": "Support T2",
+        "value": 9
+      },
+      {
+        "source": "Support T1",
+        "target": "Support T2",
+        "value": 25
+      },
+      {
+        "source": "CSM Mid-Market",
+        "target": "AE Mid-Market",
+        "value": 6
+      },
+      {
+        "source": "CSM Enterprise",
+        "target": "AE Enterprise",
+        "value": 4
+      }
+    ]
+  }
 }

@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chart Design gallery</title>
-  <meta name="description" content="52 editorial chart types rendered as self-contained HTML + SVG.">
+  <meta name="description" content="Sales, Marketing and Operations dashboards, a metric playbook and 52 chart types, rendered as self-contained HTML + SVG.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    :root{--paper:#fcfcfb;--paper-2:#f3f3f1;--ink:#1f2328;--muted:#4a5260;--soft:#5b6370;--rule:rgba(31,35,40,0.10);--accent:#c2410c;--font-title:'Newsreader', 'Iowan Old Style', Georgia, serif;--font-sans:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;--font-mono:'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;color-scheme:light dark}
-    @media (prefers-color-scheme: dark){:root{--paper:#16181b;--paper-2:#202329;--ink:#eceef0;--muted:#b4bac3;--soft:#9aa1ab;--rule:rgba(236,238,240,0.12);--accent:#fb8c52;}}
+    :root{--paper:#ffffff;--paper-2:#f8fafc;--ink:#1f2937;--muted:#64748b;--soft:#5b6474;--rule:rgba(31,41,55,0.10);--accent:#1b1464;--font-title:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;--font-sans:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;--font-mono:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;color-scheme:light dark}
+    @media (prefers-color-scheme: dark){:root{--paper:#0f172a;--paper-2:#1e293b;--ink:#f1f5f9;--muted:#94a3b8;--soft:#9aa5b8;--rule:rgba(241,245,249,0.12);--accent:#a5b4fc;}}
     body{background:var(--paper);color:var(--ink);font-family:var(--font-sans);line-height:1.5}
     .wrap{max-width:1240px;margin:0 auto;padding:3.5rem 16px 4rem}
     .eyebrow{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
-    h1{font-family:var(--font-title);font-weight:400;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.02em;line-height:1.1;margin:.4rem 0 .8rem}
+    h1{font-family:var(--font-title);font-weight:650;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.02em;line-height:1.1;margin:.4rem 0 .8rem}
     .lede{max-width:62ch;color:var(--muted);font-size:1.05rem}
     .lede code{font-family:var(--font-mono);font-size:.9em;background:var(--paper-2);padding:.1em .35em;border-radius:4px}
     .toc{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0 1rem}
@@ -23,9 +23,11 @@
     .toc span{color:var(--soft)}
     section{margin-top:3rem}
     section header{border-top:1px solid var(--rule);padding-top:1rem;margin-bottom:1.25rem;display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap}
-    h2{font-family:var(--font-title);font-weight:400;font-size:1.6rem}
+    h2{font-family:var(--font-title);font-weight:600;font-size:1.5rem}
     section header p{color:var(--muted)}
     .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.25rem}
+    .grid.dash{grid-template-columns:repeat(auto-fill,minmax(360px,1fr))}
+    section header code{font-family:var(--font-mono);font-size:.9em;background:var(--paper-2);padding:.1em .35em;border-radius:4px}
     .card{border:1px solid var(--rule);border-radius:6px;background:var(--paper);overflow:hidden;display:flex;flex-direction:column}
     .thumb{display:block;background:var(--paper);border-bottom:1px solid var(--rule)}
     .thumb img{display:block;width:100%;height:auto}
@@ -41,13 +43,367 @@
 <body>
   <main class="wrap">
     <p class="eyebrow">Chart Design · gallery</p>
-    <h1>52 chart types, one honest design system</h1>
-    <p class="lede">Every chart here is one self-contained HTML file with inline SVG, rendered from a JSON spec by
-    <code>scripts/render.py</code>. Marks are proportional to their values by construction and checked by
-    <code>verify_marks.py</code>. Thumbnails follow your light or dark setting; each card links to the light, dark and full
-    editorial variants and the type reference.</p>
-    <nav class="toc" aria-label="Chart families"><a href="#f-distribution">Distribution <span>6</span></a><a href="#f-correlation">Correlation <span>10</span></a><a href="#f-ranking">Ranking <span>7</span></a><a href="#f-part-to-whole">Part-to-whole <span>4</span></a><a href="#f-evolution">Evolution <span>9</span></a><a href="#f-hierarchy">Hierarchy <span>4</span></a><a href="#f-network">Network <span>4</span></a><a href="#f-flow">Flow <span>1</span></a><a href="#f-map">Map <span>5</span></a><a href="#f-process">Process <span>2</span></a></nav>
-    <section id="f-distribution"><header><h2>Distribution</h2><p>How one numeric variable is spread, alone or by group.</p></header><div class="grid">
+    <h1>Sales, Marketing and Operations metrics, charted one honest way</h1>
+    <p class="lede">Ready-made dashboards, a playbook that maps each business metric to its chart, and the 52
+    chart types underneath. Every page is one self-contained HTML file with inline SVG, rendered from a JSON spec by
+    <code>scripts/render.py</code> or <code>scripts/render_dashboard.py</code>. Marks are proportional to their values by
+    construction and checked by <code>verify_marks.py</code>; value axes start at zero. Thumbnails follow your light or
+    dark setting.</p>
+    <nav class="toc" aria-label="Sections"><a href="#dashboards">Dashboards <span>3</span></a><a href="#m-sales">Sales metrics <span>14</span></a><a href="#m-marketing">Marketing metrics <span>13</span></a><a href="#m-operations">Operations metrics <span>13</span></a><a href="#f-distribution">Distribution <span>6</span></a><a href="#f-correlation">Correlation <span>10</span></a><a href="#f-ranking">Ranking <span>7</span></a><a href="#f-part-to-whole">Part-to-whole <span>4</span></a><a href="#f-evolution">Evolution <span>9</span></a><a href="#f-hierarchy">Hierarchy <span>4</span></a><a href="#f-network">Network <span>4</span></a><a href="#f-flow">Flow <span>1</span></a><a href="#f-map">Map <span>5</span></a><a href="#f-process">Process <span>2</span></a></nav>
+    <section id="dashboards"><header><h2>Dashboards</h2><p>KPI tiles and chart panels on one page, rendered by <code>render_dashboard.py</code>.</p></header><div class="grid dash">
+      <article class="card wide" id="dashboard-sales">
+        <a class="thumb" href="dashboard-sales.html" aria-label="Sales dashboard, light">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/dashboard-sales-dark.png">
+            <img src="thumbs/dashboard-sales.png" alt="Sales dashboard preview" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Sales dashboard</h3>
+        <p>Q3 bookings beat plan by 8%, and Net New carried two thirds of it</p>
+        <nav><a href="dashboard-sales.html">light</a><a href="dashboard-sales-dark.html">dark</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/dashboards/sales.json">spec</a></nav>
+      </article>
+      <article class="card wide" id="dashboard-marketing">
+        <a class="thumb" href="dashboard-marketing.html" aria-label="Marketing dashboard, light">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/dashboard-marketing-dark.png">
+            <img src="thumbs/dashboard-marketing.png" alt="Marketing dashboard preview" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Marketing dashboard</h3>
+        <p>Marketing sourced $9.8M of pipeline, 9% over goal, at a lower cost per customer</p>
+        <nav><a href="dashboard-marketing.html">light</a><a href="dashboard-marketing-dark.html">dark</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/dashboards/marketing.json">spec</a></nav>
+      </article>
+      <article class="card wide" id="dashboard-operations">
+        <a class="thumb" href="dashboard-operations.html" aria-label="Operations dashboard, light">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="thumbs/dashboard-operations-dark.png">
+            <img src="thumbs/dashboard-operations.png" alt="Operations dashboard preview" loading="lazy" width="640" height="360">
+          </picture>
+        </a>
+        <h3>Operations dashboard</h3>
+        <p>NRR reached 112% in Q3, up 5 points on a year ago, while churn fell</p>
+        <nav><a href="dashboard-operations.html">light</a><a href="dashboard-operations-dark.html">dark</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/dashboards/operations.json">spec</a></nav>
+      </article></div></section><section id="m-sales"><header><h2>Sales metrics</h2><p>Bookings, pipeline, win rate, deal size, cycle, quota.</p></header><div class="grid">
+      <article class="card" id="metric-average-deal-size">
+        <a class="thumb" href="metrics/average-deal-size.html" aria-label="Average deal size (ACV)">
+          <img src="thumbs/metric-average-deal-size.png" alt="Average deal size (ACV) chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Average deal size (ACV)</h3>
+        <p>Histogram: Half of new deals are under $15k, but a long tail lifts the average to $18k</p>
+        <nav><a href="metrics/average-deal-size.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/average-deal-size.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-bookings-vs-quota">
+        <a class="thumb" href="metrics/bookings-vs-quota.html" aria-label="Bookings vs quota">
+          <img src="thumbs/metric-bookings-vs-quota.png" alt="Bookings vs quota chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Bookings vs quota</h3>
+        <p>Bullet graph: Central closed 64% of its Q3 quota; every other region hit 100%</p>
+        <nav><a href="metrics/bookings-vs-quota.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/bookings-vs-quota.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-deal-slippage">
+        <a class="thumb" href="metrics/deal-slippage.html" aria-label="Deal slippage">
+          <img src="thumbs/metric-deal-slippage.png" alt="Deal slippage chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Deal slippage</h3>
+        <p>Percent stacked bar chart: A third of Q3 commit deals slipped to a later quarter, up from a fifth a year ago</p>
+        <nav><a href="metrics/deal-slippage.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/deal-slippage.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-forecast-vs-actual">
+        <a class="thumb" href="metrics/forecast-vs-actual.html" aria-label="Forecast vs actual">
+          <img src="thumbs/metric-forecast-vs-actual.png" alt="Forecast vs actual chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Forecast vs actual</h3>
+        <p>Dot plot: Q2 was the one quarter in five that missed its forecast, by 10%</p>
+        <nav><a href="metrics/forecast-vs-actual.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/forecast-vs-actual.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-net-new-expansion-bookings">
+        <a class="thumb" href="metrics/net-new-expansion-bookings.html" aria-label="Net new + expansion bookings">
+          <img src="thumbs/metric-net-new-expansion-bookings.png" alt="Net new + expansion bookings chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Net new + expansion bookings</h3>
+        <p>Stacked bar chart: Expansion passed new business for the first time in Q3</p>
+        <nav><a href="metrics/net-new-expansion-bookings.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/net-new-expansion-bookings.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-pipeline-by-stage">
+        <a class="thumb" href="metrics/pipeline-by-stage.html" aria-label="Pipeline by stage">
+          <img src="thumbs/metric-pipeline-by-stage.png" alt="Pipeline by stage chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Pipeline by stage</h3>
+        <p>Bar chart: Six of every ten open pipeline dollars are still in the first two stages</p>
+        <nav><a href="metrics/pipeline-by-stage.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/pipeline-by-stage.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-pipeline-coverage">
+        <a class="thumb" href="metrics/pipeline-coverage.html" aria-label="Pipeline coverage">
+          <img src="thumbs/metric-pipeline-coverage.png" alt="Pipeline coverage chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Pipeline coverage</h3>
+        <p>Bullet graph: Central enters Q1 with 1.8x pipeline coverage, short of the 3x it needs</p>
+        <nav><a href="metrics/pipeline-coverage.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/pipeline-coverage.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-pipeline-created-by-source">
+        <a class="thumb" href="metrics/pipeline-created-by-source.html" aria-label="Pipeline created by source">
+          <img src="thumbs/metric-pipeline-created-by-source.png" alt="Pipeline created by source chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Pipeline created by source</h3>
+        <p>Bar chart: Outbound and events created nearly half of this year&#x27;s new pipeline</p>
+        <nav><a href="metrics/pipeline-created-by-source.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/pipeline-created-by-source.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-quota-attainment-by-rep">
+        <a class="thumb" href="metrics/quota-attainment-by-rep.html" aria-label="Quota attainment by rep">
+          <img src="thumbs/metric-quota-attainment-by-rep.png" alt="Quota attainment by rep chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Quota attainment by rep</h3>
+        <p>Bullet graph: Five of twelve reps are at or above quota; two are below 60%</p>
+        <nav><a href="metrics/quota-attainment-by-rep.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/quota-attainment-by-rep.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-rep-activity-vs-meetings">
+        <a class="thumb" href="metrics/rep-activity-vs-meetings.html" aria-label="Rep activity vs meetings">
+          <img src="thumbs/metric-rep-activity-vs-meetings.png" alt="Rep activity vs meetings chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Rep activity vs meetings</h3>
+        <p>Scatter plot: More activity did not book more meetings: the top two bookers log average volume</p>
+        <nav><a href="metrics/rep-activity-vs-meetings.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/rep-activity-vs-meetings.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-sales-cycle-length">
+        <a class="thumb" href="metrics/sales-cycle-length.html" aria-label="Sales cycle length">
+          <img src="thumbs/metric-sales-cycle-length.png" alt="Sales cycle length chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Sales cycle length</h3>
+        <p>Box plot: Enterprise deals take more than three times as long to close as SMB deals</p>
+        <nav><a href="metrics/sales-cycle-length.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/sales-cycle-length.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-stage-conversion">
+        <a class="thumb" href="metrics/stage-conversion.html" aria-label="Stage conversion">
+          <img src="thumbs/metric-stage-conversion.png" alt="Stage conversion chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Stage conversion</h3>
+        <p>Grouped bar chart: Demo-to-proposal conversion fell from 58% to 44%; every other step held or improved</p>
+        <nav><a href="metrics/stage-conversion.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/stage-conversion.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-win-loss-reasons">
+        <a class="thumb" href="metrics/win-loss-reasons.html" aria-label="Win/loss reasons">
+          <img src="thumbs/metric-win-loss-reasons.png" alt="Win/loss reasons chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Win/loss reasons</h3>
+        <p>Bar chart: No decision, not price, cost us the most deals this year</p>
+        <nav><a href="metrics/win-loss-reasons.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/win-loss-reasons.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-win-rate">
+        <a class="thumb" href="metrics/win-rate.html" aria-label="Win rate">
+          <img src="thumbs/metric-win-rate.png" alt="Win rate chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Win rate</h3>
+        <p>Line chart: Win rate climbed from 21% to 29% in two years</p>
+        <nav><a href="metrics/win-rate.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/win-rate.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article></div></section><section id="m-marketing"><header><h2>Marketing metrics</h2><p>MQLs, conversion, CAC, sourced pipeline, campaigns, traffic.</p></header><div class="grid">
+      <article class="card" id="metric-cac-by-channel">
+        <a class="thumb" href="metrics/cac-by-channel.html" aria-label="CAC by channel">
+          <img src="thumbs/metric-cac-by-channel.png" alt="CAC by channel chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>CAC by channel</h3>
+        <p>Bar chart: Events cost $31k to win a customer, six times what organic costs</p>
+        <nav><a href="metrics/cac-by-channel.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/cac-by-channel.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-cac-payback">
+        <a class="thumb" href="metrics/cac-payback.html" aria-label="CAC payback">
+          <img src="thumbs/metric-cac-payback.png" alt="CAC payback chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>CAC payback</h3>
+        <p>Slope chart: Enterprise CAC payback stretched from 24 to 31 months</p>
+        <nav><a href="metrics/cac-payback.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/cac-payback.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-campaign-roi">
+        <a class="thumb" href="metrics/campaign-roi.html" aria-label="Campaign ROI">
+          <img src="thumbs/metric-campaign-roi.png" alt="Campaign ROI chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Campaign ROI</h3>
+        <p>Bar chart: Webinars returned $4 for every $1 spent; paid social lost a third of its spend</p>
+        <nav><a href="metrics/campaign-roi.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/campaign-roi.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-campaign-spend-vs-pipeline">
+        <a class="thumb" href="metrics/campaign-spend-vs-pipeline.html" aria-label="Campaign spend vs pipeline">
+          <img src="thumbs/metric-campaign-spend-vs-pipeline.png" alt="Campaign spend vs pipeline chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Campaign spend vs pipeline</h3>
+        <p>Scatter plot: The two regional summits returned twice the pipeline of a trade show that cost more</p>
+        <nav><a href="metrics/campaign-spend-vs-pipeline.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/campaign-spend-vs-pipeline.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-cost-per-lead">
+        <a class="thumb" href="metrics/cost-per-lead.html" aria-label="Cost per lead">
+          <img src="thumbs/metric-cost-per-lead.png" alt="Cost per lead chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Cost per lead</h3>
+        <p>Multi-line chart: Paid social leads got 60% cheaper while every other channel held flat</p>
+        <nav><a href="metrics/cost-per-lead.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/cost-per-lead.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-email-engagement-by-send-time">
+        <a class="thumb" href="metrics/email-engagement-by-send-time.html" aria-label="Email engagement by send time">
+          <img src="thumbs/metric-email-engagement-by-send-time.png" alt="Email engagement by send time chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Email engagement by send time</h3>
+        <p>Heatmap: Tuesday and Wednesday mornings get twice the clicks of Friday afternoons</p>
+        <nav><a href="metrics/email-engagement-by-send-time.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/email-engagement-by-send-time.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-full-funnel-conversion">
+        <a class="thumb" href="metrics/full-funnel-conversion.html" aria-label="Full-funnel conversion">
+          <img src="thumbs/metric-full-funnel-conversion.png" alt="Full-funnel conversion chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Full-funnel conversion</h3>
+        <p>Funnel chart: Two of every three leads never reach MQL, the biggest drop in the funnel</p>
+        <nav><a href="metrics/full-funnel-conversion.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/full-funnel-conversion.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-lead-velocity">
+        <a class="thumb" href="metrics/lead-velocity.html" aria-label="Lead velocity rate">
+          <img src="thumbs/metric-lead-velocity.png" alt="Lead velocity rate chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Lead velocity rate</h3>
+        <p>Bar chart: Qualified leads grew in 9 of 11 months; August fell 11% after the paid social cut</p>
+        <nav><a href="metrics/lead-velocity.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/lead-velocity.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-marketing-sourced-pipeline-share">
+        <a class="thumb" href="metrics/marketing-sourced-pipeline-share.html" aria-label="Marketing-sourced pipeline share">
+          <img src="thumbs/metric-marketing-sourced-pipeline-share.png" alt="Marketing-sourced pipeline share chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Marketing-sourced pipeline share</h3>
+        <p>Percent stacked area chart: Marketing now sources 59% of new pipeline, up from 45% two years ago</p>
+        <nav><a href="metrics/marketing-sourced-pipeline-share.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/marketing-sourced-pipeline-share.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-mql-to-sql-conversion">
+        <a class="thumb" href="metrics/mql-to-sql-conversion.html" aria-label="MQL to SQL conversion">
+          <img src="thumbs/metric-mql-to-sql-conversion.png" alt="MQL to SQL conversion chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>MQL to SQL conversion</h3>
+        <p>Lollipop chart: Partner MQLs become SQLs at twice the rate of paid social</p>
+        <nav><a href="metrics/mql-to-sql-conversion.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/mql-to-sql-conversion.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-mqls-by-channel">
+        <a class="thumb" href="metrics/mqls-by-channel.html" aria-label="MQLs by channel">
+          <img src="thumbs/metric-mqls-by-channel.png" alt="MQLs by channel chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>MQLs by channel</h3>
+        <p>Small multiples: Webinar MQLs nearly tripled this year while paid social fell 43%</p>
+        <nav><a href="metrics/mqls-by-channel.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/mqls-by-channel.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-webinar-registered-vs-attended">
+        <a class="thumb" href="metrics/webinar-registered-vs-attended.html" aria-label="Webinar registered vs attended">
+          <img src="thumbs/metric-webinar-registered-vs-attended.png" alt="Webinar registered vs attended chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Webinar registered vs attended</h3>
+        <p>Grouped bar chart: Registrations hit a record in November, but only 31% of registrants attended</p>
+        <nav><a href="metrics/webinar-registered-vs-attended.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/webinar-registered-vs-attended.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-website-traffic-by-source">
+        <a class="thumb" href="metrics/website-traffic-by-source.html" aria-label="Website traffic by source">
+          <img src="thumbs/metric-website-traffic-by-source.png" alt="Website traffic by source chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Website traffic by source</h3>
+        <p>Stacked area chart: Organic search drove nearly all of this year&#x27;s traffic growth</p>
+        <nav><a href="metrics/website-traffic-by-source.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/website-traffic-by-source.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article></div></section><section id="m-operations"><header><h2>Operations metrics</h2><p>Retention, churn, support, SLAs, capacity, cash.</p></header><div class="grid">
+      <article class="card" id="metric-arr-bridge">
+        <a class="thumb" href="metrics/arr-bridge.html" aria-label="ARR bridge">
+          <img src="thumbs/metric-arr-bridge.png" alt="ARR bridge chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>ARR bridge</h3>
+        <p>Bar chart: Churn and contraction took back $3.6M, two thirds of what new business added</p>
+        <nav><a href="metrics/arr-bridge.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/arr-bridge.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-cohort-retention">
+        <a class="thumb" href="metrics/cohort-retention.html" aria-label="Cohort retention">
+          <img src="thumbs/metric-cohort-retention.png" alt="Cohort retention chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Cohort retention</h3>
+        <p>Heatmap: 2026 cohorts keep 94-95% of customers at month 6, the best of any cohort</p>
+        <nav><a href="metrics/cohort-retention.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/cohort-retention.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-csat-nps">
+        <a class="thumb" href="metrics/csat-nps.html" aria-label="CSAT / NPS">
+          <img src="thumbs/metric-csat-nps.png" alt="CSAT / NPS chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>CSAT / NPS</h3>
+        <p>Percent stacked bar chart: A third of SMB customers are detractors, which holds its NPS to 12</p>
+        <nav><a href="metrics/csat-nps.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/csat-nps.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-dso-ar-aging">
+        <a class="thumb" href="metrics/dso-ar-aging.html" aria-label="DSO / AR aging">
+          <img src="thumbs/metric-dso-ar-aging.png" alt="DSO / AR aging chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>DSO / AR aging</h3>
+        <p>Stacked bar chart: Invoices 90+ days past due tripled to $1.2M since June, now 16% of receivables</p>
+        <nav><a href="metrics/dso-ar-aging.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/dso-ar-aging.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-first-response-time">
+        <a class="thumb" href="metrics/first-response-time.html" aria-label="First response time">
+          <img src="thumbs/metric-first-response-time.png" alt="First response time chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>First response time</h3>
+        <p>Histogram: One ticket in six waited past the 4-hour first-response target</p>
+        <nav><a href="metrics/first-response-time.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/first-response-time.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-grr">
+        <a class="thumb" href="metrics/grr.html" aria-label="Gross revenue retention">
+          <img src="thumbs/metric-grr.png" alt="Gross revenue retention chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Gross revenue retention</h3>
+        <p>Bar chart: Revenue losses jumped in July and stayed higher, pulling GRR down to 89%</p>
+        <nav><a href="metrics/grr.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/grr.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-implementation-timeline">
+        <a class="thumb" href="metrics/implementation-timeline.html" aria-label="Implementation timeline">
+          <img src="thumbs/metric-implementation-timeline.png" alt="Implementation timeline chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Implementation timeline</h3>
+        <p>Gantt chart: Go-live moved to Jan 12 because data migration ran four weeks over</p>
+        <nav><a href="metrics/implementation-timeline.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/implementation-timeline.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-logo-churn">
+        <a class="thumb" href="metrics/logo-churn.html" aria-label="Logo churn">
+          <img src="thumbs/metric-logo-churn.png" alt="Logo churn chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Logo churn</h3>
+        <p>Bar chart: Logo churn nearly doubled in July, the month the legacy plan price rose</p>
+        <nav><a href="metrics/logo-churn.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/logo-churn.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-nrr">
+        <a class="thumb" href="metrics/nrr.html" aria-label="Net revenue retention">
+          <img src="thumbs/metric-nrr.png" alt="Net revenue retention chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Net revenue retention</h3>
+        <p>Bullet graph: SMB is the only segment shrinking: its customers&#x27; revenue retained fell to 96%</p>
+        <nav><a href="metrics/nrr.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/nrr.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-resolution-time-vs-sla">
+        <a class="thumb" href="metrics/resolution-time-vs-sla.html" aria-label="Resolution time vs SLA">
+          <img src="thumbs/metric-resolution-time-vs-sla.png" alt="Resolution time vs SLA chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Resolution time vs SLA</h3>
+        <p>Bullet graph: Urgent tickets met their 4-hour resolution SLA only 81% of the time</p>
+        <nav><a href="metrics/resolution-time-vs-sla.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/resolution-time-vs-sla.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-team-utilization">
+        <a class="thumb" href="metrics/team-utilization.html" aria-label="Team capacity / utilization">
+          <img src="thumbs/metric-team-utilization.png" alt="Team capacity / utilization chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Team capacity / utilization</h3>
+        <p>Heatmap: Professional services has run above 100% utilization for five straight months</p>
+        <nav><a href="metrics/team-utilization.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/team-utilization.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-ticket-volume-backlog">
+        <a class="thumb" href="metrics/ticket-volume-backlog.html" aria-label="Ticket volume and backlog">
+          <img src="thumbs/metric-ticket-volume-backlog.png" alt="Ticket volume and backlog chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Ticket volume and backlog</h3>
+        <p>Multi-line chart: The open backlog doubled to 650 tickets after eight weeks of new tickets outpacing resolutions</p>
+        <nav><a href="metrics/ticket-volume-backlog.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/ticket-volume-backlog.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article>
+      <article class="card" id="metric-time-to-value">
+        <a class="thumb" href="metrics/time-to-value.html" aria-label="Time to value">
+          <img src="thumbs/metric-time-to-value.png" alt="Time to value chart" loading="lazy" width="640" height="360">
+        </a>
+        <h3>Time to value</h3>
+        <p>Ridgeline plot: Median time to first value fell from 42 to 28 days after guided onboarding launched</p>
+        <nav><a href="metrics/time-to-value.html">chart</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/assets/metrics/time-to-value.json">spec</a><a href="https://github.com/ericbernhard/chart-design/blob/main/skills/chart-design/references/metrics.md">playbook</a></nav>
+      </article></div></section><section id="f-distribution"><header><h2>Distribution</h2><p>How one numeric variable is spread, alone or by group.</p></header><div class="grid">
       <article class="card" id="box-plot">
         <a class="thumb" href="example-box-plot.html" aria-label="Box plot, light example">
           <picture>

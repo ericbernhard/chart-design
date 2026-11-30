@@ -13,12 +13,14 @@ Rows of items with numeric features (clustered by the renderer), or a nested tre
 ```json
 {
   "type": "dendrogram",
-  "title": "Seattle's climate clusters with Chicago and Boston, not San Francisco",
+  "title": "Enterprise account ENT-04 uses the product like a light SMB account",
   "source": "Illustrative data",
-  "data": [{"city": "Seattle", "jan_f": 42, "jul_f": 66, "precip_in": 39, "sunny_days": 152}],
-  "encoding": {"label": "city", "features": ["jan_f", "jul_f", "precip_in", "sunny_days"]},
-  "options": {"cut": 2.4},
-  "focus": ["Seattle"]
+  "data": [{"account": "ENT-01", "seat_activation_pct": 84, "sessions_per_user_wk": 6.1, "integrations": 9, "reports_per_100_seats": 42, "api_calls_per_seat_k": 3.8},
+           {"account": "ENT-02", "seat_activation_pct": 79, "sessions_per_user_wk": 5.6, "integrations": 8, "reports_per_100_seats": 38, "api_calls_per_seat_k": 3.1}],
+  "encoding": {"label": "account", "features": ["seat_activation_pct", "sessions_per_user_wk", "integrations", "reports_per_100_seats", "api_calls_per_seat_k"]},
+  "focus": ["ENT-04"],
+  "format": "fixed1",
+  "options": {"cut": 2.4}
 }
 ```
 

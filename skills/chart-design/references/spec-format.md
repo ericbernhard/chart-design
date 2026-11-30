@@ -36,7 +36,7 @@ A chart is a JSON spec. `scripts/render.py` turns it into one self-contained `.h
 | `annotations` | no | Up to 2 callouts: `{"target": <key>, "text": "...", "dx": 28, "dy": -36, "width": 210}`. `target` must be a key the type anchors (a category, a date, a node id). Annotate the why, not the what (rule 14). |
 | `options` | no | Type-specific switches (sort, orientation, bins, …). |
 | `format` | no | Number format for ticks and labels: `"int"`, `"si"`, `"pct"` (values are ratios), `"fixed1"`, or `{"kind": "si", "prefix": "$", "precision": 1}`. Default `auto`. |
-| `size` | no | `doc-inline` 960×540 (default) · `doc-wide` 1200×600 · `doc-tall` 960×720 · `slide-16x9` 1280×720 · `social-og` 1200×630 · `social-square` 1080×1080 · `square` 760×760 |
+| `size` | no | `doc-inline` 960×540 (default) · `doc-wide` 1200×600 · `doc-tall` 960×720 · `slide-16x9` 1280×720 · `social-og` 1200×630 · `social-square` 1080×1080 · `square` 760×760 · `panel` 600×360 and `panel-wide` 1240×400 (dashboard panels; set by `render_dashboard.py`) |
 | `eyebrow` | no | Overrides "`<Type name>` · Chart Design". |
 | `notes` | no | Full-variant cards: `{"read": "...", "why": "...", "watch": "..."}`. Defaults come from the type. |
 | `description` | no | The SVG `<desc>`: one sentence about the content. |

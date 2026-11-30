@@ -1,0 +1,345 @@
+{
+ "title": "Q3 bookings beat plan by 8%, and Net New carried two thirds of it",
+ "subtitle": "Sales performance for Q3 2026 (July to September) against plan and Q3 2025.",
+ "eyebrow": "Sales dashboard · Q3 2026",
+ "source": "Illustrative data",
+ "period": "Q3 2026",
+ "kpis": [
+  {
+   "label": "Bookings",
+   "value": 4200000,
+   "format": {
+    "kind": "si",
+    "prefix": "$",
+    "precision": 2
+   },
+   "headline": true,
+   "compare": {
+    "value": 3900000,
+    "as": "attain",
+    "label": "of the $3.9M plan"
+   },
+   "good": "up",
+   "spark": [
+    2950000,
+    3100000,
+    3420000,
+    3380000,
+    3650000,
+    4200000
+   ],
+   "note": "Last six quarters"
+  },
+  {
+   "label": "Win rate",
+   "value": 0.246,
+   "format": {
+    "kind": "pct",
+    "precision": 1
+   },
+   "compare": {
+    "value": 0.218,
+    "as": "pts",
+    "label": "vs Q3 2025"
+   },
+   "good": "up"
+  },
+  {
+   "label": "Average deal size",
+   "value": 37500,
+   "format": {
+    "kind": "si",
+    "prefix": "$"
+   },
+   "compare": {
+    "value": 34100,
+    "as": "pct",
+    "label": "vs Q3 2025"
+   },
+   "good": "up"
+  },
+  {
+   "label": "Sales cycle",
+   "value": 62,
+   "format": {
+    "kind": "int",
+    "suffix": " days"
+   },
+   "compare": {
+    "value": 71,
+    "as": "abs",
+    "label": "vs Q3 2025"
+   },
+   "good": "down"
+  },
+  {
+   "label": "Pipeline coverage",
+   "value": 2.6,
+   "format": {
+    "kind": "fixed1",
+    "suffix": "×"
+   },
+   "compare": {
+    "value": 3.0,
+    "as": "abs",
+    "label": "vs 3.0× goal"
+   },
+   "good": "up"
+  }
+ ],
+ "panels": [
+  {
+   "span": 2,
+   "spec": {
+    "type": "stacked-bar",
+    "title": "West led the quarter; Net New was the larger part in every region",
+    "subtitle": "Q3 2026 bookings by region, Net New and Expansion.",
+    "source": "Illustrative data",
+    "units": "$ ARR",
+    "period": "Q3 2026",
+    "data": [
+     {
+      "region": "West",
+      "type": "Net New",
+      "arr": 920000
+     },
+     {
+      "region": "West",
+      "type": "Expansion",
+      "arr": 480000
+     },
+     {
+      "region": "Central",
+      "type": "Net New",
+      "arr": 610000
+     },
+     {
+      "region": "Central",
+      "type": "Expansion",
+      "arr": 350000
+     },
+     {
+      "region": "East",
+      "type": "Net New",
+      "arr": 780000
+     },
+     {
+      "region": "East",
+      "type": "Expansion",
+      "arr": 420000
+     },
+     {
+      "region": "International",
+      "type": "Net New",
+      "arr": 390000
+     },
+     {
+      "region": "International",
+      "type": "Expansion",
+      "arr": 250000
+     }
+    ],
+    "encoding": {
+     "x": "region",
+     "series": "type",
+     "y": "arr"
+    },
+    "focus": [
+     "Net New"
+    ],
+    "format": {
+     "kind": "si",
+     "prefix": "$",
+     "precision": 2
+    },
+    "options": {
+     "orientation": "horizontal",
+     "value_title": "Bookings"
+    }
+   }
+  },
+  {
+   "spec": {
+    "type": "funnel",
+    "title": "Half the qualified deals never reach a demo",
+    "subtitle": "Opportunities reaching each stage, Q3 2026.",
+    "source": "Illustrative data",
+    "units": "opportunities",
+    "period": "Q3 2026",
+    "data": [
+     {
+      "stage": "Qualified",
+      "opps": 820
+     },
+     {
+      "stage": "Demo",
+      "opps": 410
+     },
+     {
+      "stage": "Proposal",
+      "opps": 265
+     },
+     {
+      "stage": "Negotiation",
+      "opps": 168
+     },
+     {
+      "stage": "Closed won",
+      "opps": 112
+     }
+    ],
+    "encoding": {
+     "x": "stage",
+     "y": "opps"
+    },
+    "focus": [
+     "Demo"
+    ],
+    "format": "int"
+   }
+  },
+  {
+   "spec": {
+    "type": "lollipop",
+    "title": "Four of twelve reps hit quota",
+    "subtitle": "Quota attainment by rep, Q3 2026. Every rep shown.",
+    "source": "Illustrative data",
+    "units": "share of quota",
+    "period": "Q3 2026",
+    "data": [
+     {
+      "rep": "Dana R.",
+      "attainment": 1.32
+     },
+     {
+      "rep": "Marcus T.",
+      "attainment": 1.18
+     },
+     {
+      "rep": "Priya S.",
+      "attainment": 1.11
+     },
+     {
+      "rep": "Leo K.",
+      "attainment": 1.04
+     },
+     {
+      "rep": "Hannah W.",
+      "attainment": 0.98
+     },
+     {
+      "rep": "Omar B.",
+      "attainment": 0.93
+     },
+     {
+      "rep": "Sofia L.",
+      "attainment": 0.88
+     },
+     {
+      "rep": "Jamal C.",
+      "attainment": 0.84
+     },
+     {
+      "rep": "Erin M.",
+      "attainment": 0.77
+     },
+     {
+      "rep": "Tomas V.",
+      "attainment": 0.71
+     },
+     {
+      "rep": "Grace H.",
+      "attainment": 0.62
+     },
+     {
+      "rep": "Noah P.",
+      "attainment": 0.48
+     }
+    ],
+    "encoding": {
+     "x": "rep",
+     "y": "attainment"
+    },
+    "focus": [
+     "Dana R."
+    ],
+    "format": "pct",
+    "options": {
+     "value_title": "Quota attainment"
+    }
+   }
+  },
+  {
+   "span": 2,
+   "spec": {
+    "type": "line",
+    "title": "Win rate climbed for a year after discount approvals moved to deal desk",
+    "subtitle": "Closed-won share of closed opportunities, by month.",
+    "source": "Illustrative data",
+    "units": "share of closed deals",
+    "data": [
+     {
+      "month": "2025-10",
+      "win_rate": 0.209
+     },
+     {
+      "month": "2025-11",
+      "win_rate": 0.214
+     },
+     {
+      "month": "2025-12",
+      "win_rate": 0.221
+     },
+     {
+      "month": "2026-01",
+      "win_rate": 0.218
+     },
+     {
+      "month": "2026-02",
+      "win_rate": 0.226
+     },
+     {
+      "month": "2026-03",
+      "win_rate": 0.219
+     },
+     {
+      "month": "2026-04",
+      "win_rate": 0.231
+     },
+     {
+      "month": "2026-05",
+      "win_rate": 0.238
+     },
+     {
+      "month": "2026-06",
+      "win_rate": 0.235
+     },
+     {
+      "month": "2026-07",
+      "win_rate": 0.238
+     },
+     {
+      "month": "2026-08",
+      "win_rate": 0.244
+     },
+     {
+      "month": "2026-09",
+      "win_rate": 0.256
+     }
+    ],
+    "encoding": {
+     "x": "month",
+     "y": "win_rate"
+    },
+    "format": {
+     "kind": "pct",
+     "precision": 0
+    },
+    "options": {
+     "series_label": "Win rate",
+     "value_title": "Win rate"
+    }
+   }
+  }
+ ]
+}

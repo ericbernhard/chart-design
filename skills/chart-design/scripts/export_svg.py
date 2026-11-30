@@ -17,7 +17,6 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from chartkit.theme import GOOGLE_FONTS_LINK  # noqa: E402
 
 
 def extract(html: str, system_fonts: bool = False) -> str:
@@ -31,8 +30,9 @@ def extract(html: str, system_fonts: bool = False) -> str:
     vb = re.search(r'viewBox="0 0 (\d+) (\d+)"', svg)
     if vb:
         svg = svg.replace("<svg ", f'<svg width="{vb.group(1)}" height="{vb.group(2)}" ', 1)
-    if not system_fonts:
-        style = f'<style>@import url("{GOOGLE_FONTS_LINK.replace("&", "&amp;")}");</style>'
+    link = re.search(r'<link href="(https://fonts\.googleapis\.com/css2\?[^"]+)"', html)
+    if link and not system_fonts:  # the same fonts the rendered page loaded (&amp; already escaped in HTML)
+        style = f'<style>@import url("{link.group(1).replace("&amp;", "&").replace("&", "&amp;")}");</style>'
         svg = re.sub(r"(</desc>)", r"\1" + style, svg, count=1)
     ET.fromstring(svg)  # must stay well-formed
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + svg + "\n"

@@ -1,0 +1,27 @@
+{
+  "type": "grouped-bar",
+  "eyebrow": "Marketing · Webinar registered vs attended",
+  "title": "Registrations hit a record in November, but only 31% of registrants attended",
+  "subtitle": "Registrants and live attendees per monthly product webinar, 2026. Attendance rate fell from 44% in January.",
+  "source": "Illustrative data",
+  "units": "people",
+  "period": "Jan-Nov 2026",
+  "data": [
+    {"webinar": "Jan webinar", "status": "Registered", "people": 820},
+    {"webinar": "Jan webinar", "status": "Attended", "people": 361},
+    {"webinar": "Mar webinar", "status": "Registered", "people": 760},
+    {"webinar": "Mar webinar", "status": "Attended", "people": 327},
+    {"webinar": "May webinar", "status": "Registered", "people": 910},
+    {"webinar": "May webinar", "status": "Attended", "people": 373},
+    {"webinar": "Jul webinar", "status": "Registered", "people": 640},
+    {"webinar": "Jul webinar", "status": "Attended", "people": 250},
+    {"webinar": "Sep webinar", "status": "Registered", "people": 1050},
+    {"webinar": "Sep webinar", "status": "Attended", "people": 389},
+    {"webinar": "Nov webinar", "status": "Registered", "people": 1180},
+    {"webinar": "Nov webinar", "status": "Attended", "people": 366}
+  ],
+  "encoding": {"x": "webinar", "series": "status", "y": "people"},
+  "focus": ["Attended"],
+  "options": {"sort": "none"},
+  "format": "int"
+}

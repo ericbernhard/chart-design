@@ -1,83 +1,371 @@
 {
   "type": "sparkline",
-  "title": "Logo churn is the one KPI that got worse all year",
-  "subtitle": "Six operating metrics, monthly, July 2025 to June 2026; churn climbed after the January price change. Each sparkline has its own scale; the dot is the latest month.",
+  "title": "Days sales outstanding is the one KPI that got worse, up 9 days to 52",
+  "subtitle": "Monthly operating KPIs, November 2025 to October 2026. Each line has its own scale.",
   "source": "Illustrative data",
-  "units": "revenue in $k MRR",
-  "note": "CSAT survey paused in May 2026",
+  "units": "mixed, see each row",
+  "note": "~2,500 customers",
   "data": [
-    {"month": "2025-07", "metric": "Recurring revenue", "value": 812},
-    {"month": "2025-08", "metric": "Recurring revenue", "value": 826},
-    {"month": "2025-09", "metric": "Recurring revenue", "value": 839},
-    {"month": "2025-10", "metric": "Recurring revenue", "value": 851},
-    {"month": "2025-11", "metric": "Recurring revenue", "value": 868},
-    {"month": "2025-12", "metric": "Recurring revenue", "value": 880},
-    {"month": "2026-01", "metric": "Recurring revenue", "value": 897},
-    {"month": "2026-02", "metric": "Recurring revenue", "value": 915},
-    {"month": "2026-03", "metric": "Recurring revenue", "value": 928},
-    {"month": "2026-04", "metric": "Recurring revenue", "value": 944},
-    {"month": "2026-05", "metric": "Recurring revenue", "value": 961},
-    {"month": "2026-06", "metric": "Recurring revenue", "value": 979},
-    {"month": "2025-07", "metric": "Active customers", "value": 1420},
-    {"month": "2025-08", "metric": "Active customers", "value": 1436},
-    {"month": "2025-09", "metric": "Active customers", "value": 1449},
-    {"month": "2025-10", "metric": "Active customers", "value": 1461},
-    {"month": "2025-11", "metric": "Active customers", "value": 1478},
-    {"month": "2025-12", "metric": "Active customers", "value": 1490},
-    {"month": "2026-01", "metric": "Active customers", "value": 1502},
-    {"month": "2026-02", "metric": "Active customers", "value": 1519},
-    {"month": "2026-03", "metric": "Active customers", "value": 1533},
-    {"month": "2026-04", "metric": "Active customers", "value": 1548},
-    {"month": "2026-05", "metric": "Active customers", "value": 1560},
-    {"month": "2026-06", "metric": "Active customers", "value": 1577},
-    {"month": "2025-07", "metric": "Net revenue retention", "value": 1.04},
-    {"month": "2025-08", "metric": "Net revenue retention", "value": 1.04},
-    {"month": "2025-09", "metric": "Net revenue retention", "value": 1.05},
-    {"month": "2025-10", "metric": "Net revenue retention", "value": 1.05},
-    {"month": "2025-11", "metric": "Net revenue retention", "value": 1.05},
-    {"month": "2025-12", "metric": "Net revenue retention", "value": 1.06},
-    {"month": "2026-01", "metric": "Net revenue retention", "value": 1.06},
-    {"month": "2026-02", "metric": "Net revenue retention", "value": 1.06},
-    {"month": "2026-03", "metric": "Net revenue retention", "value": 1.07},
-    {"month": "2026-04", "metric": "Net revenue retention", "value": 1.07},
-    {"month": "2026-05", "metric": "Net revenue retention", "value": 1.07},
-    {"month": "2026-06", "metric": "Net revenue retention", "value": 1.08},
-    {"month": "2025-07", "metric": "Logo churn", "value": 0.011},
-    {"month": "2025-08", "metric": "Logo churn", "value": 0.012},
-    {"month": "2025-09", "metric": "Logo churn", "value": 0.011},
-    {"month": "2025-10", "metric": "Logo churn", "value": 0.012},
-    {"month": "2025-11", "metric": "Logo churn", "value": 0.013},
-    {"month": "2025-12", "metric": "Logo churn", "value": 0.013},
-    {"month": "2026-01", "metric": "Logo churn", "value": 0.015},
-    {"month": "2026-02", "metric": "Logo churn", "value": 0.016},
-    {"month": "2026-03", "metric": "Logo churn", "value": 0.016},
-    {"month": "2026-04", "metric": "Logo churn", "value": 0.018},
-    {"month": "2026-05", "metric": "Logo churn", "value": 0.019},
-    {"month": "2026-06", "metric": "Logo churn", "value": 0.021},
-    {"month": "2025-07", "metric": "Support CSAT", "value": 0.91},
-    {"month": "2025-08", "metric": "Support CSAT", "value": 0.92},
-    {"month": "2025-09", "metric": "Support CSAT", "value": 0.91},
-    {"month": "2025-10", "metric": "Support CSAT", "value": 0.92},
-    {"month": "2025-11", "metric": "Support CSAT", "value": 0.93},
-    {"month": "2025-12", "metric": "Support CSAT", "value": 0.93},
-    {"month": "2026-01", "metric": "Support CSAT", "value": 0.92},
-    {"month": "2026-02", "metric": "Support CSAT", "value": 0.93},
-    {"month": "2026-03", "metric": "Support CSAT", "value": 0.94},
-    {"month": "2026-04", "metric": "Support CSAT", "value": 0.94},
-    {"month": "2026-05", "metric": "Support CSAT", "value": null},
-    {"month": "2026-06", "metric": "Support CSAT", "value": 0.94},
-    {"month": "2025-07", "metric": "First response, hours", "value": 6.2},
-    {"month": "2025-08", "metric": "First response, hours", "value": 6.0},
-    {"month": "2025-09", "metric": "First response, hours", "value": 5.8},
-    {"month": "2025-10", "metric": "First response, hours", "value": 5.1},
-    {"month": "2025-11", "metric": "First response, hours", "value": 4.9},
-    {"month": "2025-12", "metric": "First response, hours", "value": 4.6},
-    {"month": "2026-01", "metric": "First response, hours", "value": 4.4},
-    {"month": "2026-02", "metric": "First response, hours", "value": 4.1},
-    {"month": "2026-03", "metric": "First response, hours", "value": 3.9},
-    {"month": "2026-04", "metric": "First response, hours", "value": 3.8},
-    {"month": "2026-05", "metric": "First response, hours", "value": 3.6},
-    {"month": "2026-06", "metric": "First response, hours", "value": 3.4}
+    {
+      "month": "2025-11",
+      "metric": "ARR",
+      "value": 36100000
+    },
+    {
+      "month": "2025-12",
+      "metric": "ARR",
+      "value": 36400000
+    },
+    {
+      "month": "2026-01",
+      "metric": "ARR",
+      "value": 36800000
+    },
+    {
+      "month": "2026-02",
+      "metric": "ARR",
+      "value": 37100000
+    },
+    {
+      "month": "2026-03",
+      "metric": "ARR",
+      "value": 37500000
+    },
+    {
+      "month": "2026-04",
+      "metric": "ARR",
+      "value": 37900000
+    },
+    {
+      "month": "2026-05",
+      "metric": "ARR",
+      "value": 38300000
+    },
+    {
+      "month": "2026-06",
+      "metric": "ARR",
+      "value": 38800000
+    },
+    {
+      "month": "2026-07",
+      "metric": "ARR",
+      "value": 39300000
+    },
+    {
+      "month": "2026-08",
+      "metric": "ARR",
+      "value": 39800000
+    },
+    {
+      "month": "2026-09",
+      "metric": "ARR",
+      "value": 40300000
+    },
+    {
+      "month": "2026-10",
+      "metric": "ARR",
+      "value": 40800000
+    },
+    {
+      "month": "2025-11",
+      "metric": "Net revenue retention",
+      "value": 0.993
+    },
+    {
+      "month": "2025-12",
+      "metric": "Net revenue retention",
+      "value": 1.006
+    },
+    {
+      "month": "2026-01",
+      "metric": "Net revenue retention",
+      "value": 1.02
+    },
+    {
+      "month": "2026-02",
+      "metric": "Net revenue retention",
+      "value": 1.034
+    },
+    {
+      "month": "2026-03",
+      "metric": "Net revenue retention",
+      "value": 1.048
+    },
+    {
+      "month": "2026-04",
+      "metric": "Net revenue retention",
+      "value": 1.062
+    },
+    {
+      "month": "2026-05",
+      "metric": "Net revenue retention",
+      "value": 1.075
+    },
+    {
+      "month": "2026-06",
+      "metric": "Net revenue retention",
+      "value": 1.088
+    },
+    {
+      "month": "2026-07",
+      "metric": "Net revenue retention",
+      "value": 1.101
+    },
+    {
+      "month": "2026-08",
+      "metric": "Net revenue retention",
+      "value": 1.113
+    },
+    {
+      "month": "2026-09",
+      "metric": "Net revenue retention",
+      "value": 1.124
+    },
+    {
+      "month": "2026-10",
+      "metric": "Net revenue retention",
+      "value": 1.136
+    },
+    {
+      "month": "2025-11",
+      "metric": "Logo churn, monthly",
+      "value": 0.0112
+    },
+    {
+      "month": "2025-12",
+      "metric": "Logo churn, monthly",
+      "value": 0.0109
+    },
+    {
+      "month": "2026-01",
+      "metric": "Logo churn, monthly",
+      "value": 0.0114
+    },
+    {
+      "month": "2026-02",
+      "metric": "Logo churn, monthly",
+      "value": 0.0105
+    },
+    {
+      "month": "2026-03",
+      "metric": "Logo churn, monthly",
+      "value": 0.0101
+    },
+    {
+      "month": "2026-04",
+      "metric": "Logo churn, monthly",
+      "value": 0.0098
+    },
+    {
+      "month": "2026-05",
+      "metric": "Logo churn, monthly",
+      "value": 0.0096
+    },
+    {
+      "month": "2026-06",
+      "metric": "Logo churn, monthly",
+      "value": 0.0093
+    },
+    {
+      "month": "2026-07",
+      "metric": "Logo churn, monthly",
+      "value": 0.0091
+    },
+    {
+      "month": "2026-08",
+      "metric": "Logo churn, monthly",
+      "value": 0.0088
+    },
+    {
+      "month": "2026-09",
+      "metric": "Logo churn, monthly",
+      "value": 0.0084
+    },
+    {
+      "month": "2026-10",
+      "metric": "Logo churn, monthly",
+      "value": 0.0081
+    },
+    {
+      "month": "2025-11",
+      "metric": "Support tickets",
+      "value": 3910
+    },
+    {
+      "month": "2025-12",
+      "metric": "Support tickets",
+      "value": 3860
+    },
+    {
+      "month": "2026-01",
+      "metric": "Support tickets",
+      "value": 4020
+    },
+    {
+      "month": "2026-02",
+      "metric": "Support tickets",
+      "value": 3820
+    },
+    {
+      "month": "2026-03",
+      "metric": "Support tickets",
+      "value": 3760
+    },
+    {
+      "month": "2026-04",
+      "metric": "Support tickets",
+      "value": 3690
+    },
+    {
+      "month": "2026-05",
+      "metric": "Support tickets",
+      "value": 3640
+    },
+    {
+      "month": "2026-06",
+      "metric": "Support tickets",
+      "value": 3580
+    },
+    {
+      "month": "2026-07",
+      "metric": "Support tickets",
+      "value": 3530
+    },
+    {
+      "month": "2026-08",
+      "metric": "Support tickets",
+      "value": 3490
+    },
+    {
+      "month": "2026-09",
+      "metric": "Support tickets",
+      "value": 3420
+    },
+    {
+      "month": "2026-10",
+      "metric": "Support tickets",
+      "value": 3380
+    },
+    {
+      "month": "2025-11",
+      "metric": "CSAT",
+      "value": 0.881
+    },
+    {
+      "month": "2025-12",
+      "metric": "CSAT",
+      "value": 0.884
+    },
+    {
+      "month": "2026-01",
+      "metric": "CSAT",
+      "value": 0.879
+    },
+    {
+      "month": "2026-02",
+      "metric": "CSAT",
+      "value": 0.889
+    },
+    {
+      "month": "2026-03",
+      "metric": "CSAT",
+      "value": 0.893
+    },
+    {
+      "month": "2026-04",
+      "metric": "CSAT",
+      "value": 0.897
+    },
+    {
+      "month": "2026-05",
+      "metric": "CSAT",
+      "value": 0.902
+    },
+    {
+      "month": "2026-06",
+      "metric": "CSAT",
+      "value": 0.905
+    },
+    {
+      "month": "2026-07",
+      "metric": "CSAT",
+      "value": 0.909
+    },
+    {
+      "month": "2026-08",
+      "metric": "CSAT",
+      "value": 0.913
+    },
+    {
+      "month": "2026-09",
+      "metric": "CSAT",
+      "value": 0.916
+    },
+    {
+      "month": "2026-10",
+      "metric": "CSAT",
+      "value": 0.921
+    },
+    {
+      "month": "2025-11",
+      "metric": "Days sales outstanding",
+      "value": 43
+    },
+    {
+      "month": "2025-12",
+      "metric": "Days sales outstanding",
+      "value": 44
+    },
+    {
+      "month": "2026-01",
+      "metric": "Days sales outstanding",
+      "value": 44
+    },
+    {
+      "month": "2026-02",
+      "metric": "Days sales outstanding",
+      "value": 45
+    },
+    {
+      "month": "2026-03",
+      "metric": "Days sales outstanding",
+      "value": 46
+    },
+    {
+      "month": "2026-04",
+      "metric": "Days sales outstanding",
+      "value": 46
+    },
+    {
+      "month": "2026-05",
+      "metric": "Days sales outstanding",
+      "value": 47
+    },
+    {
+      "month": "2026-06",
+      "metric": "Days sales outstanding",
+      "value": 48
+    },
+    {
+      "month": "2026-07",
+      "metric": "Days sales outstanding",
+      "value": 49
+    },
+    {
+      "month": "2026-08",
+      "metric": "Days sales outstanding",
+      "value": 50
+    },
+    {
+      "month": "2026-09",
+      "metric": "Days sales outstanding",
+      "value": 51
+    },
+    {
+      "month": "2026-10",
+      "metric": "Days sales outstanding",
+      "value": 52
+    }
   ],
   "encoding": {
     "x": "month",
@@ -85,24 +373,42 @@
     "series": "metric"
   },
   "focus": [
-    "Logo churn"
+    "Days sales outstanding"
   ],
   "options": {
     "period_label": "Last 12 months",
+    "change": "abs",
     "formats": {
-      "Recurring revenue": {
-        "kind": "int",
+      "ARR": {
+        "kind": "si",
         "prefix": "$",
-        "suffix": "k"
-      },
-      "Active customers": "int",
-      "Net revenue retention": "pct",
-      "Logo churn": {
-        "kind": "pct",
         "precision": 1
       },
-      "Support CSAT": "pct",
-      "First response, hours": "fixed1"
+      "Net revenue retention": {
+        "kind": "pct",
+        "precision": 0
+      },
+      "Logo churn, monthly": {
+        "kind": "pct",
+        "precision": 2
+      },
+      "Support tickets": "int",
+      "CSAT": {
+        "kind": "pct",
+        "precision": 0
+      },
+      "Days sales outstanding": {
+        "kind": "int",
+        "suffix": " days"
+      }
+    },
+    "good": {
+      "ARR": "up",
+      "Net revenue retention": "up",
+      "Logo churn, monthly": "down",
+      "Support tickets": "neutral",
+      "CSAT": "up",
+      "Days sales outstanding": "down"
     }
   }
 }

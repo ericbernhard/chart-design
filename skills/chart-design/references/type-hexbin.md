@@ -11,12 +11,12 @@
 ```json
 {
   "type": "hexbin",
-  "title": "Most trials stall in the first week; converters form a separate cluster",
+  "title": "Most deals close under $20k within two months; deals over $60k take five",
   "source": "Illustrative data",
-  "data": [{"days_active": 3.5, "features": 2.1}, {"days_active": 18.2, "features": 9.4}],
-  "encoding": {"x": "days_active", "y": "features"},
+  "data": [{"days_to_close": 148.7, "acv_k": 73.5}, {"days_to_close": 47.3, "acv_k": 8.8}],
+  "encoding": {"x": "days_to_close", "y": "acv_k"},
   "focus": ["peak"],
-  "options": {"radius": 13, "x_title": "Days active in trial", "y_title": "Features used"}
+  "options": {"x_title": "Days to close", "y_title": "First-year contract value", "y_format": {"kind": "int", "prefix": "$", "suffix": "k"}, "radius": 12, "key_title": "Opportunities per cell"}
 }
 ```
 

@@ -11,12 +11,12 @@
 ```json
 {
   "type": "box-plot",
-  "title": "Central's go-lives take longest and vary nearly three times as much as other teams'",
+  "title": "Enterprise deals take more than three times as long to close as SMB, and vary far more",
   "source": "Illustrative data",
-  "data": [{"team": "North", "days": 27}, {"team": "Central", "days": 44}],
-  "encoding": {"x": "team", "y": "days"},
-  "focus": ["Central"],
-  "options": {"sort": "median-desc", "show_points": true, "value_title": "Days to go-live"}
+  "data": [{"segment": "SMB", "days": 15}, {"segment": "Enterprise", "days": 130}],
+  "encoding": {"x": "segment", "y": "days"},
+  "focus": ["Enterprise"],
+  "options": {"sort": "none", "show_points": true, "value_title": "Days to close"}
 }
 ```
 

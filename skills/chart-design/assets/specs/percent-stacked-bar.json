@@ -1,106 +1,44 @@
 {
- "type": "percent-stacked-bar",
- "title": "Self-serve is the top channel for new accounts in every segment except Enterprise",
- "subtitle": "New accounts opened in 2026 by acquisition channel, as a share of each customer segment.",
- "source": "Illustrative data",
- "units": "% of new accounts",
- "period": "2026",
- "note": "n = 3,412 new accounts",
- "data": [
-  {
-   "segment": "Solo practice",
-   "channel": "Self-serve",
-   "accounts": 1020
+  "type": "percent-stacked-bar",
+  "title": "Detractors fell from 24% to 14% of survey responses in a year, lifting NPS from 16 to 38",
+  "subtitle": "Customer NPS survey responses by score band, share of each quarter's responses.",
+  "source": "Illustrative data",
+  "units": "% of responses",
+  "period": "Q4 2025 - Q3 2026",
+  "note": "n = 2,510 responses",
+  "encoding": {
+    "x": "quarter",
+    "series": "response",
+    "y": "responses"
   },
-  {
-   "segment": "Solo practice",
-   "channel": "Sales-assisted",
-   "accounts": 180
+  "focus": [
+    "Detractor (0-6)"
+  ],
+  "options": {
+    "sort": "none",
+    "callout_space": 200
   },
-  {
-   "segment": "Solo practice",
-   "channel": "Partner",
-   "accounts": 110
-  },
-  {
-   "segment": "Small group",
-   "channel": "Self-serve",
-   "accounts": 690
-  },
-  {
-   "segment": "Small group",
-   "channel": "Sales-assisted",
-   "accounts": 260
-  },
-  {
-   "segment": "Small group",
-   "channel": "Partner",
-   "accounts": 150
-  },
-  {
-   "segment": "Mid-size group",
-   "channel": "Self-serve",
-   "accounts": 300
-  },
-  {
-   "segment": "Mid-size group",
-   "channel": "Sales-assisted",
-   "accounts": 200
-  },
-  {
-   "segment": "Mid-size group",
-   "channel": "Partner",
-   "accounts": 90
-  },
-  {
-   "segment": "Multi-site",
-   "channel": "Self-serve",
-   "accounts": 140
-  },
-  {
-   "segment": "Multi-site",
-   "channel": "Sales-assisted",
-   "accounts": 120
-  },
-  {
-   "segment": "Multi-site",
-   "channel": "Partner",
-   "accounts": 52
-  },
-  {
-   "segment": "Enterprise",
-   "channel": "Self-serve",
-   "accounts": 12
-  },
-  {
-   "segment": "Enterprise",
-   "channel": "Sales-assisted",
-   "accounts": 58
-  },
-  {
-   "segment": "Enterprise",
-   "channel": "Partner",
-   "accounts": 30
-  }
- ],
- "encoding": {
-  "x": "segment",
-  "series": "channel",
-  "y": "accounts"
- },
- "focus": [
-  "Self-serve"
- ],
- "options": {
-  "callout_space": 200
- },
- "annotations": [
-  {
-   "target": "Enterprise",
-   "text": "Security review blocks card checkout above 500 seats",
-   "dx": 14,
-   "dy": -40,
-   "width": 180
-  }
- ]
+  "annotations": [
+    {
+      "target": "Q2 2026",
+      "text": "Onboarding redesign shipped in April; fewer new accounts score 0-6",
+      "dx": 14,
+      "dy": -40,
+      "width": 190
+    }
+  ],
+  "data": [
+    {"quarter": "Q4 2025", "response": "Detractor (0-6)", "responses": 144},
+    {"quarter": "Q4 2025", "response": "Passive (7-8)", "responses": 216},
+    {"quarter": "Q4 2025", "response": "Promoter (9-10)", "responses": 240},
+    {"quarter": "Q1 2026", "response": "Detractor (0-6)", "responses": 134},
+    {"quarter": "Q1 2026", "response": "Passive (7-8)", "responses": 237},
+    {"quarter": "Q1 2026", "response": "Promoter (9-10)", "responses": 269},
+    {"quarter": "Q2 2026", "response": "Detractor (0-6)", "responses": 105},
+    {"quarter": "Q2 2026", "response": "Passive (7-8)", "responses": 223},
+    {"quarter": "Q2 2026", "response": "Promoter (9-10)", "responses": 292},
+    {"quarter": "Q3 2026", "response": "Detractor (0-6)", "responses": 91},
+    {"quarter": "Q3 2026", "response": "Passive (7-8)", "responses": 221},
+    {"quarter": "Q3 2026", "response": "Promoter (9-10)", "responses": 338}
+  ]
 }

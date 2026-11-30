@@ -1,0 +1,22 @@
+{
+  "type": "bar",
+  "eyebrow": "Marketing · Campaign ROI",
+  "title": "Webinars returned $4 for every $1 spent; paid social lost a third of its spend",
+  "subtitle": "(Closed-won first-year ARR - program spend) / program spend, by campaign channel, Jan-Nov 2026.",
+  "source": "Illustrative data",
+  "units": "return on spend",
+  "period": "Jan-Nov 2026",
+  "data": [
+    {"channel": "Webinars", "roi": 3.1},
+    {"channel": "Partners", "roi": 2.4},
+    {"channel": "Organic", "roi": 1.9},
+    {"channel": "Paid search", "roi": 0.9},
+    {"channel": "Content", "roi": 0.5},
+    {"channel": "Events", "roi": 0.4},
+    {"channel": "Paid social", "roi": -0.35}
+  ],
+  "encoding": {"x": "channel", "y": "roi"},
+  "focus": ["Webinars", "Paid social"],
+  "options": {"sort": "desc", "orientation": "horizontal"},
+  "format": "pct"
+}

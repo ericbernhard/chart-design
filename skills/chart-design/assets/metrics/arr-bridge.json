@@ -1,0 +1,19 @@
+{
+  "type": "bar",
+  "eyebrow": "Operations · ARR bridge",
+  "title": "Churn and contraction took back $3.6M, two thirds of what new business added",
+  "subtitle": "ARR movements from $33.0M (Dec 1, 2025) to $40.0M (Nov 30, 2026); net change +$7.0M.",
+  "source": "Illustrative data",
+  "units": "USD ARR",
+  "period": "Dec 2025 - Nov 2026",
+  "data": [
+    {"movement": "New business", "arr": 5500000.0},
+    {"movement": "Expansion", "arr": 5100000.0},
+    {"movement": "Contraction", "arr": -1200000.0},
+    {"movement": "Churn", "arr": -2400000.0}
+  ],
+  "encoding": {"x": "movement", "y": "arr"},
+  "focus": ["Contraction", "Churn"],
+  "options": {"sort": "none", "orientation": "vertical"},
+  "format": {"kind": "si", "prefix": "$", "precision": 1}
+}

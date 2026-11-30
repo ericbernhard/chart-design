@@ -1,6 +1,6 @@
 # Chord diagram
 
-**Best for:** flows among a handful of groups (≤ 8) where both directions matter: patient transfers between units, customers switching plans, migration between regions.
+**Best for:** flows among a handful of groups (≤ 8) where both directions matter: customers switching plan tiers at renewal, accounts moving between owners, migration between regions.
 
 **Decision-tree route:** RELATIONAL → no value → *Chord*.
 **Encoding:** angle (rank 4): each group's arc sweep ∝ everything it sends plus receives; each ribbon is as wide as its flow at both ends. `verify_marks.py` checks group and ribbon sweeps ∝ value.
@@ -11,13 +11,14 @@
 ```json
 {
   "type": "chord",
-  "title": "Most ICU transfers go to step-down, not straight to the ward",
+  "title": "Growth to Pro is the busiest move at renewal, and almost no one leaves Enterprise",
   "source": "Illustrative data",
   "data": {
-    "nodes": [{"id": "ICU", "label": "ICU"}, {"id": "SD", "label": "Step-down"}],
-    "links": [{"source": "ICU", "target": "SD", "value": 140}, {"source": "SD", "target": "ICU", "value": 25}]
+    "nodes": [{"id": "Growth", "label": "Growth"}, {"id": "Pro", "label": "Pro"}],
+    "links": [{"source": "Growth", "target": "Pro", "value": 118}]
   },
-  "focus": ["ICU → SD"]
+  "format": "int",
+  "focus": ["Growth → Pro"]
 }
 ```
 

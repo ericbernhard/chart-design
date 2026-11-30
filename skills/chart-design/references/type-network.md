@@ -11,13 +11,14 @@
 ```json
 {
   "type": "network",
-  "title": "Nearly every message between clinical, billing and IT goes through Priya",
+  "title": "One reseller sends over 40% of all partner referrals, into every region",
   "source": "Illustrative data",
   "data": {
-    "nodes": [{"id": "Priya", "group": "Clinical"}, {"id": "Nina", "group": "Billing"}],
-    "links": [{"source": "Priya", "target": "Nina", "value": 9}]
+    "nodes": [{"id": "West", "group": "Sales regions"}, {"id": "Reseller 2", "group": "Resellers"}],
+    "links": [{"source": "Reseller 2", "target": "West", "value": 14}]
   },
-  "focus": ["Priya"]
+  "format": "int",
+  "focus": ["Reseller 2"]
 }
 ```
 

@@ -11,11 +11,13 @@
 ```json
 {
   "type": "line",
-  "title": "Weekly active users doubled in eighteen months",
+  "title": "Net revenue retention climbed from 97% to 114% after tiered packaging",
   "source": "Illustrative data",
-  "data": [{"month": "2025-01", "wau": 12400}, {"month": "2025-02", "wau": 12900}],
-  "encoding": {"x": "month", "y": "wau"},
-  "options": {"series_label": "Weekly active users"}
+  "data": [{"month": "2024-11", "nrr": 1.046},
+           {"month": "2024-12", "nrr": 1.041}],
+  "encoding": {"x": "month", "y": "nrr"},
+  "format": {"kind": "pct", "precision": 0},
+  "options": {"series_label": "Net revenue retention"}
 }
 ```
 

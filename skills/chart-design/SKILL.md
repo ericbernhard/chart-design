@@ -1,14 +1,14 @@
 ---
 name: chart-design
-description: Create honest, editorial data charts as one self-contained HTML + SVG file, in your brand. 52 chart types chosen by data shape — histogram, density, box plot, violin, strip, ridgeline, scatter, bubble, hexbin, 2D density, connected scatter, 3D scatter, correlogram, PCA biplot, parallel coordinates, radar, heatmap, bar, lollipop, dot plot, circular bar, pie, grouped bar, stacked bar, percent stacked bar, mosaic, line, multi-line, area, stacked area, percent stacked area, streamgraph, slope, sparkline, small multiples, dendrogram, network, arc diagram, chord, adjacency matrix, Sankey, treemap, sunburst, icicle, choropleth, bubble map, connection map, hexbin map, cartogram, Gantt, funnel, bullet. Use whenever someone wants to chart, plot, graph or visualize data, asks "what chart should I use", wants a chart made clearer or more honest, or hands over a CSV, sheet or JSON to visualize. Imports CSV/TSV/JSON/Google Sheets; exports SVG and PNG.
+description: Chart Sales, Marketing and Operations metrics honestly, in one clean business style, as self-contained HTML + SVG files. Includes a metric playbook (win rate, pipeline, bookings vs quota, MQLs, CAC, NRR, churn, cohort retention, SLAs and ~30 more, each mapped to its chart), KPI tiles and one-page dashboards, and 52 chart types chosen by data shape — histogram, density, box plot, violin, strip, ridgeline, scatter, bubble, hexbin, 2D density, connected scatter, 3D scatter, correlogram, PCA biplot, parallel coordinates, radar, heatmap, bar, lollipop, dot plot, circular bar, pie, grouped bar, stacked bar, percent stacked bar, mosaic, line, multi-line, area, stacked area, percent stacked area, streamgraph, slope, sparkline, small multiples, dendrogram, network, arc diagram, chord, adjacency matrix, Sankey, treemap, sunburst, icicle, choropleth, bubble map, connection map, hexbin map, cartogram, Gantt, funnel, bullet. Use whenever someone wants to chart, plot, graph or visualize data, build a KPI row, scorecard or dashboard, asks how to show a business metric or "what chart should I use", wants a chart made clearer or more honest, or hands over a CSV, sheet or JSON to visualize. Imports CSV/TSV/JSON/Google Sheets; exports SVG and PNG.
 license: MIT
 metadata:
-  version: "1.0"
+  version: "2.0"
 ---
 
 # Chart Design
 
-Create charts as self-contained HTML files with inline SVG and an editorial design system. You make the decisions (which chart, what the title claims, what is focal, what to annotate); `scripts/render.py` computes every coordinate, so marks stay proportional to the data.
+Create charts and dashboards for Sales, Marketing and Operations metrics as self-contained HTML files with inline SVG and a clean business design system: white paper, slate for context, one navy accent for the point, green and red only for good and bad change. You make the decisions (which chart, what the title claims, what is focal, what to annotate); `scripts/render.py` computes every coordinate, so marks stay proportional to the data.
 
 Fifty-two chart types. Variable types pick the candidates; the perceptual hierarchy picks among them; audience and goal settle the rest.
 
@@ -20,7 +20,7 @@ Fifty-two chart types. Variable types pick the candidates; the perceptual hierar
 
 First resolve any project `.chart-design` marker per [`references/profiles.md`](references/profiles.md); a resolved marker selects its profile and skips this gate.
 
-Open [`references/style-guide.md`](references/style-guide.md). If its tokens are still the shipped defaults (paper `#fcfcfb`, ink `#1f2328`, accent `#c2410c`), **pause and ask**:
+Open [`references/style-guide.md`](references/style-guide.md). If its tokens are still the shipped defaults (paper `#ffffff`, ink `#1f2937`, accent `#1b1464`), **pause and ask**:
 
 > *"This is your first chart in this project and the style guide is still default. Customize now? Options: (a) website URL, (b) installed skill, (c) local folder / design system, (d) paste tokens, (e) keep default, (f) load saved profile."*
 
@@ -142,6 +142,13 @@ Types the skill says to use rarely (pie beyond 4 slices, radar, 3D scatter, PCA 
 
 **Always load the chosen type reference before writing the spec.**
 
+### Business metrics and dashboards
+
+- **A named metric** (win rate, pipeline coverage, bookings vs quota, MQLs, MQL→SQL, CAC, NRR, GRR, churn, cohort retention, first response time, DSO…): look it up in [`references/metrics.md`](references/metrics.md) first. It gives the definition, the chart and why, the common way the metric gets charted badly, and a ready spec in `assets/metrics/<slug>.json` to copy and fill with real data.
+- **A KPI row, scorecard or dashboard**: follow [`references/dashboards.md`](references/dashboards.md) and render with `scripts/render_dashboard.py`. One headline number (the biggest thing on the page), up to five more tiles with their change vs a comparison, then up to six chart panels.
+- Examples: `assets/dashboard-sales.html`, `assets/dashboard-marketing.html`, `assets/dashboard-operations.html`.
+- If a spec file named here is missing (the Claude Desktop ZIP bundles them to fit its file limit), read it from `assets/specs/all-specs.json` or `assets/metrics/all-metrics.json`, keyed by slug.
+
 ### Confirm before rendering
 
 State the plan in one short message: chart type (and the runner-up you rejected, with the reason), the takeaway title, the focal item, the size preset. If the user is reachable, let them redirect; if not, proceed and note assumptions beside the deliverable. Skip the pause only when the request pins all four, or standing instructions say to proceed.
@@ -165,10 +172,12 @@ Tie-breakers: **honesty wins**, then audience, then goal, then medium. An execut
 
 ## 5. Design system
 
-**Skinnable.** [`references/style-guide.md`](references/style-guide.md) is the single source of truth; the renderer parses its token tables at render time. Roles, not hex values: `paper`, `paper-2`, `ink`, `muted`, `soft`, `rule`, `rule-solid`, `accent`, `accent-tint`, `link`, `series-1…6`, ramps `seq`, `seq-alt`, `div`.
+**Skinnable.** [`references/style-guide.md`](references/style-guide.md) is the single source of truth; the renderer parses its token tables at render time. Roles, not hex values: `paper`, `paper-2`, `ink`, `muted`, `soft`, `rule`, `rule-solid`, `accent`, `accent-tint`, `link`, `positive`, `negative`, `series-1…6`, ramps `seq`, `seq-alt`, `div`.
 
 - **Focal rule:** `accent` on 1–2 marks or one series. Non-focal marks are `muted`; the series palette only when ≤6 groups must be told apart.
-- **Typography:** Newsreader for the title and italic callouts; Inter for names and labels; IBM Plex Mono with tabular figures for every number.
+- **Typography:** Inter for everything, tabular figures for numbers. A profile can set a serif title or a monospace number face; the renderer measures each by its kind.
+- **Good and bad:** `positive` (green) and `negative` (red) mark good and bad change only, always with a sign and ▲/▼ so color is never the only signal. Never use them as series colors.
+- **Zero baselines:** every value axis on a financial, retention or rate chart starts at zero. When that compresses the data, change the chart (show the components, a different metric, a sparkline), never the axis.
 - **No shadows, gradients, glows, filters or 3D extrusion.** Square bar ends. Max 6px radius on panels.
 - **Contrast:** every token clears WCAG AA for each role it plays; cell text picks `ink` or `paper` by luminance. `scripts/verify_palette.py` enforces it.
 
@@ -197,7 +206,11 @@ python3 scripts/render.py chart.json -o chart.html            # light; --variant
 python3 scripts/self_check.py chart.html                       # accessibility + single-file contract
 python3 scripts/verify_marks.py chart.html                     # lie factor on every encoded mark
 python3 scripts/export_png.py chart.html <scratch>/preview.png 1
+
+python3 scripts/render_dashboard.py dash.json -o dash.html    # dashboards; --variant dark|all
 ```
+
+`self_check.py`, `verify_marks.py` and `scripts/lint-render.py` (repo) check every panel of a dashboard.
 
 Open the preview PNG and name at least one defect, or say for each item why it doesn't apply: clipped or overlapping text; a label away from its mark; a callout covering data; a dense cluster beside an empty band; a scale that flatters; a legend a direct label could replace; text too small at 100%. Fix in the spec (shorter labels, a different `size`, moved callout `dx`/`dy`, a different type) and re-render, at most twice. If Playwright is missing, say "automated checks passed; not visually reviewed".
 
@@ -218,6 +231,7 @@ Open the preview PNG and name at least one defect, or say for each item why it d
 **Signal:** title is the takeaway; ≤2 accent marks; ≤2 callouts; direct labels instead of a legend where possible.
 **Remove test:** can any gridline, label, legend, decimal or series go?
 **Technical:** `self_check.py` passes; preview PNG reviewed; numbers in the title match the data.
+**Dashboards:** one headline tile; every tile's number matches the panels that show the same metric (a quarter's rate is the average of its months, a total is the sum of its parts); every change has a comparison label ("vs Q3 2025", "of the $3.9M plan"); `good` set right for metrics where down is good (churn, CAC, cycle time, response time, DSO).
 
 ---
 

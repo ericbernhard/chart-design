@@ -1,172 +1,491 @@
 {
   "type": "small-multiples",
-  "title": "Trial conversion rose in every channel except paid social",
-  "subtitle": "Share of free trials that converted to a paid plan within 30 days, by acquisition channel, January 2025 to June 2026.",
+  "title": "International bookings more than doubled while the US regions grew 11%",
+  "subtitle": "New ARR booked per month by sales region, January 2025 to November 2026.",
   "source": "Illustrative data",
-  "units": "share of trials converted",
-  "note": "Events: no trials Jul–Aug 2025",
+  "units": "US dollars of new ARR per month",
   "data": [
-    {"month": "2025-01", "channel": "Organic search", "conversion": 0.146},
-    {"month": "2025-02", "channel": "Organic search", "conversion": 0.145},
-    {"month": "2025-03", "channel": "Organic search", "conversion": 0.141},
-    {"month": "2025-04", "channel": "Organic search", "conversion": 0.144},
-    {"month": "2025-05", "channel": "Organic search", "conversion": 0.154},
-    {"month": "2025-06", "channel": "Organic search", "conversion": 0.161},
-    {"month": "2025-07", "channel": "Organic search", "conversion": 0.159},
-    {"month": "2025-08", "channel": "Organic search", "conversion": 0.155},
-    {"month": "2025-09", "channel": "Organic search", "conversion": 0.16},
-    {"month": "2025-10", "channel": "Organic search", "conversion": 0.17},
-    {"month": "2025-11", "channel": "Organic search", "conversion": 0.175},
-    {"month": "2025-12", "channel": "Organic search", "conversion": 0.172},
-    {"month": "2026-01", "channel": "Organic search", "conversion": 0.169},
-    {"month": "2026-02", "channel": "Organic search", "conversion": 0.175},
-    {"month": "2026-03", "channel": "Organic search", "conversion": 0.185},
-    {"month": "2026-04", "channel": "Organic search", "conversion": 0.189},
-    {"month": "2026-05", "channel": "Organic search", "conversion": 0.186},
-    {"month": "2026-06", "channel": "Organic search", "conversion": 0.184},
-    {"month": "2025-01", "channel": "Paid search", "conversion": 0.104},
-    {"month": "2025-02", "channel": "Paid search", "conversion": 0.11},
-    {"month": "2025-03", "channel": "Paid search", "conversion": 0.119},
-    {"month": "2025-04", "channel": "Paid search", "conversion": 0.12},
-    {"month": "2025-05", "channel": "Paid search", "conversion": 0.114},
-    {"month": "2025-06", "channel": "Paid search", "conversion": 0.113},
-    {"month": "2025-07", "channel": "Paid search", "conversion": 0.12},
-    {"month": "2025-08", "channel": "Paid search", "conversion": 0.128},
-    {"month": "2025-09", "channel": "Paid search", "conversion": 0.127},
-    {"month": "2025-10", "channel": "Paid search", "conversion": 0.122},
-    {"month": "2025-11", "channel": "Paid search", "conversion": 0.122},
-    {"month": "2025-12", "channel": "Paid search", "conversion": 0.13},
-    {"month": "2026-01", "channel": "Paid search", "conversion": 0.137},
-    {"month": "2026-02", "channel": "Paid search", "conversion": 0.135},
-    {"month": "2026-03", "channel": "Paid search", "conversion": 0.13},
-    {"month": "2026-04", "channel": "Paid search", "conversion": 0.132},
-    {"month": "2026-05", "channel": "Paid search", "conversion": 0.14},
-    {"month": "2026-06", "channel": "Paid search", "conversion": 0.146},
-    {"month": "2025-01", "channel": "Paid social", "conversion": 0.114},
-    {"month": "2025-02", "channel": "Paid social", "conversion": 0.122},
-    {"month": "2025-03", "channel": "Paid social", "conversion": 0.133},
-    {"month": "2025-04", "channel": "Paid social", "conversion": 0.136},
-    {"month": "2025-05", "channel": "Paid social", "conversion": 0.133},
-    {"month": "2025-06", "channel": "Paid social", "conversion": 0.134},
-    {"month": "2025-07", "channel": "Paid social", "conversion": 0.144},
-    {"month": "2025-08", "channel": "Paid social", "conversion": 0.154},
-    {"month": "2025-09", "channel": "Paid social", "conversion": 0.155},
-    {"month": "2025-10", "channel": "Paid social", "conversion": 0.14},
-    {"month": "2025-11", "channel": "Paid social", "conversion": 0.13},
-    {"month": "2025-12", "channel": "Paid social", "conversion": 0.127},
-    {"month": "2026-01", "channel": "Paid social", "conversion": 0.124},
-    {"month": "2026-02", "channel": "Paid social", "conversion": 0.112},
-    {"month": "2026-03", "channel": "Paid social", "conversion": 0.096},
-    {"month": "2026-04", "channel": "Paid social", "conversion": 0.088},
-    {"month": "2026-05", "channel": "Paid social", "conversion": 0.086},
-    {"month": "2026-06", "channel": "Paid social", "conversion": 0.081},
-    {"month": "2025-01", "channel": "Referral", "conversion": 0.216},
-    {"month": "2025-02", "channel": "Referral", "conversion": 0.213},
-    {"month": "2025-03", "channel": "Referral", "conversion": 0.209},
-    {"month": "2025-04", "channel": "Referral", "conversion": 0.213},
-    {"month": "2025-05", "channel": "Referral", "conversion": 0.223},
-    {"month": "2025-06", "channel": "Referral", "conversion": 0.227},
-    {"month": "2025-07", "channel": "Referral", "conversion": 0.224},
-    {"month": "2025-08", "channel": "Referral", "conversion": 0.221},
-    {"month": "2025-09", "channel": "Referral", "conversion": 0.226},
-    {"month": "2025-10", "channel": "Referral", "conversion": 0.236},
-    {"month": "2025-11", "channel": "Referral", "conversion": 0.239},
-    {"month": "2025-12", "channel": "Referral", "conversion": 0.234},
-    {"month": "2026-01", "channel": "Referral", "conversion": 0.232},
-    {"month": "2026-02", "channel": "Referral", "conversion": 0.239},
-    {"month": "2026-03", "channel": "Referral", "conversion": 0.248},
-    {"month": "2026-04", "channel": "Referral", "conversion": 0.249},
-    {"month": "2026-05", "channel": "Referral", "conversion": 0.245},
-    {"month": "2026-06", "channel": "Referral", "conversion": 0.244},
-    {"month": "2025-01", "channel": "Partner", "conversion": 0.184},
-    {"month": "2025-02", "channel": "Partner", "conversion": 0.189},
-    {"month": "2025-03", "channel": "Partner", "conversion": 0.186},
-    {"month": "2025-04", "channel": "Partner", "conversion": 0.185},
-    {"month": "2025-05", "channel": "Partner", "conversion": 0.192},
-    {"month": "2025-06", "channel": "Partner", "conversion": 0.202},
-    {"month": "2025-07", "channel": "Partner", "conversion": 0.206},
-    {"month": "2025-08", "channel": "Partner", "conversion": 0.202},
-    {"month": "2025-09", "channel": "Partner", "conversion": 0.202},
-    {"month": "2025-10", "channel": "Partner", "conversion": 0.211},
-    {"month": "2025-11", "channel": "Partner", "conversion": 0.221},
-    {"month": "2025-12", "channel": "Partner", "conversion": 0.223},
-    {"month": "2026-01", "channel": "Partner", "conversion": 0.219},
-    {"month": "2026-02", "channel": "Partner", "conversion": 0.22},
-    {"month": "2026-03", "channel": "Partner", "conversion": 0.23},
-    {"month": "2026-04", "channel": "Partner", "conversion": 0.239},
-    {"month": "2026-05", "channel": "Partner", "conversion": 0.239},
-    {"month": "2026-06", "channel": "Partner", "conversion": 0.236},
-    {"month": "2025-01", "channel": "Email", "conversion": 0.154},
-    {"month": "2025-02", "channel": "Email", "conversion": 0.162},
-    {"month": "2025-03", "channel": "Email", "conversion": 0.169},
-    {"month": "2025-04", "channel": "Email", "conversion": 0.168},
-    {"month": "2025-05", "channel": "Email", "conversion": 0.163},
-    {"month": "2025-06", "channel": "Email", "conversion": 0.164},
-    {"month": "2025-07", "channel": "Email", "conversion": 0.172},
-    {"month": "2025-08", "channel": "Email", "conversion": 0.178},
-    {"month": "2025-09", "channel": "Email", "conversion": 0.176},
-    {"month": "2025-10", "channel": "Email", "conversion": 0.171},
-    {"month": "2025-11", "channel": "Email", "conversion": 0.173},
-    {"month": "2025-12", "channel": "Email", "conversion": 0.182},
-    {"month": "2026-01", "channel": "Email", "conversion": 0.187},
-    {"month": "2026-02", "channel": "Email", "conversion": 0.183},
-    {"month": "2026-03", "channel": "Email", "conversion": 0.179},
-    {"month": "2026-04", "channel": "Email", "conversion": 0.183},
-    {"month": "2026-05", "channel": "Email", "conversion": 0.192},
-    {"month": "2026-06", "channel": "Email", "conversion": 0.196},
-    {"month": "2025-01", "channel": "Events", "conversion": 0.088},
-    {"month": "2025-02", "channel": "Events", "conversion": 0.097},
-    {"month": "2025-03", "channel": "Events", "conversion": 0.099},
-    {"month": "2025-04", "channel": "Events", "conversion": 0.094},
-    {"month": "2025-05", "channel": "Events", "conversion": 0.094},
-    {"month": "2025-06", "channel": "Events", "conversion": 0.101},
-    {"month": "2025-07", "channel": "Events", "conversion": null},
-    {"month": "2025-08", "channel": "Events", "conversion": null},
-    {"month": "2025-09", "channel": "Events", "conversion": 0.105},
-    {"month": "2025-10", "channel": "Events", "conversion": 0.106},
-    {"month": "2025-11", "channel": "Events", "conversion": 0.114},
-    {"month": "2025-12", "channel": "Events", "conversion": 0.122},
-    {"month": "2026-01", "channel": "Events", "conversion": 0.121},
-    {"month": "2026-02", "channel": "Events", "conversion": 0.116},
-    {"month": "2026-03", "channel": "Events", "conversion": 0.118},
-    {"month": "2026-04", "channel": "Events", "conversion": 0.127},
-    {"month": "2026-05", "channel": "Events", "conversion": 0.134},
-    {"month": "2026-06", "channel": "Events", "conversion": 0.131},
-    {"month": "2025-01", "channel": "Direct", "conversion": 0.188},
-    {"month": "2025-02", "channel": "Direct", "conversion": 0.196},
-    {"month": "2025-03", "channel": "Direct", "conversion": 0.197},
-    {"month": "2025-04", "channel": "Direct", "conversion": 0.191},
-    {"month": "2025-05", "channel": "Direct", "conversion": 0.189},
-    {"month": "2025-06", "channel": "Direct", "conversion": 0.195},
-    {"month": "2025-07", "channel": "Direct", "conversion": 0.203},
-    {"month": "2025-08", "channel": "Direct", "conversion": 0.202},
-    {"month": "2025-09", "channel": "Direct", "conversion": 0.196},
-    {"month": "2025-10", "channel": "Direct", "conversion": 0.195},
-    {"month": "2025-11", "channel": "Direct", "conversion": 0.203},
-    {"month": "2025-12", "channel": "Direct", "conversion": 0.209},
-    {"month": "2026-01", "channel": "Direct", "conversion": 0.206},
-    {"month": "2026-02", "channel": "Direct", "conversion": 0.201},
-    {"month": "2026-03", "channel": "Direct", "conversion": 0.202},
-    {"month": "2026-04", "channel": "Direct", "conversion": 0.21},
-    {"month": "2026-05", "channel": "Direct", "conversion": 0.215},
-    {"month": "2026-06", "channel": "Direct", "conversion": 0.211}
+    {
+      "month": "2025-01",
+      "region": "West",
+      "booked": 171000
+    },
+    {
+      "month": "2025-01",
+      "region": "Central",
+      "booked": 122000
+    },
+    {
+      "month": "2025-01",
+      "region": "East",
+      "booked": 158000
+    },
+    {
+      "month": "2025-01",
+      "region": "International",
+      "booked": 29000
+    },
+    {
+      "month": "2025-02",
+      "region": "West",
+      "booked": 228000
+    },
+    {
+      "month": "2025-02",
+      "region": "Central",
+      "booked": 161000
+    },
+    {
+      "month": "2025-02",
+      "region": "East",
+      "booked": 209000
+    },
+    {
+      "month": "2025-02",
+      "region": "International",
+      "booked": 42000
+    },
+    {
+      "month": "2025-03",
+      "region": "West",
+      "booked": 416000
+    },
+    {
+      "month": "2025-03",
+      "region": "Central",
+      "booked": 295000
+    },
+    {
+      "month": "2025-03",
+      "region": "East",
+      "booked": 383000
+    },
+    {
+      "month": "2025-03",
+      "region": "International",
+      "booked": 86000
+    },
+    {
+      "month": "2025-04",
+      "region": "West",
+      "booked": 197000
+    },
+    {
+      "month": "2025-04",
+      "region": "Central",
+      "booked": 139000
+    },
+    {
+      "month": "2025-04",
+      "region": "East",
+      "booked": 180000
+    },
+    {
+      "month": "2025-04",
+      "region": "International",
+      "booked": 44000
+    },
+    {
+      "month": "2025-05",
+      "region": "West",
+      "booked": 250000
+    },
+    {
+      "month": "2025-05",
+      "region": "Central",
+      "booked": 178000
+    },
+    {
+      "month": "2025-05",
+      "region": "East",
+      "booked": 230000
+    },
+    {
+      "month": "2025-05",
+      "region": "International",
+      "booked": 62000
+    },
+    {
+      "month": "2025-06",
+      "region": "West",
+      "booked": 491000
+    },
+    {
+      "month": "2025-06",
+      "region": "Central",
+      "booked": 348000
+    },
+    {
+      "month": "2025-06",
+      "region": "East",
+      "booked": 451000
+    },
+    {
+      "month": "2025-06",
+      "region": "International",
+      "booked": 130000
+    },
+    {
+      "month": "2025-07",
+      "region": "West",
+      "booked": 206000
+    },
+    {
+      "month": "2025-07",
+      "region": "Central",
+      "booked": 146000
+    },
+    {
+      "month": "2025-07",
+      "region": "East",
+      "booked": 189000
+    },
+    {
+      "month": "2025-07",
+      "region": "International",
+      "booked": 59000
+    },
+    {
+      "month": "2025-08",
+      "region": "West",
+      "booked": 235000
+    },
+    {
+      "month": "2025-08",
+      "region": "Central",
+      "booked": 167000
+    },
+    {
+      "month": "2025-08",
+      "region": "East",
+      "booked": 216000
+    },
+    {
+      "month": "2025-08",
+      "region": "International",
+      "booked": 72000
+    },
+    {
+      "month": "2025-09",
+      "region": "West",
+      "booked": 456000
+    },
+    {
+      "month": "2025-09",
+      "region": "Central",
+      "booked": 324000
+    },
+    {
+      "month": "2025-09",
+      "region": "East",
+      "booked": 420000
+    },
+    {
+      "month": "2025-09",
+      "region": "International",
+      "booked": 150000
+    },
+    {
+      "month": "2025-10",
+      "region": "West",
+      "booked": 242000
+    },
+    {
+      "month": "2025-10",
+      "region": "Central",
+      "booked": 172000
+    },
+    {
+      "month": "2025-10",
+      "region": "East",
+      "booked": 222000
+    },
+    {
+      "month": "2025-10",
+      "region": "International",
+      "booked": 84000
+    },
+    {
+      "month": "2025-11",
+      "region": "West",
+      "booked": 287000
+    },
+    {
+      "month": "2025-11",
+      "region": "Central",
+      "booked": 203000
+    },
+    {
+      "month": "2025-11",
+      "region": "East",
+      "booked": 264000
+    },
+    {
+      "month": "2025-11",
+      "region": "International",
+      "booked": 106000
+    },
+    {
+      "month": "2025-12",
+      "region": "West",
+      "booked": 492000
+    },
+    {
+      "month": "2025-12",
+      "region": "Central",
+      "booked": 350000
+    },
+    {
+      "month": "2025-12",
+      "region": "East",
+      "booked": 454000
+    },
+    {
+      "month": "2025-12",
+      "region": "International",
+      "booked": 194000
+    },
+    {
+      "month": "2026-01",
+      "region": "West",
+      "booked": 184000
+    },
+    {
+      "month": "2026-01",
+      "region": "Central",
+      "booked": 131000
+    },
+    {
+      "month": "2026-01",
+      "region": "East",
+      "booked": 169000
+    },
+    {
+      "month": "2026-01",
+      "region": "International",
+      "booked": 76000
+    },
+    {
+      "month": "2026-02",
+      "region": "West",
+      "booked": 234000
+    },
+    {
+      "month": "2026-02",
+      "region": "Central",
+      "booked": 167000
+    },
+    {
+      "month": "2026-02",
+      "region": "East",
+      "booked": 216000
+    },
+    {
+      "month": "2026-02",
+      "region": "International",
+      "booked": 103000
+    },
+    {
+      "month": "2026-03",
+      "region": "West",
+      "booked": 424000
+    },
+    {
+      "month": "2026-03",
+      "region": "Central",
+      "booked": 301000
+    },
+    {
+      "month": "2026-03",
+      "region": "East",
+      "booked": 390000
+    },
+    {
+      "month": "2026-03",
+      "region": "International",
+      "booked": 195000
+    },
+    {
+      "month": "2026-04",
+      "region": "West",
+      "booked": 209000
+    },
+    {
+      "month": "2026-04",
+      "region": "Central",
+      "booked": 148000
+    },
+    {
+      "month": "2026-04",
+      "region": "East",
+      "booked": 192000
+    },
+    {
+      "month": "2026-04",
+      "region": "International",
+      "booked": 101000
+    },
+    {
+      "month": "2026-05",
+      "region": "West",
+      "booked": 265000
+    },
+    {
+      "month": "2026-05",
+      "region": "Central",
+      "booked": 188000
+    },
+    {
+      "month": "2026-05",
+      "region": "East",
+      "booked": 243000
+    },
+    {
+      "month": "2026-05",
+      "region": "International",
+      "booked": 134000
+    },
+    {
+      "month": "2026-06",
+      "region": "West",
+      "booked": 508000
+    },
+    {
+      "month": "2026-06",
+      "region": "Central",
+      "booked": 362000
+    },
+    {
+      "month": "2026-06",
+      "region": "East",
+      "booked": 469000
+    },
+    {
+      "month": "2026-06",
+      "region": "International",
+      "booked": 271000
+    },
+    {
+      "month": "2026-07",
+      "region": "West",
+      "booked": 217000
+    },
+    {
+      "month": "2026-07",
+      "region": "Central",
+      "booked": 154000
+    },
+    {
+      "month": "2026-07",
+      "region": "East",
+      "booked": 199000
+    },
+    {
+      "month": "2026-07",
+      "region": "International",
+      "booked": 120000
+    },
+    {
+      "month": "2026-08",
+      "region": "West",
+      "booked": 242000
+    },
+    {
+      "month": "2026-08",
+      "region": "Central",
+      "booked": 173000
+    },
+    {
+      "month": "2026-08",
+      "region": "East",
+      "booked": 224000
+    },
+    {
+      "month": "2026-08",
+      "region": "International",
+      "booked": 141000
+    },
+    {
+      "month": "2026-09",
+      "region": "West",
+      "booked": 476000
+    },
+    {
+      "month": "2026-09",
+      "region": "Central",
+      "booked": 338000
+    },
+    {
+      "month": "2026-09",
+      "region": "East",
+      "booked": 438000
+    },
+    {
+      "month": "2026-09",
+      "region": "International",
+      "booked": 288000
+    },
+    {
+      "month": "2026-10",
+      "region": "West",
+      "booked": 309000
+    },
+    {
+      "month": "2026-10",
+      "region": "Central",
+      "booked": 220000
+    },
+    {
+      "month": "2026-10",
+      "region": "East",
+      "booked": 285000
+    },
+    {
+      "month": "2026-10",
+      "region": "International",
+      "booked": 196000
+    },
+    {
+      "month": "2026-11",
+      "region": "West",
+      "booked": 456000
+    },
+    {
+      "month": "2026-11",
+      "region": "Central",
+      "booked": 324000
+    },
+    {
+      "month": "2026-11",
+      "region": "East",
+      "booked": 420000
+    },
+    {
+      "month": "2026-11",
+      "region": "International",
+      "booked": 300000
+    }
   ],
   "encoding": {
     "x": "month",
-    "y": "conversion",
-    "series": "channel"
+    "y": "booked",
+    "series": "region"
   },
   "focus": [
-    "Paid social"
+    "International"
   ],
-  "format": "pct",
+  "format": {
+    "kind": "si",
+    "prefix": "$",
+    "precision": 1
+  },
   "annotations": [
     {
-      "target": "Paid social:2025-09",
-      "text": "Broad-audience ads ran from September",
-      "dx": -12,
-      "dy": 78,
-      "width": 140
+      "target": "International:2025-07",
+      "text": "The first two AEs based in Europe started in July 2025",
+      "dx": -10,
+      "dy": -70,
+      "width": 160
     }
   ]
 }

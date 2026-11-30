@@ -88,7 +88,7 @@ def _loadings(ctx, cols, loadings, x, y, lim_x, lim_y) -> None:
     longest = max(math.hypot(a, b) for a, b in loadings) or 1.0
     k = 0.85 * min(lim_x, lim_y) / longest
     ox, oy = x(0), y(0)
-    stroke = ctx.c("link")
+    stroke = ctx.c("ink")
     sides: dict[str, list] = {"start": [], "end": [], "middle": []}
     for c, (a, b) in zip(cols, loadings):
         tx, ty = x(a * k), y(b * k)
@@ -106,7 +106,7 @@ def _loadings(ctx, cols, loadings, x, y, lim_x, lim_y) -> None:
     for anchor, items in sides.items():
         ys = spread([(c, ly) for c, _, ly in items], 15, y.r1 + 12, y.r0 - 4)
         for c, lx, ly in items:
-            ctx.add_overlay(halo(ctx, lx, ys[c], c, size=11, role="link", anchor=anchor, weight=500))
+            ctx.add_overlay(halo(ctx, lx, ys[c], c, size=11, role="ink", anchor=anchor, weight=500))
 
 
 def _group_labels(ctx, gnames, groups, xs, ys, x, y, color) -> None:

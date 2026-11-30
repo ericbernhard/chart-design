@@ -13,10 +13,10 @@ display:flex;align-items:center;justify-content:center;padding:3rem 1rem}}
 .chart-container{{width:100%;overflow-x:auto}}
 .eyebrow{{font-family:var(--font-mono);font-size:.66rem;font-weight:500;letter-spacing:.16em;
 text-transform:uppercase;color:var(--soft);margin-bottom:.5rem}}
-h1{{font-family:var(--font-title);font-size:clamp(1.5rem,2.4vw + .75rem,2.1rem);font-weight:400;
+h1{{font-family:var(--font-title);font-size:clamp(1.5rem,2.4vw + .75rem,2.1rem);font-weight:{h1w};
 letter-spacing:-.015em;line-height:1.15;color:var(--ink);margin-bottom:.4rem;max-width:44ch}}
 .dek{{font-size:1rem;line-height:1.5;color:var(--muted);margin-bottom:1.25rem;max-width:68ch}}
-svg{{width:100%;display:block;font-variant-numeric:tabular-nums}}
+svg{{width:100%;display:block}}
 @media print{{.chart-container{{overflow-x:visible}}svg{{min-width:0!important}}}}
 """
 
@@ -41,7 +41,7 @@ def _css(theme, width: int, full: bool) -> str:
     vals = dict(paper=t("paper"), paper2=t("paper-2"), ink=t("ink"), muted=t("muted"), soft=t("soft"),
                 rule=t("rule"), rule_solid=t("rule-solid"), accent=t("accent"), f_title=t("font-title"),
                 f_sans=t("font-sans"), f_mono=t("font-mono"), scheme=theme.mode,
-                maxw=max(width, 960) + 40)
+                maxw=max(width, 960) + 40, h1w=400 if theme.kind("font-title") == "serif" else 650)
     css = _BASE_CSS.format(**vals)
     if full:
         css += _FULL_CSS.format(**vals)

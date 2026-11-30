@@ -1,464 +1,155 @@
 {
- "type": "correlogram",
- "title": "Clinics that finish their training log fewer incidents",
- "subtitle": "Pearson correlation between six compliance measures across 48 clinics, last 12 months.",
- "source": "Illustrative data",
- "note": "n = 48 clinics",
- "data": [
-  {
-   "clinic": "Redwood",
-   "Staff": 127,
-   "Training completion": 62.9,
-   "Policy sign-off": 68.5,
-   "Logins per user": 1.9,
-   "Overdue certifications": 9.9,
-   "Incidents per 100 staff": 8.0
+  "type": "correlogram",
+  "title": "Seat usage tracks net retention far more closely than NPS does",
+  "subtitle": "Pearson correlation between five account-health signals, 120 accounts that reached renewal in the last 12 months. Seats used is % of licensed seats; net retention is renewed ARR as % of prior ARR (churn = 0).",
+  "source": "Illustrative data",
+  "period": "Dec 2025 - Nov 2026",
+  "note": "n = 120 accounts",
+  "encoding": {
+    "label": "account",
+    "columns": [
+      "Seats used",
+      "Logins per user",
+      "Support tickets",
+      "NPS response",
+      "Net retention"
+    ]
   },
-  {
-   "clinic": "Parkside",
-   "Staff": 73,
-   "Training completion": 70.0,
-   "Policy sign-off": 72.5,
-   "Logins per user": 2.4,
-   "Overdue certifications": 6.0,
-   "Incidents per 100 staff": 6.0
+  "focus": [
+    "Seats used|Net retention"
+  ],
+  "options": {
+    "order": "none"
   },
-  {
-   "clinic": "Mesa",
-   "Staff": 103,
-   "Training completion": 78.6,
-   "Policy sign-off": 82.2,
-   "Logins per user": 6.4,
-   "Overdue certifications": 6.2,
-   "Incidents per 100 staff": 5.4
-  },
-  {
-   "clinic": "Pine Valley",
-   "Staff": 157,
-   "Training completion": 74.7,
-   "Policy sign-off": 76.2,
-   "Logins per user": 4.8,
-   "Overdue certifications": 7.3,
-   "Incidents per 100 staff": 6.5
-  },
-  {
-   "clinic": "Silver Lake",
-   "Staff": 109,
-   "Training completion": 65.7,
-   "Policy sign-off": 81.2,
-   "Logins per user": 1.9,
-   "Overdue certifications": 9.1,
-   "Incidents per 100 staff": 7.1
-  },
-  {
-   "clinic": "Highland",
-   "Staff": 83,
-   "Training completion": 62.1,
-   "Policy sign-off": 63.4,
-   "Logins per user": 3.5,
-   "Overdue certifications": 8.4,
-   "Incidents per 100 staff": 6.7
-  },
-  {
-   "clinic": "Clearwater",
-   "Staff": 80,
-   "Training completion": 70.1,
-   "Policy sign-off": 73.3,
-   "Logins per user": 5.3,
-   "Overdue certifications": 4.9,
-   "Incidents per 100 staff": 5.9
-  },
-  {
-   "clinic": "Rockport",
-   "Staff": 66,
-   "Training completion": 80.7,
-   "Policy sign-off": 85.6,
-   "Logins per user": 5.6,
-   "Overdue certifications": 7.8,
-   "Incidents per 100 staff": 4.1
-  },
-  {
-   "clinic": "Crestwood",
-   "Staff": 80,
-   "Training completion": 91.4,
-   "Policy sign-off": 90.5,
-   "Logins per user": 7.2,
-   "Overdue certifications": 0.7,
-   "Incidents per 100 staff": 4.3
-  },
-  {
-   "clinic": "Bayview",
-   "Staff": 161,
-   "Training completion": 69.0,
-   "Policy sign-off": 73.4,
-   "Logins per user": 4.8,
-   "Overdue certifications": 11.7,
-   "Incidents per 100 staff": 8.2
-  },
-  {
-   "clinic": "Juniper",
-   "Staff": 66,
-   "Training completion": 76.6,
-   "Policy sign-off": 72.0,
-   "Logins per user": 4.7,
-   "Overdue certifications": 8.3,
-   "Incidents per 100 staff": 5.6
-  },
-  {
-   "clinic": "Laurel",
-   "Staff": 91,
-   "Training completion": 74.4,
-   "Policy sign-off": 82.5,
-   "Logins per user": 6.0,
-   "Overdue certifications": 6.1,
-   "Incidents per 100 staff": 5.3
-  },
-  {
-   "clinic": "Oak Hollow",
-   "Staff": 64,
-   "Training completion": 63.9,
-   "Policy sign-off": 70.5,
-   "Logins per user": 2.6,
-   "Overdue certifications": 9.1,
-   "Incidents per 100 staff": 6.9
-  },
-  {
-   "clinic": "Southpoint",
-   "Staff": 165,
-   "Training completion": 67.7,
-   "Policy sign-off": 68.4,
-   "Logins per user": 2.0,
-   "Overdue certifications": 11.0,
-   "Incidents per 100 staff": 5.9
-  },
-  {
-   "clinic": "Maple Grove",
-   "Staff": 85,
-   "Training completion": 75.8,
-   "Policy sign-off": 82.8,
-   "Logins per user": 6.4,
-   "Overdue certifications": 8.1,
-   "Incidents per 100 staff": 6.0
-  },
-  {
-   "clinic": "Lakeside",
-   "Staff": 44,
-   "Training completion": 49.5,
-   "Policy sign-off": 58.0,
-   "Logins per user": 1.6,
-   "Overdue certifications": 12.4,
-   "Incidents per 100 staff": 7.9
-  },
-  {
-   "clinic": "Granite Falls",
-   "Staff": 41,
-   "Training completion": 73.2,
-   "Policy sign-off": 79.3,
-   "Logins per user": 4.7,
-   "Overdue certifications": 4.4,
-   "Incidents per 100 staff": 3.9
-  },
-  {
-   "clinic": "Elm Ridge",
-   "Staff": 28,
-   "Training completion": 79.1,
-   "Policy sign-off": 80.9,
-   "Logins per user": 6.7,
-   "Overdue certifications": 4.4,
-   "Incidents per 100 staff": 3.0
-  },
-  {
-   "clinic": "Harbor",
-   "Staff": 15,
-   "Training completion": 68.5,
-   "Policy sign-off": 74.6,
-   "Logins per user": 4.6,
-   "Overdue certifications": 7.0,
-   "Incidents per 100 staff": 3.6
-  },
-  {
-   "clinic": "Canyon",
-   "Staff": 14,
-   "Training completion": 67.4,
-   "Policy sign-off": 77.6,
-   "Logins per user": 5.1,
-   "Overdue certifications": 5.3,
-   "Incidents per 100 staff": 4.3
-  },
-  {
-   "clinic": "Glenwood",
-   "Staff": 31,
-   "Training completion": 75.7,
-   "Policy sign-off": 76.5,
-   "Logins per user": 5.6,
-   "Overdue certifications": 6.3,
-   "Incidents per 100 staff": 3.3
-  },
-  {
-   "clinic": "Greenfield",
-   "Staff": 25,
-   "Training completion": 72.6,
-   "Policy sign-off": 78.8,
-   "Logins per user": 3.3,
-   "Overdue certifications": 6.8,
-   "Incidents per 100 staff": 2.4
-  },
-  {
-   "clinic": "Northgate",
-   "Staff": 47,
-   "Training completion": 87.2,
-   "Policy sign-off": 85.5,
-   "Logins per user": 9.4,
-   "Overdue certifications": 3.2,
-   "Incidents per 100 staff": 1.6
-  },
-  {
-   "clinic": "Sunnyvale",
-   "Staff": 55,
-   "Training completion": 72.9,
-   "Policy sign-off": 69.7,
-   "Logins per user": 3.5,
-   "Overdue certifications": 9.2,
-   "Incidents per 100 staff": 6.1
-  },
-  {
-   "clinic": "Fox Run",
-   "Staff": 25,
-   "Training completion": 70.3,
-   "Policy sign-off": 72.2,
-   "Logins per user": 4.6,
-   "Overdue certifications": 7.6,
-   "Incidents per 100 staff": 4.6
-  },
-  {
-   "clinic": "Summit",
-   "Staff": 40,
-   "Training completion": 64.2,
-   "Policy sign-off": 74.1,
-   "Logins per user": 3.5,
-   "Overdue certifications": 6.4,
-   "Incidents per 100 staff": 4.3
-  },
-  {
-   "clinic": "Westbrook",
-   "Staff": 32,
-   "Training completion": 89.0,
-   "Policy sign-off": 87.5,
-   "Logins per user": 7.9,
-   "Overdue certifications": 0.7,
-   "Incidents per 100 staff": 3.6
-  },
-  {
-   "clinic": "Fairview",
-   "Staff": 42,
-   "Training completion": 63.0,
-   "Policy sign-off": 71.1,
-   "Logins per user": 2.6,
-   "Overdue certifications": 8.2,
-   "Incidents per 100 staff": 4.6
-  },
-  {
-   "clinic": "Cedar Park",
-   "Staff": 51,
-   "Training completion": 63.4,
-   "Policy sign-off": 70.2,
-   "Logins per user": 2.8,
-   "Overdue certifications": 8.9,
-   "Incidents per 100 staff": 5.0
-  },
-  {
-   "clinic": "Briar Hill",
-   "Staff": 54,
-   "Training completion": 78.8,
-   "Policy sign-off": 79.5,
-   "Logins per user": 4.8,
-   "Overdue certifications": 3.6,
-   "Incidents per 100 staff": 2.1
-  },
-  {
-   "clinic": "Meadowbrook",
-   "Staff": 17,
-   "Training completion": 87.9,
-   "Policy sign-off": 84.8,
-   "Logins per user": 7.1,
-   "Overdue certifications": 2.2,
-   "Incidents per 100 staff": 1.5
-  },
-  {
-   "clinic": "Ashford",
-   "Staff": 79,
-   "Training completion": 71.4,
-   "Policy sign-off": 69.0,
-   "Logins per user": 5.1,
-   "Overdue certifications": 7.6,
-   "Incidents per 100 staff": 5.8
-  },
-  {
-   "clinic": "Kingsley",
-   "Staff": 11,
-   "Training completion": 78.4,
-   "Policy sign-off": 80.5,
-   "Logins per user": 5.6,
-   "Overdue certifications": 2.2,
-   "Incidents per 100 staff": 2.7
-  },
-  {
-   "clinic": "Seaside",
-   "Staff": 14,
-   "Training completion": 76.8,
-   "Policy sign-off": 79.3,
-   "Logins per user": 6.4,
-   "Overdue certifications": 2.6,
-   "Incidents per 100 staff": 2.5
-  },
-  {
-   "clinic": "Springfield",
-   "Staff": 18,
-   "Training completion": 80.1,
-   "Policy sign-off": 86.8,
-   "Logins per user": 7.1,
-   "Overdue certifications": 1.9,
-   "Incidents per 100 staff": 2.3
-  },
-  {
-   "clinic": "Woodland",
-   "Staff": 19,
-   "Training completion": 81.3,
-   "Policy sign-off": 79.8,
-   "Logins per user": 8.3,
-   "Overdue certifications": 1.4,
-   "Incidents per 100 staff": 1.6
-  },
-  {
-   "clinic": "Valley View",
-   "Staff": 12,
-   "Training completion": 75.2,
-   "Policy sign-off": 79.2,
-   "Logins per user": 6.6,
-   "Overdue certifications": 3.1,
-   "Incidents per 100 staff": 1.0
-  },
-  {
-   "clinic": "Riverside",
-   "Staff": 18,
-   "Training completion": 78.4,
-   "Policy sign-off": 87.9,
-   "Logins per user": 5.9,
-   "Overdue certifications": 5.0,
-   "Incidents per 100 staff": 0.8
-  },
-  {
-   "clinic": "Thornton",
-   "Staff": 31,
-   "Training completion": 74.2,
-   "Policy sign-off": 80.0,
-   "Logins per user": 6.8,
-   "Overdue certifications": 4.2,
-   "Incidents per 100 staff": 3.5
-  },
-  {
-   "clinic": "Willow Creek",
-   "Staff": 10,
-   "Training completion": 87.6,
-   "Policy sign-off": 91.1,
-   "Logins per user": 7.2,
-   "Overdue certifications": 1.0,
-   "Incidents per 100 staff": 1.7
-  },
-  {
-   "clinic": "Westfield",
-   "Staff": 31,
-   "Training completion": 92.0,
-   "Policy sign-off": 97.1,
-   "Logins per user": 8.3,
-   "Overdue certifications": 0.9,
-   "Incidents per 100 staff": 0.3
-  },
-  {
-   "clinic": "Hillcrest",
-   "Staff": 21,
-   "Training completion": 82.0,
-   "Policy sign-off": 85.0,
-   "Logins per user": 4.2,
-   "Overdue certifications": 3.4,
-   "Incidents per 100 staff": 2.2
-  },
-  {
-   "clinic": "Dunmore",
-   "Staff": 15,
-   "Training completion": 67.5,
-   "Policy sign-off": 68.4,
-   "Logins per user": 5.8,
-   "Overdue certifications": 3.9,
-   "Incidents per 100 staff": 3.4
-  },
-  {
-   "clinic": "Brookfield",
-   "Staff": 25,
-   "Training completion": 90.9,
-   "Policy sign-off": 87.6,
-   "Logins per user": 8.6,
-   "Overdue certifications": 3.1,
-   "Incidents per 100 staff": 1.9
-  },
-  {
-   "clinic": "Ironwood",
-   "Staff": 16,
-   "Training completion": 79.6,
-   "Policy sign-off": 72.4,
-   "Logins per user": 7.0,
-   "Overdue certifications": 5.0,
-   "Incidents per 100 staff": 3.9
-  },
-  {
-   "clinic": "Stonebridge",
-   "Staff": 22,
-   "Training completion": 81.1,
-   "Policy sign-off": 86.6,
-   "Logins per user": 4.9,
-   "Overdue certifications": 7.8,
-   "Incidents per 100 staff": 2.5
-  },
-  {
-   "clinic": "Millbrook",
-   "Staff": 21,
-   "Training completion": 92.4,
-   "Policy sign-off": 93.9,
-   "Logins per user": 9.6,
-   "Overdue certifications": 0.2,
-   "Incidents per 100 staff": 1.4
-  },
-  {
-   "clinic": "Eastgate",
-   "Staff": 14,
-   "Training completion": 82.0,
-   "Policy sign-off": 83.0,
-   "Logins per user": 6.7,
-   "Overdue certifications": 2.6,
-   "Incidents per 100 staff": 1.9
-  }
- ],
- "encoding": {
-  "label": "clinic",
-  "columns": [
-   "Staff",
-   "Training completion",
-   "Policy sign-off",
-   "Logins per user",
-   "Overdue certifications",
-   "Incidents per 100 staff"
+  "annotations": [
+    {
+      "target": "NPS response",
+      "text": "One survey answer per account, often one champion's (r = 0.28)",
+      "dx": 20,
+      "dy": 0,
+      "width": 230
+    }
+  ],
+  "data": [
+    {"account": "Acct 1000", "Logins per user": 1.3, "Seats used": 46, "Support tickets": 0, "NPS response": 8, "Net retention": 0},
+    {"account": "Acct 1007", "Logins per user": 3.3, "Seats used": 66, "Support tickets": 1, "NPS response": 9, "Net retention": 106},
+    {"account": "Acct 1014", "Logins per user": 4.8, "Seats used": 85, "Support tickets": 1, "NPS response": 8, "Net retention": 122},
+    {"account": "Acct 1021", "Logins per user": 4.9, "Seats used": 91, "Support tickets": 5, "NPS response": 7, "Net retention": 105},
+    {"account": "Acct 1028", "Logins per user": 3.6, "Seats used": 68, "Support tickets": 6, "NPS response": 9, "Net retention": 110},
+    {"account": "Acct 1035", "Logins per user": 1.6, "Seats used": 47, "Support tickets": 5, "NPS response": 7, "Net retention": 76},
+    {"account": "Acct 1042", "Logins per user": 0.4, "Seats used": 52, "Support tickets": 6, "NPS response": 8, "Net retention": 88},
+    {"account": "Acct 1049", "Logins per user": 4.0, "Seats used": 72, "Support tickets": 2, "NPS response": 9, "Net retention": 102},
+    {"account": "Acct 1056", "Logins per user": 3.8, "Seats used": 84, "Support tickets": 13, "NPS response": 9, "Net retention": 119},
+    {"account": "Acct 1063", "Logins per user": 4.0, "Seats used": 63, "Support tickets": 9, "NPS response": 7, "Net retention": 114},
+    {"account": "Acct 1070", "Logins per user": 3.0, "Seats used": 77, "Support tickets": 2, "NPS response": 10, "Net retention": 96},
+    {"account": "Acct 1077", "Logins per user": 1.9, "Seats used": 70, "Support tickets": 1, "NPS response": 8, "Net retention": 95},
+    {"account": "Acct 1084", "Logins per user": 3.9, "Seats used": 74, "Support tickets": 5, "NPS response": 8, "Net retention": 112},
+    {"account": "Acct 1091", "Logins per user": 0.7, "Seats used": 44, "Support tickets": 6, "NPS response": 6, "Net retention": 0},
+    {"account": "Acct 1098", "Logins per user": 3.0, "Seats used": 71, "Support tickets": 8, "NPS response": 9, "Net retention": 102},
+    {"account": "Acct 1105", "Logins per user": 3.8, "Seats used": 75, "Support tickets": 2, "NPS response": 10, "Net retention": 114},
+    {"account": "Acct 1112", "Logins per user": 2.1, "Seats used": 55, "Support tickets": 6, "NPS response": 9, "Net retention": 94},
+    {"account": "Acct 1119", "Logins per user": 4.3, "Seats used": 80, "Support tickets": 11, "NPS response": 8, "Net retention": 120},
+    {"account": "Acct 1126", "Logins per user": 0.4, "Seats used": 41, "Support tickets": 9, "NPS response": 5, "Net retention": 0},
+    {"account": "Acct 1133", "Logins per user": 1.9, "Seats used": 57, "Support tickets": 1, "NPS response": 6, "Net retention": 83},
+    {"account": "Acct 1140", "Logins per user": 2.1, "Seats used": 75, "Support tickets": 4, "NPS response": 6, "Net retention": 104},
+    {"account": "Acct 1147", "Logins per user": 4.1, "Seats used": 65, "Support tickets": 11, "NPS response": 7, "Net retention": 117},
+    {"account": "Acct 1154", "Logins per user": 2.4, "Seats used": 51, "Support tickets": 2, "NPS response": 8, "Net retention": 87},
+    {"account": "Acct 1161", "Logins per user": 2.9, "Seats used": 64, "Support tickets": 7, "NPS response": 7, "Net retention": 112},
+    {"account": "Acct 1168", "Logins per user": 3.4, "Seats used": 87, "Support tickets": 3, "NPS response": 7, "Net retention": 107},
+    {"account": "Acct 1175", "Logins per user": 0.8, "Seats used": 75, "Support tickets": 3, "NPS response": 9, "Net retention": 101},
+    {"account": "Acct 1182", "Logins per user": 4.2, "Seats used": 63, "Support tickets": 5, "NPS response": 8, "Net retention": 99},
+    {"account": "Acct 1189", "Logins per user": 4.9, "Seats used": 84, "Support tickets": 4, "NPS response": 9, "Net retention": 118},
+    {"account": "Acct 1196", "Logins per user": 3.3, "Seats used": 75, "Support tickets": 11, "NPS response": 7, "Net retention": 120},
+    {"account": "Acct 1203", "Logins per user": 3.5, "Seats used": 64, "Support tickets": 5, "NPS response": 8, "Net retention": 110},
+    {"account": "Acct 1210", "Logins per user": 2.4, "Seats used": 71, "Support tickets": 5, "NPS response": 7, "Net retention": 105},
+    {"account": "Acct 1217", "Logins per user": 1.0, "Seats used": 42, "Support tickets": 6, "NPS response": 6, "Net retention": 0},
+    {"account": "Acct 1224", "Logins per user": 2.7, "Seats used": 53, "Support tickets": 10, "NPS response": 7, "Net retention": 100},
+    {"account": "Acct 1231", "Logins per user": 4.1, "Seats used": 76, "Support tickets": 9, "NPS response": 8, "Net retention": 111},
+    {"account": "Acct 1238", "Logins per user": 5.1, "Seats used": 90, "Support tickets": 9, "NPS response": 9, "Net retention": 138},
+    {"account": "Acct 1245", "Logins per user": 2.1, "Seats used": 72, "Support tickets": 4, "NPS response": 10, "Net retention": 102},
+    {"account": "Acct 1252", "Logins per user": 3.7, "Seats used": 77, "Support tickets": 1, "NPS response": 7, "Net retention": 109},
+    {"account": "Acct 1259", "Logins per user": 5.8, "Seats used": 99, "Support tickets": 5, "NPS response": 7, "Net retention": 139},
+    {"account": "Acct 1266", "Logins per user": 4.8, "Seats used": 77, "Support tickets": 8, "NPS response": 9, "Net retention": 107},
+    {"account": "Acct 1273", "Logins per user": 2.1, "Seats used": 82, "Support tickets": 5, "NPS response": 8, "Net retention": 102},
+    {"account": "Acct 1280", "Logins per user": 3.9, "Seats used": 67, "Support tickets": 10, "NPS response": 10, "Net retention": 109},
+    {"account": "Acct 1287", "Logins per user": 2.3, "Seats used": 85, "Support tickets": 4, "NPS response": 10, "Net retention": 120},
+    {"account": "Acct 1294", "Logins per user": 2.8, "Seats used": 62, "Support tickets": 6, "NPS response": 9, "Net retention": 89},
+    {"account": "Acct 1301", "Logins per user": 2.8, "Seats used": 85, "Support tickets": 8, "NPS response": 7, "Net retention": 99},
+    {"account": "Acct 1308", "Logins per user": 2.6, "Seats used": 57, "Support tickets": 5, "NPS response": 8, "Net retention": 100},
+    {"account": "Acct 1315", "Logins per user": 3.6, "Seats used": 78, "Support tickets": 5, "NPS response": 8, "Net retention": 110},
+    {"account": "Acct 1322", "Logins per user": 2.7, "Seats used": 71, "Support tickets": 10, "NPS response": 7, "Net retention": 94},
+    {"account": "Acct 1329", "Logins per user": 2.4, "Seats used": 52, "Support tickets": 8, "NPS response": 7, "Net retention": 96},
+    {"account": "Acct 1336", "Logins per user": 1.6, "Seats used": 47, "Support tickets": 2, "NPS response": 9, "Net retention": 74},
+    {"account": "Acct 1343", "Logins per user": 2.6, "Seats used": 83, "Support tickets": 2, "NPS response": 8, "Net retention": 100},
+    {"account": "Acct 1350", "Logins per user": 4.8, "Seats used": 72, "Support tickets": 10, "NPS response": 5, "Net retention": 119},
+    {"account": "Acct 1357", "Logins per user": 4.2, "Seats used": 87, "Support tickets": 9, "NPS response": 8, "Net retention": 118},
+    {"account": "Acct 1364", "Logins per user": 3.3, "Seats used": 82, "Support tickets": 9, "NPS response": 9, "Net retention": 110},
+    {"account": "Acct 1371", "Logins per user": 4.3, "Seats used": 89, "Support tickets": 9, "NPS response": 8, "Net retention": 112},
+    {"account": "Acct 1378", "Logins per user": 3.9, "Seats used": 55, "Support tickets": 10, "NPS response": 7, "Net retention": 98},
+    {"account": "Acct 1385", "Logins per user": 4.4, "Seats used": 99, "Support tickets": 9, "NPS response": 7, "Net retention": 133},
+    {"account": "Acct 1392", "Logins per user": 4.1, "Seats used": 77, "Support tickets": 8, "NPS response": 9, "Net retention": 112},
+    {"account": "Acct 1399", "Logins per user": 3.9, "Seats used": 81, "Support tickets": 4, "NPS response": 6, "Net retention": 112},
+    {"account": "Acct 1406", "Logins per user": 4.2, "Seats used": 71, "Support tickets": 11, "NPS response": 6, "Net retention": 112},
+    {"account": "Acct 1413", "Logins per user": 0.9, "Seats used": 53, "Support tickets": 6, "NPS response": 6, "Net retention": 83},
+    {"account": "Acct 1420", "Logins per user": 2.0, "Seats used": 66, "Support tickets": 5, "NPS response": 5, "Net retention": 92},
+    {"account": "Acct 1427", "Logins per user": 2.0, "Seats used": 71, "Support tickets": 7, "NPS response": 8, "Net retention": 110},
+    {"account": "Acct 1434", "Logins per user": 1.1, "Seats used": 41, "Support tickets": 2, "NPS response": 8, "Net retention": 0},
+    {"account": "Acct 1441", "Logins per user": 1.7, "Seats used": 52, "Support tickets": 3, "NPS response": 9, "Net retention": 90},
+    {"account": "Acct 1448", "Logins per user": 1.3, "Seats used": 44, "Support tickets": 4, "NPS response": 7, "Net retention": 0},
+    {"account": "Acct 1455", "Logins per user": 0.4, "Seats used": 39, "Support tickets": 6, "NPS response": 7, "Net retention": 82},
+    {"account": "Acct 1462", "Logins per user": 1.8, "Seats used": 50, "Support tickets": 1, "NPS response": 6, "Net retention": 0},
+    {"account": "Acct 1469", "Logins per user": 5.1, "Seats used": 90, "Support tickets": 8, "NPS response": 8, "Net retention": 138},
+    {"account": "Acct 1476", "Logins per user": 3.7, "Seats used": 71, "Support tickets": 7, "NPS response": 7, "Net retention": 111},
+    {"account": "Acct 1483", "Logins per user": 4.5, "Seats used": 87, "Support tickets": 5, "NPS response": 8, "Net retention": 123},
+    {"account": "Acct 1490", "Logins per user": 3.5, "Seats used": 69, "Support tickets": 7, "NPS response": 8, "Net retention": 111},
+    {"account": "Acct 1497", "Logins per user": 3.5, "Seats used": 67, "Support tickets": 4, "NPS response": 6, "Net retention": 98},
+    {"account": "Acct 1504", "Logins per user": 3.1, "Seats used": 78, "Support tickets": 8, "NPS response": 9, "Net retention": 106},
+    {"account": "Acct 1511", "Logins per user": 4.6, "Seats used": 70, "Support tickets": 11, "NPS response": 7, "Net retention": 100},
+    {"account": "Acct 1518", "Logins per user": 4.5, "Seats used": 89, "Support tickets": 3, "NPS response": 8, "Net retention": 107},
+    {"account": "Acct 1525", "Logins per user": 2.8, "Seats used": 47, "Support tickets": 4, "NPS response": 9, "Net retention": 99},
+    {"account": "Acct 1532", "Logins per user": 3.1, "Seats used": 49, "Support tickets": 7, "NPS response": 7, "Net retention": 95},
+    {"account": "Acct 1539", "Logins per user": 3.9, "Seats used": 76, "Support tickets": 7, "NPS response": 8, "Net retention": 125},
+    {"account": "Acct 1546", "Logins per user": 3.2, "Seats used": 77, "Support tickets": 6, "NPS response": 6, "Net retention": 92},
+    {"account": "Acct 1553", "Logins per user": 3.6, "Seats used": 83, "Support tickets": 10, "NPS response": 7, "Net retention": 107},
+    {"account": "Acct 1560", "Logins per user": 2.9, "Seats used": 79, "Support tickets": 5, "NPS response": 7, "Net retention": 103},
+    {"account": "Acct 1567", "Logins per user": 3.6, "Seats used": 59, "Support tickets": 4, "NPS response": 8, "Net retention": 110},
+    {"account": "Acct 1574", "Logins per user": 4.8, "Seats used": 80, "Support tickets": 6, "NPS response": 5, "Net retention": 96},
+    {"account": "Acct 1581", "Logins per user": 4.8, "Seats used": 87, "Support tickets": 7, "NPS response": 8, "Net retention": 116},
+    {"account": "Acct 1588", "Logins per user": 2.9, "Seats used": 68, "Support tickets": 9, "NPS response": 7, "Net retention": 88},
+    {"account": "Acct 1595", "Logins per user": 3.1, "Seats used": 77, "Support tickets": 10, "NPS response": 6, "Net retention": 95},
+    {"account": "Acct 1602", "Logins per user": 2.4, "Seats used": 66, "Support tickets": 5, "NPS response": 5, "Net retention": 86},
+    {"account": "Acct 1609", "Logins per user": 2.3, "Seats used": 61, "Support tickets": 6, "NPS response": 8, "Net retention": 91},
+    {"account": "Acct 1616", "Logins per user": 2.5, "Seats used": 69, "Support tickets": 7, "NPS response": 5, "Net retention": 93},
+    {"account": "Acct 1623", "Logins per user": 1.7, "Seats used": 64, "Support tickets": 6, "NPS response": 8, "Net retention": 96},
+    {"account": "Acct 1630", "Logins per user": 4.3, "Seats used": 60, "Support tickets": 5, "NPS response": 10, "Net retention": 98},
+    {"account": "Acct 1637", "Logins per user": 4.2, "Seats used": 88, "Support tickets": 5, "NPS response": 7, "Net retention": 119},
+    {"account": "Acct 1644", "Logins per user": 2.2, "Seats used": 63, "Support tickets": 8, "NPS response": 8, "Net retention": 104},
+    {"account": "Acct 1651", "Logins per user": 3.2, "Seats used": 82, "Support tickets": 12, "NPS response": 6, "Net retention": 108},
+    {"account": "Acct 1658", "Logins per user": 5.5, "Seats used": 80, "Support tickets": 9, "NPS response": 7, "Net retention": 109},
+    {"account": "Acct 1665", "Logins per user": 5.3, "Seats used": 77, "Support tickets": 9, "NPS response": 7, "Net retention": 109},
+    {"account": "Acct 1672", "Logins per user": 3.0, "Seats used": 67, "Support tickets": 6, "NPS response": 8, "Net retention": 93},
+    {"account": "Acct 1679", "Logins per user": 4.1, "Seats used": 89, "Support tickets": 8, "NPS response": 8, "Net retention": 125},
+    {"account": "Acct 1686", "Logins per user": 0.9, "Seats used": 45, "Support tickets": 3, "NPS response": 7, "Net retention": 0},
+    {"account": "Acct 1693", "Logins per user": 4.4, "Seats used": 72, "Support tickets": 6, "NPS response": 6, "Net retention": 111},
+    {"account": "Acct 1700", "Logins per user": 3.3, "Seats used": 80, "Support tickets": 10, "NPS response": 5, "Net retention": 98},
+    {"account": "Acct 1707", "Logins per user": 5.0, "Seats used": 84, "Support tickets": 3, "NPS response": 10, "Net retention": 128},
+    {"account": "Acct 1714", "Logins per user": 4.0, "Seats used": 90, "Support tickets": 6, "NPS response": 7, "Net retention": 121},
+    {"account": "Acct 1721", "Logins per user": 4.0, "Seats used": 78, "Support tickets": 10, "NPS response": 7, "Net retention": 99},
+    {"account": "Acct 1728", "Logins per user": 4.1, "Seats used": 63, "Support tickets": 10, "NPS response": 6, "Net retention": 99},
+    {"account": "Acct 1735", "Logins per user": 5.9, "Seats used": 99, "Support tickets": 9, "NPS response": 8, "Net retention": 145},
+    {"account": "Acct 1742", "Logins per user": 3.4, "Seats used": 49, "Support tickets": 9, "NPS response": 5, "Net retention": 88},
+    {"account": "Acct 1749", "Logins per user": 5.2, "Seats used": 82, "Support tickets": 5, "NPS response": 9, "Net retention": 117},
+    {"account": "Acct 1756", "Logins per user": 2.6, "Seats used": 77, "Support tickets": 6, "NPS response": 9, "Net retention": 106},
+    {"account": "Acct 1763", "Logins per user": 1.8, "Seats used": 54, "Support tickets": 1, "NPS response": 6, "Net retention": 86},
+    {"account": "Acct 1770", "Logins per user": 5.2, "Seats used": 85, "Support tickets": 11, "NPS response": 9, "Net retention": 121},
+    {"account": "Acct 1777", "Logins per user": 2.1, "Seats used": 55, "Support tickets": 1, "NPS response": 8, "Net retention": 83},
+    {"account": "Acct 1784", "Logins per user": 5.1, "Seats used": 99, "Support tickets": 6, "NPS response": 9, "Net retention": 132},
+    {"account": "Acct 1791", "Logins per user": 3.3, "Seats used": 74, "Support tickets": 10, "NPS response": 8, "Net retention": 116},
+    {"account": "Acct 1798", "Logins per user": 3.0, "Seats used": 68, "Support tickets": 5, "NPS response": 7, "Net retention": 98},
+    {"account": "Acct 1805", "Logins per user": 4.2, "Seats used": 88, "Support tickets": 7, "NPS response": 6, "Net retention": 114},
+    {"account": "Acct 1812", "Logins per user": 3.6, "Seats used": 82, "Support tickets": 4, "NPS response": 9, "Net retention": 116},
+    {"account": "Acct 1819", "Logins per user": 2.8, "Seats used": 65, "Support tickets": 8, "NPS response": 6, "Net retention": 95},
+    {"account": "Acct 1826", "Logins per user": 4.2, "Seats used": 79, "Support tickets": 4, "NPS response": 6, "Net retention": 106},
+    {"account": "Acct 1833", "Logins per user": 3.7, "Seats used": 83, "Support tickets": 10, "NPS response": 8, "Net retention": 118}
   ]
- },
- "focus": [
-  "Training completion|Incidents per 100 staff"
- ],
- "annotations": [
-  {
-   "target": "Incidents per 100 staff",
-   "text": "Bigger clinics also log more incidents (r = 0.75 with staff), so compare like with like",
-   "dx": 20,
-   "dy": 0,
-   "width": 240
-  }
- ]
 }

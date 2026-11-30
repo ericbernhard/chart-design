@@ -1,0 +1,22 @@
+{
+  "type": "bar",
+  "eyebrow": "Sales · Win/loss reasons",
+  "title": "No decision, not price, cost us the most deals this year",
+  "subtitle": "Closed-lost opportunities by primary loss reason, Jan-Nov 2026. Every reason shown (n = 470).",
+  "source": "Illustrative data",
+  "units": "deals",
+  "period": "Jan-Nov 2026",
+  "data": [
+    {"reason": "No decision", "deals": 142},
+    {"reason": "Price", "deals": 96},
+    {"reason": "Missing feature", "deals": 71},
+    {"reason": "Chose a competitor", "deals": 64},
+    {"reason": "Budget freeze", "deals": 48},
+    {"reason": "Poor fit", "deals": 31},
+    {"reason": "Champion left", "deals": 18}
+  ],
+  "encoding": {"x": "reason", "y": "deals"},
+  "focus": ["No decision"],
+  "options": {"sort": "desc"},
+  "format": "int"
+}

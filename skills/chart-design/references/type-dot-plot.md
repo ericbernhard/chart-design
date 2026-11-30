@@ -11,11 +11,14 @@
 ```json
 {
   "type": "dot-plot",
-  "title": "Every department's patient satisfaction rose; Emergency gained the most",
+  "title": "Webinar leads got a third cheaper while paid social rose 28%",
   "source": "Illustrative data",
-  "data": [{"dept": "Emergency", "year": "2024", "score": 58}, {"dept": "Emergency", "year": "2026", "score": 77}],
-  "encoding": {"x": "dept", "y": "score", "series": "year"},
-  "focus": ["2026"]
+  "data": [{"channel": "Webinars", "year": "FY2025", "cpl": 140},
+           {"channel": "Webinars", "year": "FY2026", "cpl": 95}],
+  "encoding": {"x": "channel", "y": "cpl", "series": "year"},
+  "focus": ["FY2026"],
+  "format": {"kind": "int", "prefix": "$"},
+  "options": {"zero": true}
 }
 ```
 

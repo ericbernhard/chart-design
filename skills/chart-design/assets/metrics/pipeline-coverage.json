@@ -1,0 +1,19 @@
+{
+  "type": "bullet",
+  "eyebrow": "Sales · Pipeline coverage",
+  "title": "Central enters Q1 with 1.8x pipeline coverage, short of the 3x it needs",
+  "subtitle": "Open pipeline closing in Q1 2027 divided by Q1 quota, by region, as of Nov 30, 2026.",
+  "source": "Illustrative data",
+  "units": "ratio",
+  "period": "Q1 2027",
+  "data": [
+    {"region": "West", "coverage": 3.4, "target": 3.0, "poor": 2.0, "fair": 3.0, "good": 4.5},
+    {"region": "Central", "coverage": 1.8, "target": 3.0, "poor": 2.0, "fair": 3.0, "good": 4.5},
+    {"region": "East", "coverage": 2.9, "target": 3.0, "poor": 2.0, "fair": 3.0, "good": 4.5},
+    {"region": "International", "coverage": 4.1, "target": 3.0, "poor": 2.0, "fair": 3.0, "good": 4.5}
+  ],
+  "encoding": {"x": "region", "y": "coverage", "target": "target", "ranges": ["poor", "fair", "good"]},
+  "focus": ["Central"],
+  "options": {"range_labels": ["Under 2x", "2-3x", "3x+"], "shared_scale": true},
+  "format": {"kind": "fixed1", "suffix": "x"}
+}

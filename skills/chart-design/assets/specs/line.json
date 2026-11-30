@@ -1,18 +1,132 @@
 {
   "type": "line",
-  "title": "Weekly active users doubled in eighteen months",
-  "subtitle": "Weekly active users at month end, January 2025 to June 2026.",
+  "title": "Net revenue retention climbed from 97% to 114% after tiered packaging",
+  "subtitle": "Trailing 12-month net revenue retention at month end, November 2024 to October 2026.",
   "source": "Illustrative data",
-  "units": "users",
+  "units": "% of starting ARR retained",
   "data": [
-    {"month": "2025-01", "wau": 12400}, {"month": "2025-02", "wau": 12900}, {"month": "2025-03", "wau": 13800},
-    {"month": "2025-04", "wau": 14100}, {"month": "2025-05", "wau": 14900}, {"month": "2025-06", "wau": 15200},
-    {"month": "2025-07", "wau": 14600}, {"month": "2025-08", "wau": 15800}, {"month": "2025-09", "wau": 17100},
-    {"month": "2025-10", "wau": 18300}, {"month": "2025-11", "wau": 18900}, {"month": "2025-12", "wau": 18200},
-    {"month": "2026-01", "wau": 19700}, {"month": "2026-02", "wau": 21100}, {"month": "2026-03", "wau": 22400},
-    {"month": "2026-04", "wau": 23300}, {"month": "2026-05", "wau": 24100}, {"month": "2026-06", "wau": 25200}
+    {
+      "month": "2024-11",
+      "nrr": 1.046
+    },
+    {
+      "month": "2024-12",
+      "nrr": 1.041
+    },
+    {
+      "month": "2025-01",
+      "nrr": 1.036
+    },
+    {
+      "month": "2025-02",
+      "nrr": 1.03
+    },
+    {
+      "month": "2025-03",
+      "nrr": 1.024
+    },
+    {
+      "month": "2025-04",
+      "nrr": 1.016
+    },
+    {
+      "month": "2025-05",
+      "nrr": 1.007
+    },
+    {
+      "month": "2025-06",
+      "nrr": 0.998
+    },
+    {
+      "month": "2025-07",
+      "nrr": 0.987
+    },
+    {
+      "month": "2025-08",
+      "nrr": 0.978
+    },
+    {
+      "month": "2025-09",
+      "nrr": 0.974
+    },
+    {
+      "month": "2025-10",
+      "nrr": 0.981
+    },
+    {
+      "month": "2025-11",
+      "nrr": 0.993
+    },
+    {
+      "month": "2025-12",
+      "nrr": 1.006
+    },
+    {
+      "month": "2026-01",
+      "nrr": 1.02
+    },
+    {
+      "month": "2026-02",
+      "nrr": 1.034
+    },
+    {
+      "month": "2026-03",
+      "nrr": 1.048
+    },
+    {
+      "month": "2026-04",
+      "nrr": 1.062
+    },
+    {
+      "month": "2026-05",
+      "nrr": 1.075
+    },
+    {
+      "month": "2026-06",
+      "nrr": 1.088
+    },
+    {
+      "month": "2026-07",
+      "nrr": 1.101
+    },
+    {
+      "month": "2026-08",
+      "nrr": 1.113
+    },
+    {
+      "month": "2026-09",
+      "nrr": 1.124
+    },
+    {
+      "month": "2026-10",
+      "nrr": 1.136
+    }
   ],
-  "encoding": {"x": "month", "y": "wau"},
-  "options": {"series_label": "Weekly active users"},
-  "annotations": [{"target": "2025-07", "text": "Summer dip, as every year", "dx": 10, "dy": 60}]
+  "encoding": {
+    "x": "month",
+    "y": "nrr"
+  },
+  "format": {
+    "kind": "pct",
+    "precision": 0
+  },
+  "options": {
+    "series_label": "Net revenue retention"
+  },
+  "annotations": [
+    {
+      "target": "2025-09",
+      "text": "Tiered packaging launched in September 2025; adding seats no longer needed a sales call",
+      "dx": 20,
+      "dy": 90,
+      "width": 250
+    },
+    {
+      "target": "2025-07",
+      "text": "Below 100%, existing customers were shrinking faster than they expanded",
+      "dx": -40,
+      "dy": 190,
+      "width": 200
+    }
+  ]
 }

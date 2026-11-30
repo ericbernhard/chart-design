@@ -11,12 +11,13 @@
 ```json
 {
   "type": "hexbin-map",
-  "title": "Telehealth now carries a third of visits in the Northeast",
+  "title": "Texas now draws the most inbound leads per business, after the Q3 search push",
   "source": "Illustrative data",
-  "data": [{"state": "MA", "share": 0.37}, {"state": "MS", "share": 0.11}],
-  "encoding": {"region": "state", "value": "share"},
-  "format": {"kind": "pct"},
-  "focus": ["MA"]
+  "data": [{"state": "TX", "leads_per_100k": 168}, {"state": "AK", "leads_per_100k": 77}],
+  "encoding": {"region": "state", "value": "leads_per_100k"},
+  "format": "int",
+  "focus": ["TX"],
+  "options": {"key_title": "Inbound leads per 100k businesses", "breaks": [50, 70, 85, 100, 130, 170]}
 }
 ```
 

@@ -22,14 +22,36 @@ _FONT_SOURCE_RE = re.compile(r"^Font source:\s*`(?P<value>web|system)`", re.M)
 
 REQUIRED_ROLES = (
     "paper", "paper-2", "ink", "ink-strong", "muted", "soft", "rule", "rule-solid",
-    "accent", "accent-tint", "link", "series-1", "series-2", "series-3", "series-4",
+    "accent", "accent-tint", "link", "positive", "negative", "series-1", "series-2", "series-3", "series-4",
     "series-5", "series-6", "seq", "seq-alt", "div", "font-title", "font-sans", "font-mono",
 )
 
-GOOGLE_FONTS_LINK = (
-    "https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400"
-    "&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
-)
+# Known Google Fonts families -> their css2 query. The link carries only the ones the font tokens name.
+WEB_FAMILIES = {
+    "Inter": "Inter:wght@400;500;600;700",
+    "Newsreader": "Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400",
+    "IBM Plex Mono": "IBM+Plex+Mono:wght@400;500",
+}
+FONT_ROLES = ("font-title", "font-sans", "font-mono")
+
+
+def font_kind(stack: str) -> str:
+    """Classify a CSS font stack by its first family: 'mono', 'serif' or 'sans' (drives width estimates)."""
+    first = stack.split(",")[0].strip().strip("'\"").lower()
+    if "mono" in first or first in ("monospace", "menlo", "consolas", "courier", "courier new"):
+        return "mono"
+    serif_names = ("newsreader", "georgia", "iowan", "times", "garamond", "serif", "merriweather", "lora", "playfair")
+    if first != "sans-serif" and any(n in first for n in serif_names) and "sans" not in first:
+        return "serif"
+    return "sans"
+
+
+def google_fonts_link(tokens: dict) -> str | None:
+    stacks = " ".join(tokens.get(r, "") for r in FONT_ROLES)
+    fams = [q for name, q in WEB_FAMILIES.items() if f"'{name}'" in stacks or f'"{name}"' in stacks]
+    if not fams:
+        return None
+    return "https://fonts.googleapis.com/css2?" + "&".join(f"family={q}" for q in fams) + "&display=swap"
 
 
 class StyleGuideError(ValueError):
@@ -58,7 +80,11 @@ class Theme:
 
     @property
     def fonts_link(self) -> str | None:
-        return GOOGLE_FONTS_LINK if self.font_source == "web" else None
+        return google_fonts_link(self.tokens) if self.font_source == "web" else None
+
+    def kind(self, role: str) -> str:
+        """'sans' | 'serif' | 'mono' for a font role, so layout measures it with the right estimate."""
+        return font_kind(self.c(role))
 
 
 def parse_style_guide(text: str, source: str = "<string>") -> tuple[dict, dict, str]:

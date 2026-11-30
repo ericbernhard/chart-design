@@ -1,6 +1,6 @@
 # Choropleth map
 
-**Best for:** the geographic pattern of a **rate** across US states: no-show rate, uninsured share, cases per 100k. "Where is it high?" is the message, not the exact rank.
+**Best for:** the geographic pattern of a **rate** across US states: customers per 10,000 businesses, win rate, inbound leads per 100k. "Where is it high?" is the message, not the exact rank.
 
 **Decision-tree route:** MAP → geographic representation → *Choropleth*.
 **Encoding:** color lightness on a classed sequential ramp (Cleveland rank 7, the least precise); regions keep their true shape.
@@ -11,13 +11,13 @@
 ```json
 {
   "type": "choropleth",
-  "title": "Clinic no-show rates run highest across the Deep South",
+  "title": "We are most concentrated around our Denver home market",
   "source": "Illustrative data",
-  "data": [{"state": "MS", "no_show": 0.192}, {"state": "MN", "no_show": 0.074}],
-  "encoding": {"region": "state", "value": "no_show"},
-  "format": {"kind": "pct", "precision": 1},
-  "options": {"normalized": true},
-  "focus": ["MS"]
+  "data": [{"state": "CO", "per_10k": 9.4}, {"state": "AK", "per_10k": 3.1}],
+  "encoding": {"region": "state", "value": "per_10k"},
+  "format": {"kind": "fixed1"},
+  "focus": ["CO"],
+  "options": {"normalized": true, "key_title": "Customers per 10,000 businesses", "breaks": [1, 2, 3, 4, 6, 8, 10], "align": "center"}
 }
 ```
 

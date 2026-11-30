@@ -1,0 +1,24 @@
+{
+  "type": "percent-stacked-bar",
+  "eyebrow": "Sales · Deal slippage",
+  "title": "A third of Q3 commit deals slipped to a later quarter, up from a fifth a year ago",
+  "subtitle": "Deals in commit at the start of each quarter: slipped vs closed (won or lost) in the quarter, Q3 2025 to Q3 2026. Lost deals held at 8-10%.",
+  "source": "Illustrative data",
+  "units": "% of commit deals",
+  "period": "Q3 2025 - Q3 2026",
+  "data": [
+    {"quarter": "Q3 2025", "outcome": "Slipped", "deals": 17},
+    {"quarter": "Q3 2025", "outcome": "Closed in quarter", "deals": 71},
+    {"quarter": "Q4 2025", "outcome": "Slipped", "deals": 20},
+    {"quarter": "Q4 2025", "outcome": "Closed in quarter", "deals": 80},
+    {"quarter": "Q1 2026", "outcome": "Slipped", "deals": 22},
+    {"quarter": "Q1 2026", "outcome": "Closed in quarter", "deals": 66},
+    {"quarter": "Q2 2026", "outcome": "Slipped", "deals": 27},
+    {"quarter": "Q2 2026", "outcome": "Closed in quarter", "deals": 69},
+    {"quarter": "Q3 2026", "outcome": "Slipped", "deals": 31},
+    {"quarter": "Q3 2026", "outcome": "Closed in quarter", "deals": 63}
+  ],
+  "encoding": {"x": "quarter", "series": "outcome", "y": "deals"},
+  "focus": ["Slipped"],
+  "options": {"sort": "none"}
+}

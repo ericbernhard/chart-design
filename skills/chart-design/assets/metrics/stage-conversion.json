@@ -1,0 +1,25 @@
+{
+  "type": "grouped-bar",
+  "eyebrow": "Sales · Stage conversion",
+  "title": "Demo-to-proposal conversion fell from 58% to 44%; every other step held or improved",
+  "subtitle": "Share of opportunities that advanced from each stage to the next, Jan-Nov 2025 vs Jan-Nov 2026.",
+  "source": "Illustrative data",
+  "units": "% of opportunities",
+  "period": "Jan-Nov 2025 vs 2026",
+  "data": [
+    {"step": "Qualified to Discovery", "year": "2025", "rate": 0.72},
+    {"step": "Qualified to Discovery", "year": "2026", "rate": 0.74},
+    {"step": "Discovery to Demo", "year": "2025", "rate": 0.61},
+    {"step": "Discovery to Demo", "year": "2026", "rate": 0.63},
+    {"step": "Demo to Proposal", "year": "2025", "rate": 0.58},
+    {"step": "Demo to Proposal", "year": "2026", "rate": 0.44},
+    {"step": "Proposal to Negotiation", "year": "2025", "rate": 0.66},
+    {"step": "Proposal to Negotiation", "year": "2026", "rate": 0.69},
+    {"step": "Negotiation to Won", "year": "2025", "rate": 0.71},
+    {"step": "Negotiation to Won", "year": "2026", "rate": 0.73}
+  ],
+  "encoding": {"x": "step", "series": "year", "y": "rate"},
+  "focus": ["2026"],
+  "options": {"sort": "none", "orientation": "horizontal"},
+  "format": "pct"
+}
